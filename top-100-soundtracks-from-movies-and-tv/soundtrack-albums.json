@@ -13541,6 +13541,9 @@
     "album_links": {
       "applemusic": {
         "url": "https://music.apple.com/us/album/pulp-fiction-original-motion-picture-soundtrack/1469583186?uo=4"
+      },
+      "spotify": {
+        "url": "https://open.spotify.com/album/2Rosrqy5gnHaKLrh2ctnVq"
       }
     },
     "album_art": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/31/15/15/31151512-97d0-6abd-6218-b9800d9b71bc/06UMGIM02037.rgb.jpg/100x100bb.jpg",
