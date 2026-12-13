@@ -732,7 +732,8 @@ function select(g,id,mode='current'){
  if (!url) continue;
  const albumUrl = new URL(url);
  if (albumUrl.origin !== 'https://' + host || !albumUrl.pathname.includes('/album/') || albumUrl.searchParams.has('i')) continue;
- button($('album'), 'Play ' + label, () => {
+ const actionLabel = key === 'spotify' ? 'Preview Spotify album' : 'Play ' + label;
+ button($('album'), actionLabel, () => {
   Race2Player.update({ song: g.edition || g.movie, artist: label, media: { [key]: { url } } });
   Race2Player.play(key);
  }, key);
