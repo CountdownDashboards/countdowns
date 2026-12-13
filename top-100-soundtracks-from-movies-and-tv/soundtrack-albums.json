@@ -12618,5 +12618,806 @@
         "url": "https://open.spotify.com/album/3Tij2oa4FJWd7Gk0pJaf0w"
       }
     }
+  },
+  "2": {
+    "album_links": {
+      "applemusic": {
+        "url": "https://music.apple.com/us/album/the-graduate-original-motion-picture-soundtrack/1463652542?uo=4"
+      }
+    },
+    "album_art": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/38/4b/c8/384bc80c-0617-cf55-b6f4-34cf4e30c11e/886447698648.jpg/100x100bb.jpg",
+    "edition": "The Graduate (Original Motion Picture Soundtrack)",
+    "listing": [
+      {
+        "id": "album-2-1",
+        "song": "The Sound of Silence (Electric Version)",
+        "artist": "Simon & Garfunkel",
+        "rank": 2,
+        "movie": "The Graduate",
+        "media": {
+          "applemusic": {
+            "id": "1463652551",
+            "url": "https://music.apple.com/us/album/the-sound-of-silence-electric-version/1463652542?i=1463652551&uo=4"
+          }
+        },
+        "position": 1,
+        "playedId": null,
+        "duration": 187451
+      },
+      {
+        "id": "album-2-2",
+        "song": "The Singleman Party Foxtrot",
+        "artist": "Dave Grusin",
+        "rank": 2,
+        "movie": "The Graduate",
+        "media": {
+          "applemusic": {
+            "id": "1463652558",
+            "url": "https://music.apple.com/us/album/the-singleman-party-foxtrot/1463652542?i=1463652558&uo=4"
+          }
+        },
+        "position": 2,
+        "playedId": null,
+        "duration": 173720
+      },
+      {
+        "id": "album-2-3",
+        "song": "Mrs. Robinson (Version 1)",
+        "artist": "Simon & Garfunkel",
+        "rank": 2,
+        "movie": "The Graduate",
+        "media": {
+          "applemusic": {
+            "id": "1463652726",
+            "url": "https://music.apple.com/us/album/mrs-robinson-version-1/1463652542?i=1463652726&uo=4"
+          }
+        },
+        "position": 3,
+        "playedId": null,
+        "duration": 76354
+      },
+      {
+        "id": "album-2-4",
+        "song": "Sunporch Cha-Cha-Cha",
+        "artist": "Dave Grusin",
+        "rank": 2,
+        "movie": "The Graduate",
+        "media": {
+          "applemusic": {
+            "id": "1463652727",
+            "url": "https://music.apple.com/us/album/sunporch-cha-cha-cha/1463652542?i=1463652727&uo=4"
+          }
+        },
+        "position": 4,
+        "playedId": null,
+        "duration": 173549
+      },
+      {
+        "id": "album-2-5",
+        "song": "Scarborough Fair / Canticle (Interlude)",
+        "artist": "Simon & Garfunkel",
+        "rank": 2,
+        "movie": "The Graduate",
+        "media": {
+          "applemusic": {
+            "id": "1463652728",
+            "url": "https://music.apple.com/us/album/scarborough-fair-canticle-interlude/1463652542?i=1463652728&uo=4"
+          }
+        },
+        "position": 5,
+        "playedId": null,
+        "duration": 104068
+      },
+      {
+        "id": "album-2-6",
+        "song": "On the Strip",
+        "artist": "Dave Grusin",
+        "rank": 2,
+        "movie": "The Graduate",
+        "media": {
+          "applemusic": {
+            "id": "1463652730",
+            "url": "https://music.apple.com/us/album/on-the-strip/1463652542?i=1463652730&uo=4"
+          }
+        },
+        "position": 6,
+        "playedId": null,
+        "duration": 121798
+      },
+      {
+        "id": "album-2-7",
+        "song": "April Come She Will",
+        "artist": "Simon & Garfunkel",
+        "rank": 2,
+        "movie": "The Graduate",
+        "media": {
+          "applemusic": {
+            "id": "1463652741",
+            "url": "https://music.apple.com/us/album/april-come-she-will/1463652542?i=1463652741&uo=4"
+          }
+        },
+        "position": 7,
+        "playedId": null,
+        "duration": 112241
+      },
+      {
+        "id": "album-2-8",
+        "song": "The Folks",
+        "artist": "Dave Grusin",
+        "rank": 2,
+        "movie": "The Graduate",
+        "media": {
+          "applemusic": {
+            "id": "1463652743",
+            "url": "https://music.apple.com/us/album/the-folks/1463652542?i=1463652743&uo=4"
+          }
+        },
+        "position": 8,
+        "playedId": null,
+        "duration": 148322
+      },
+      {
+        "id": "album-2-9",
+        "song": "Scarborough Fair / Canticle (Extended Version)",
+        "artist": "Simon & Garfunkel",
+        "rank": 2,
+        "movie": "The Graduate",
+        "media": {
+          "applemusic": {
+            "id": "1463652898",
+            "url": "https://music.apple.com/us/album/scarborough-fair-canticle-extended-version/1463652542?i=1463652898&uo=4"
+          }
+        },
+        "position": 9,
+        "playedId": null,
+        "duration": 382666
+      },
+      {
+        "id": "album-2-10",
+        "song": "A Great Effect",
+        "artist": "Dave Grusin",
+        "rank": 2,
+        "movie": "The Graduate",
+        "media": {
+          "applemusic": {
+            "id": "1463652902",
+            "url": "https://music.apple.com/us/album/a-great-effect/1463652542?i=1463652902&uo=4"
+          }
+        },
+        "position": 10,
+        "playedId": null,
+        "duration": 247689
+      },
+      {
+        "id": "album-2-11",
+        "song": "The Big Bright Green Pleasure Machine (Alternate Version)",
+        "artist": "Simon & Garfunkel",
+        "rank": 2,
+        "movie": "The Graduate",
+        "media": {
+          "applemusic": {
+            "id": "1463652912",
+            "url": "https://music.apple.com/us/album/the-big-bright-green-pleasure-machine-alternate-version/1463652542?i=1463652912&uo=4"
+          }
+        },
+        "position": 11,
+        "playedId": null,
+        "duration": 106058
+      },
+      {
+        "id": "album-2-12",
+        "song": "Whew",
+        "artist": "Dave Grusin",
+        "rank": 2,
+        "movie": "The Graduate",
+        "media": {
+          "applemusic": {
+            "id": "1463652918",
+            "url": "https://music.apple.com/us/album/whew/1463652542?i=1463652918&uo=4"
+          }
+        },
+        "position": 12,
+        "playedId": null,
+        "duration": 133207
+      },
+      {
+        "id": "album-2-13",
+        "song": "Mrs. Robinson (Version 2)",
+        "artist": "Simon & Garfunkel",
+        "rank": 2,
+        "movie": "The Graduate",
+        "media": {
+          "applemusic": {
+            "id": "1463652924",
+            "url": "https://music.apple.com/us/album/mrs-robinson-version-2/1463652542?i=1463652924&uo=4"
+          }
+        },
+        "position": 13,
+        "playedId": null,
+        "duration": 73941
+      },
+      {
+        "id": "album-2-14",
+        "song": "The Sound of Silence (Reprise)",
+        "artist": "Simon & Garfunkel",
+        "rank": 2,
+        "movie": "The Graduate",
+        "media": {
+          "applemusic": {
+            "id": "1463653077",
+            "url": "https://music.apple.com/us/album/the-sound-of-silence-reprise/1463652542?i=1463653077&uo=4"
+          }
+        },
+        "position": 14,
+        "playedId": null,
+        "duration": 186787
+      }
+    ]
+  },
+  "3": {
+    "album_links": {
+      "applemusic": {
+        "url": "https://music.apple.com/us/album/garden-state-music-from-the-motion-picture/153445128?uo=4"
+      }
+    },
+    "album_art": "https://is1-ssl.mzstatic.com/image/thumb/Features/d8/3a/0c/dj.rwbqmicn.jpg/100x100bb.jpg",
+    "edition": "Garden State (Music from the Motion Picture)",
+    "listing": [
+      {
+        "id": "album-3-1",
+        "song": "Don't Panic",
+        "artist": "Coldplay",
+        "rank": 3,
+        "movie": "Garden State",
+        "media": {
+          "applemusic": {
+            "id": "153445230",
+            "url": "https://music.apple.com/us/album/dont-panic/153445128?i=153445230&uo=4"
+          }
+        },
+        "position": 1,
+        "playedId": null,
+        "duration": 136440
+      },
+      {
+        "id": "album-3-2",
+        "song": "Caring Is Creepy",
+        "artist": "The Shins",
+        "rank": 3,
+        "movie": "Garden State",
+        "media": {
+          "applemusic": {
+            "id": "153445291",
+            "url": "https://music.apple.com/us/album/caring-is-creepy/153445128?i=153445291&uo=4"
+          }
+        },
+        "position": 2,
+        "playedId": null,
+        "duration": 199147
+      },
+      {
+        "id": "album-3-3",
+        "song": "In the Waiting Line",
+        "artist": "Zero 7",
+        "rank": 3,
+        "movie": "Garden State",
+        "media": {
+          "applemusic": {
+            "id": "153445309",
+            "url": "https://music.apple.com/us/album/in-the-waiting-line/153445128?i=153445309&uo=4"
+          }
+        },
+        "position": 3,
+        "playedId": null,
+        "duration": 271813
+      },
+      {
+        "id": "album-3-4",
+        "song": "New Slang",
+        "artist": "The Shins",
+        "rank": 3,
+        "movie": "Garden State",
+        "media": {
+          "applemusic": {
+            "id": "153445410",
+            "url": "https://music.apple.com/us/album/new-slang/153445128?i=153445410&uo=4"
+          }
+        },
+        "position": 4,
+        "playedId": "air-f8428630ab30c28c",
+        "duration": 229080
+      },
+      {
+        "id": "album-3-5",
+        "song": "I Just Don't Think I'll Ever Get Over You",
+        "artist": "Colin Hay",
+        "rank": 3,
+        "movie": "Garden State",
+        "media": {
+          "applemusic": {
+            "id": "153445426",
+            "url": "https://music.apple.com/us/album/i-just-dont-think-ill-ever-get-over-you/153445128?i=153445426&uo=4"
+          }
+        },
+        "position": 5,
+        "playedId": null,
+        "duration": 317693
+      },
+      {
+        "id": "album-3-6",
+        "song": "Blue Eyes",
+        "artist": "Cary Brothers",
+        "rank": 3,
+        "movie": "Garden State",
+        "media": {
+          "applemusic": {
+            "id": "153445459",
+            "url": "https://music.apple.com/us/album/blue-eyes/153445128?i=153445459&uo=4"
+          }
+        },
+        "position": 6,
+        "playedId": null,
+        "duration": 257440
+      },
+      {
+        "id": "album-3-7",
+        "song": "Fair",
+        "artist": "Remy Zero",
+        "rank": 3,
+        "movie": "Garden State",
+        "media": {
+          "applemusic": {
+            "id": "153445471",
+            "url": "https://music.apple.com/us/album/fair/153445128?i=153445471&uo=4"
+          }
+        },
+        "position": 7,
+        "playedId": null,
+        "duration": 233747
+      },
+      {
+        "id": "album-3-8",
+        "song": "One of These Things First",
+        "artist": "Nick Drake",
+        "rank": 3,
+        "movie": "Garden State",
+        "media": {
+          "applemusic": {
+            "id": "153445484",
+            "url": "https://music.apple.com/us/album/one-of-these-things-first/153445128?i=153445484&uo=4"
+          }
+        },
+        "position": 8,
+        "playedId": null,
+        "duration": 288867
+      },
+      {
+        "id": "album-3-9",
+        "song": "Lebanese Blonde",
+        "artist": "Thievery Corporation",
+        "rank": 3,
+        "movie": "Garden State",
+        "media": {
+          "applemusic": {
+            "id": "153445536",
+            "url": "https://music.apple.com/us/album/lebanese-blonde/153445128?i=153445536&uo=4"
+          }
+        },
+        "position": 9,
+        "playedId": null,
+        "duration": 286480
+      },
+      {
+        "id": "album-3-10",
+        "song": "The Only Living Boy in New York",
+        "artist": "Simon & Garfunkel",
+        "rank": 3,
+        "movie": "Garden State",
+        "media": {
+          "applemusic": {
+            "id": "153445585",
+            "url": "https://music.apple.com/us/album/the-only-living-boy-in-new-york/153445128?i=153445585&uo=4"
+          }
+        },
+        "position": 10,
+        "playedId": "air-316c0873661c6116",
+        "duration": 237373
+      },
+      {
+        "id": "album-3-11",
+        "song": "Such Great Heights",
+        "artist": "Iron & Wine",
+        "rank": 3,
+        "movie": "Garden State",
+        "media": {
+          "applemusic": {
+            "id": "153445610",
+            "url": "https://music.apple.com/us/album/such-great-heights/153445128?i=153445610&uo=4"
+          }
+        },
+        "position": 11,
+        "playedId": null,
+        "duration": 250520
+      },
+      {
+        "id": "album-3-12",
+        "song": "Let Go",
+        "artist": "Frou Frou",
+        "rank": 3,
+        "movie": "Garden State",
+        "media": {
+          "applemusic": {
+            "id": "153445633",
+            "url": "https://music.apple.com/us/album/let-go/153445128?i=153445633&uo=4"
+          }
+        },
+        "position": 12,
+        "playedId": "air-c2d61c5d1aa3ef3a",
+        "duration": 251640
+      },
+      {
+        "id": "album-3-13",
+        "song": "Winding Road",
+        "artist": "Bonnie Somerville",
+        "rank": 3,
+        "movie": "Garden State",
+        "media": {
+          "applemusic": {
+            "id": "153445727",
+            "url": "https://music.apple.com/us/album/winding-road/153445128?i=153445727&uo=4"
+          }
+        },
+        "position": 13,
+        "playedId": null,
+        "duration": 207360
+      }
+    ]
+  },
+  "4": {
+    "album_links": {
+      "applemusic": {
+        "url": "https://music.apple.com/us/album/saturday-night-fever-the-original-movie-soundtrack/1442259177?uo=4"
+      }
+    },
+    "album_art": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/45/db/1d/45db1dac-fe00-3681-b216-266deea6e4cc/17UM1IM26789.rgb.jpg/100x100bb.jpg",
+    "edition": "Saturday Night Fever (The Original Movie Soundtrack) [Deluxe Edition]",
+    "listing": [
+      {
+        "id": "album-4-1",
+        "song": "Stayin' Alive",
+        "artist": "Bee Gees",
+        "rank": 4,
+        "movie": "Saturday Night Fever",
+        "media": {
+          "applemusic": {
+            "id": "1442259185",
+            "url": "https://music.apple.com/us/album/stayin-alive/1442259177?i=1442259185&uo=4"
+          }
+        },
+        "position": 1,
+        "playedId": "air-2717bffbdcec11b8",
+        "duration": 284067
+      },
+      {
+        "id": "album-4-2",
+        "song": "How Deep Is Your Love",
+        "artist": "Bee Gees",
+        "rank": 4,
+        "movie": "Saturday Night Fever",
+        "media": {
+          "applemusic": {
+            "id": "1442259189",
+            "url": "https://music.apple.com/us/album/how-deep-is-your-love/1442259177?i=1442259189&uo=4"
+          }
+        },
+        "position": 2,
+        "playedId": "air-2a33b62e4f109a5b",
+        "duration": 243933
+      },
+      {
+        "id": "album-4-3",
+        "song": "Night Fever",
+        "artist": "Bee Gees",
+        "rank": 4,
+        "movie": "Saturday Night Fever",
+        "media": {
+          "applemusic": {
+            "id": "1442259373",
+            "url": "https://music.apple.com/us/album/night-fever/1442259177?i=1442259373&uo=4"
+          }
+        },
+        "position": 3,
+        "playedId": "air-d8bbdb62e52a3588",
+        "duration": 211640
+      },
+      {
+        "id": "album-4-4",
+        "song": "More Than A Woman",
+        "artist": "Bee Gees",
+        "rank": 4,
+        "movie": "Saturday Night Fever",
+        "media": {
+          "applemusic": {
+            "id": "1442259374",
+            "url": "https://music.apple.com/us/album/more-than-a-woman/1442259177?i=1442259374&uo=4"
+          }
+        },
+        "position": 4,
+        "playedId": null,
+        "duration": 196440
+      },
+      {
+        "id": "album-4-5",
+        "song": "If I Can't Have You",
+        "artist": "Yvonne Elliman",
+        "rank": 4,
+        "movie": "Saturday Night Fever",
+        "media": {
+          "applemusic": {
+            "id": "1442259379",
+            "url": "https://music.apple.com/us/album/if-i-cant-have-you/1442259177?i=1442259379&uo=4"
+          }
+        },
+        "position": 5,
+        "playedId": null,
+        "duration": 178067
+      },
+      {
+        "id": "album-4-6",
+        "song": "A Fifth of Beethoven",
+        "artist": "Walter Murphy",
+        "rank": 4,
+        "movie": "Saturday Night Fever",
+        "media": {
+          "applemusic": {
+            "id": "1442259389",
+            "url": "https://music.apple.com/us/album/a-fifth-of-beethoven/1442259177?i=1442259389&uo=4"
+          }
+        },
+        "position": 6,
+        "playedId": null,
+        "duration": 182533
+      },
+      {
+        "id": "album-4-7",
+        "song": "More Than a Woman",
+        "artist": "Tavares",
+        "rank": 4,
+        "movie": "Saturday Night Fever",
+        "media": {
+          "applemusic": {
+            "id": "1442259394",
+            "url": "https://music.apple.com/us/album/more-than-a-woman/1442259177?i=1442259394&uo=4"
+          }
+        },
+        "position": 7,
+        "playedId": null,
+        "duration": 196040
+      },
+      {
+        "id": "album-4-8",
+        "song": "Manhattan Skyline",
+        "artist": "David Shire",
+        "rank": 4,
+        "movie": "Saturday Night Fever",
+        "media": {
+          "applemusic": {
+            "id": "1442259398",
+            "url": "https://music.apple.com/us/album/manhattan-skyline/1442259177?i=1442259398&uo=4"
+          }
+        },
+        "position": 8,
+        "playedId": null,
+        "duration": 283107
+      },
+      {
+        "id": "album-4-9",
+        "song": "Calypso Breakdown",
+        "artist": "Ralph Mcdonald",
+        "rank": 4,
+        "movie": "Saturday Night Fever",
+        "media": {
+          "applemusic": {
+            "id": "1442259400",
+            "url": "https://music.apple.com/us/album/calypso-breakdown/1442259177?i=1442259400&uo=4"
+          }
+        },
+        "position": 9,
+        "playedId": null,
+        "duration": 469827
+      },
+      {
+        "id": "album-4-10",
+        "song": "Night On Disco Mountain",
+        "artist": "David Shire",
+        "rank": 4,
+        "movie": "Saturday Night Fever",
+        "media": {
+          "applemusic": {
+            "id": "1442259495",
+            "url": "https://music.apple.com/us/album/night-on-disco-mountain/1442259177?i=1442259495&uo=4"
+          }
+        },
+        "position": 10,
+        "playedId": null,
+        "duration": 312307
+      },
+      {
+        "id": "album-4-11",
+        "song": "Open Sesame",
+        "artist": "Kool & The Gang",
+        "rank": 4,
+        "movie": "Saturday Night Fever",
+        "media": {
+          "applemusic": {
+            "id": "1442259498",
+            "url": "https://music.apple.com/us/album/open-sesame/1442259177?i=1442259498&uo=4"
+          }
+        },
+        "position": 11,
+        "playedId": null,
+        "duration": 239573
+      },
+      {
+        "id": "album-4-12",
+        "song": "Jive Talkin'",
+        "artist": "Bee Gees",
+        "rank": 4,
+        "movie": "Saturday Night Fever",
+        "media": {
+          "applemusic": {
+            "id": "1442259506",
+            "url": "https://music.apple.com/us/album/jive-talkin/1442259177?i=1442259506&uo=4"
+          }
+        },
+        "position": 12,
+        "playedId": null,
+        "duration": 223333
+      },
+      {
+        "id": "album-4-13",
+        "song": "You Should Be Dancing (Edit)",
+        "artist": "Bee Gees",
+        "rank": 4,
+        "movie": "Saturday Night Fever",
+        "media": {
+          "applemusic": {
+            "id": "1442259507",
+            "url": "https://music.apple.com/us/album/you-should-be-dancing-edit/1442259177?i=1442259507&uo=4"
+          }
+        },
+        "position": 13,
+        "playedId": null,
+        "duration": 253867
+      },
+      {
+        "id": "album-4-14",
+        "song": "Boogie Shoes",
+        "artist": "KC and the Sunshine Band",
+        "rank": 4,
+        "movie": "Saturday Night Fever",
+        "media": {
+          "applemusic": {
+            "id": "1442259519",
+            "url": "https://music.apple.com/us/album/boogie-shoes/1442259177?i=1442259519&uo=4"
+          }
+        },
+        "position": 14,
+        "playedId": null,
+        "duration": 136240
+      },
+      {
+        "id": "album-4-15",
+        "song": "Salsation",
+        "artist": "David Shire",
+        "rank": 4,
+        "movie": "Saturday Night Fever",
+        "media": {
+          "applemusic": {
+            "id": "1442259623",
+            "url": "https://music.apple.com/us/album/salsation/1442259177?i=1442259623&uo=4"
+          }
+        },
+        "position": 15,
+        "playedId": null,
+        "duration": 230667
+      },
+      {
+        "id": "album-4-16",
+        "song": "K-Jee",
+        "artist": "MFSB",
+        "rank": 4,
+        "movie": "Saturday Night Fever",
+        "media": {
+          "applemusic": {
+            "id": "1442259627",
+            "url": "https://music.apple.com/us/album/k-jee/1442259177?i=1442259627&uo=4"
+          }
+        },
+        "position": 16,
+        "playedId": null,
+        "duration": 253133
+      },
+      {
+        "id": "album-4-17",
+        "song": "Disco Inferno",
+        "artist": "The Trammps",
+        "rank": 4,
+        "movie": "Saturday Night Fever",
+        "media": {
+          "applemusic": {
+            "id": "1442259630",
+            "url": "https://music.apple.com/us/album/disco-inferno/1442259177?i=1442259630&uo=4"
+          }
+        },
+        "position": 17,
+        "playedId": null,
+        "duration": 650867
+      },
+      {
+        "id": "album-4-18",
+        "song": "Stayin’ Alive (Serban Mix)",
+        "artist": "Bee Gees",
+        "rank": 4,
+        "movie": "Saturday Night Fever",
+        "media": {
+          "applemusic": {
+            "id": "1442259638",
+            "url": "https://music.apple.com/us/album/stayin-alive-serban-mix/1442259177?i=1442259638&uo=4"
+          }
+        },
+        "position": 18,
+        "playedId": null,
+        "duration": 297925
+      },
+      {
+        "id": "album-4-19",
+        "song": "Night Fever (Serban Mix)",
+        "artist": "Bee Gees",
+        "rank": 4,
+        "movie": "Saturday Night Fever",
+        "media": {
+          "applemusic": {
+            "id": "1442259731",
+            "url": "https://music.apple.com/us/album/night-fever-serban-mix/1442259177?i=1442259731&uo=4"
+          }
+        },
+        "position": 19,
+        "playedId": null,
+        "duration": 213706
+      },
+      {
+        "id": "album-4-20",
+        "song": "How Deep Is Your Love (Serban Mix)",
+        "artist": "Bee Gees",
+        "rank": 4,
+        "movie": "Saturday Night Fever",
+        "media": {
+          "applemusic": {
+            "id": "1442259733",
+            "url": "https://music.apple.com/us/album/how-deep-is-your-love-serban-mix/1442259177?i=1442259733&uo=4"
+          }
+        },
+        "position": 20,
+        "playedId": null,
+        "duration": 246241
+      },
+      {
+        "id": "album-4-21",
+        "song": "You Should Be Dancing (Serban Mix)",
+        "artist": "Bee Gees",
+        "rank": 4,
+        "movie": "Saturday Night Fever",
+        "media": {
+          "applemusic": {
+            "id": "1442259739",
+            "url": "https://music.apple.com/us/album/you-should-be-dancing-serban-mix/1442259177?i=1442259739&uo=4"
+          }
+        },
+        "position": 21,
+        "playedId": null,
+        "duration": 254607
+      }
+    ]
   }
 }

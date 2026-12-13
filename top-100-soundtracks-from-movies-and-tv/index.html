@@ -97,18 +97,30 @@ h3{margin:6px 0;font-size:clamp(18px,1.65vw,26px);line-height:1.18}
 #detail .soundtrack-actions button,#detail .soundtrack-actions a {font-weight:400;font-size:11px;padding:4px 8px}
 .entry strong {font-weight:550}
 .dir strong {font-weight:500}
-#results #rows {container-type:inline-size}
-article.entry {padding:9px 8px}
-article.entry .actions {margin-top:5px}
-@container (min-width:480px) {
- article.entry {
-  display:grid;
-  grid-template-columns:minmax(0, 1fr) minmax(0, 52%);
-  align-items:center;
-  gap:10px;
- }
- article.entry .actions {justify-content:flex-end;margin-top:0}
+article.entry {
+ display:flex;
+ flex-wrap:wrap;
+ align-items:baseline;
+ justify-content:space-between;
+ gap:3px 10px;
+ padding:4px 8px;
 }
+.entry .track-details {
+ flex:1 1 auto;
+ min-width:0;
+ line-height:1.4;
+}
+.entry .track-details strong,
+.entry .track-details .artist,
+.entry .track-details small {display:inline;margin:0}
+.entry .track-details strong {font-size:13px}
+.entry .track-details .artist {font-size:12px}
+.entry .track-details small {font-size:11px}
+.entry .track-details .artist::before,
+.entry .track-details small::before {content:" · "}
+article.entry .actions {margin:0;gap:4px}
+article.entry .actions:empty {display:none}
+article.entry .actions button {padding:3px 7px;font-size:11px}
 </style></head>
 <body><main>
 <header><h1>WXPN Top 100 Soundtracks from Movies &amp; TV</h1>
@@ -770,7 +782,7 @@ function results(id){
  if(!matches.length)box.innerHTML='<p class="entry">No matches. Try another title or artist.</p>';
  for(const s of matches){
   const el=document.createElement('article');el.className='entry';el.dataset.id=s.id;
-  el.innerHTML='<div class="track-details"><strong>'+esc(s.song)+'</strong><div class="artist">'+esc(s.artist)+'</div><small>'+esc((multi?'#'+s.rank+' · '+s.movie+' · ':'')+(s.timeslice||'').slice(11,16))+' ET</small></div>';
+  el.innerHTML='<div class="track-details"><strong>'+esc(s.song)+'</strong> <span class="artist">'+esc(s.artist)+'</span> <small>'+esc((multi?'#'+s.rank+' · '+s.movie+' · ':'')+(s.timeslice||'').slice(11,16))+' ET</small></div>';
   if(s.position){
    const seconds=Math.round(s.duration/1000);
    el.querySelector('small').textContent='Track '+s.position+(seconds?' · '+Math.floor(seconds/60)+':'+String(seconds%60).padStart(2,'0'):'')+(s.playedId?' · Played title':'');
