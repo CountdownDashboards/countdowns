@@ -11271,6 +11271,9 @@
     "album_links": {
       "applemusic": {
         "url": "https://music.apple.com/us/album/purple-rain/1746833068?uo=4"
+      },
+      "spotify": {
+        "url": "https://open.spotify.com/album/2umoqwMrmjBBPeaqgYu6J9"
       }
     },
     "album_art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/00/17/f2/0017f24f-e580-b77a-71a8-1bc7b75881bf/603497822065.jpg/100x100bb.jpg",
@@ -11426,6 +11429,9 @@
     "album_links": {
       "applemusic": {
         "url": "https://music.apple.com/us/album/the-sopranos-music-from-the-hbo-original-series/192770592?uo=4"
+      },
+      "spotify": {
+        "url": "https://open.spotify.com/album/0jnMVGfA1wtX8cB8wIjyZq"
       }
     },
     "album_art": "https://is1-ssl.mzstatic.com/image/thumb/Features/cb/63/48/dj.ngeierrl.jpg/100x100bb.jpg",
@@ -11661,6 +11667,9 @@
     "album_links": {
       "applemusic": {
         "url": "https://music.apple.com/us/album/almost-famous-music-from-the-motion-picture/1434905226?uo=4"
+      },
+      "spotify": {
+        "url": "https://open.spotify.com/album/3oNY3UpmcQQ4TAicUcKkdf"
       }
     },
     "album_art": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/22/3e/b5/223eb5dd-bb8a-379c-15ec-9c650332bbb9/06UMGIM73032.rgb.jpg/100x100bb.jpg",
@@ -11944,6 +11953,9 @@
     "album_links": {
       "applemusic": {
         "url": "https://music.apple.com/us/album/o-brother-where-art-thou-music-from-the-motion-picture/1469575447?uo=4"
+      },
+      "spotify": {
+        "url": "https://open.spotify.com/album/7gzX88qS3Vx2r87g5pbdfJ"
       }
     },
     "album_art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/6c/9b/66/6c9b6682-cdbd-7454-4f3b-69a9fcc74b5b/06UMGIM06980.rgb.jpg/100x100bb.jpg",
@@ -12430,6 +12442,9 @@
     "album_links": {
       "applemusic": {
         "url": "https://music.apple.com/us/album/pretty-in-pink-original-motion-picture-soundtrack/1440839065?uo=4"
+      },
+      "spotify": {
+        "url": "https://open.spotify.com/album/0Q0SN4tLsKMec6pAD4EzGY"
       }
     },
     "album_art": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/17/25/9f/17259f39-9a27-d805-83f1-88a14942d991/00602547752000.rgb.jpg/100x100bb.jpg",
@@ -12596,5 +12611,12 @@
         "duration": 111957
       }
     ]
+  },
+  "11": {
+    "album_links": {
+      "spotify": {
+        "url": "https://open.spotify.com/album/3Tij2oa4FJWd7Gk0pJaf0w"
+      }
+    }
   }
 }
