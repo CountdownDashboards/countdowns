@@ -1,0 +1,870 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Top 100 Soundtracks from Movies &amp; TV • Countdown Dashboards</title>
+<meta name="description" content="Explore WXPN’s 2026 Top 100 Soundtracks from Movies and TV. Browse the broadcast, listen to songs and explore the ranked soundtracks.">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#111;color:#eee;font:13px/1.35 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;--gold:#ffd54a;--muted:#aaa;--line:#333;--mint:#99dbbd}
+button,input,a{color:inherit;font:inherit}a:hover{color:#ffd54a}
+button,.btn{cursor:pointer;font-size:11px;padding:3px 8px;border-radius:999px;background:#262626;border:1px solid #444;text-decoration:none}
+button:hover,.btn:hover{background:#393939}button:disabled{opacity:.4;cursor:default}:focus-visible{outline:2px solid #ffd54a;outline-offset:-2px}
+h1,h2,p{margin:0}h1{font-size:20px;font-weight:600;color:#f5f5f5;text-align:center;padding:6px 0}
+h2{font-size:13px;font-weight:600;text-align:center;color:#f0f0f0;flex:1}
+header{padding:0 6px 7px;border-bottom:1px solid #222}
+.row,.floating-bar,.controls{display:flex;align-items:center;gap:6px}.wrap{flex-wrap:wrap}
+.controls{max-width:780px;margin:auto;padding:5px 12px;border:1px solid #333;border-radius:999px;background:#222;white-space:nowrap}
+.rail{flex:1;min-width:40px;accent-color:#5798ce}.navbtn{font-size:16px;line-height:17px}
+#counts{font-size:12px;font-variant-numeric:tabular-nums}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr) minmax(0,1fr);gap:6px;padding:6px}
+.hidden,[hidden]{display:none!important}.floating-player{position:fixed;bottom:14px;left:50%;transform:translateX(-50%);width:var(--player-width, min(680px, calc(100% - 28px)));z-index:9;box-shadow:0 12px 45px #000a;max-height:88vh;overflow:auto}.floating-bar{padding:12px 12px 0;font-weight:600}.floating-title{flex:1}.player-links{display:flex;flex-wrap:wrap;gap:12px;font-size:12px;margin-top:10px}.youtube-player-shell{aspect-ratio:16/9;position:relative}.youtube-player-shell iframe,.youtube-loading-poster{width:100%;height:100%;position:absolute;inset:0}.youtube-ad-note{font-size:12px;color:var(--muted)}dialog{width:min(400px,95vw);overflow:auto}dialog::backdrop{background:#0009}dialog label{display:block;padding:9px 0}input[type=checkbox]{accent-color:var(--gold)}#status{color:var(--mint);font-size:13px}
+.window{position:relative;flex:1;min-height:120px}
+#directory{overflow-anchor:none;scroll-behavior:auto}
+.scroll{position:absolute;inset:0 16px 0 0;min-height:0;height:auto;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:none}
+.scroll::-webkit-scrollbar{display:none}
+.scroll:focus-visible{outline-offset:-3px}
+.track{position:absolute;right:3px;top:5px;bottom:5px;width:13px;background:#303139;border-radius:10px;touch-action:none;cursor:pointer}
+.thumb{position:absolute;left:2px;right:2px;background:#a6a7b1;border-radius:10px;cursor:grab}
+.track:hover .thumb,.track:active .thumb{background:var(--gold)}
+main{display:flex;flex-direction:column;height:100vh;height:100dvh;min-height:510px}
+#app,.grid{flex:1;min-height:0}#app{display:flex}.grid{grid-template-rows:minmax(0,1fr)}
+.box,.floating-player{min-width:0;overflow:hidden;background:#181818;color:#eee;border:1px solid #333;border-radius:6px;padding:4px 5px}
+.floating-player{overflow:auto}
+.box{display:flex;flex-direction:column}.box h2{flex:none;padding:5px 0 8px;border-bottom:1px solid #333}
+#detail{text-align:center;background:#202020;border-bottom:1px solid #444;padding:6px 4px 6px}
+#feature{padding:8px 4px 3px;overflow-wrap:anywhere}
+.cover{position:relative;display:grid;place-items:center;aspect-ratio:1;width:min(42%,17vh,130px);margin:0 auto 10px;background:#252525;box-shadow:0 1px 12px #0009;border-radius:8px;overflow:hidden;font-size:48px}
+.cover img{position:absolute;width:100%;height:100%;object-fit:cover}
+h3{margin:6px 0;font-size:clamp(18px,1.65vw,26px);line-height:1.18}
+.gold,.active .number{color:var(--gold)}.meta,small{color:#bbb}.meta{margin:6px auto;font-size:13px}
+.box #share,.actions button,.actions a{padding:5px 10px;font-size:12px}
+.toolbar{padding:8px 4px}.toolbar input{background:#101010;border:1px solid #444;border-radius:5px;padding:7px 9px;min-width:0;flex:1;font:inherit}
+.caption{padding:6px 5px;color:#bbb;font-size:12px;justify-content:space-between}
+.entry,.dir{padding:12px 8px;border:0;border-bottom:1px solid #333;border-radius:0;text-align:left;width:100%;background:none;overflow-wrap:anywhere}
+.dir{display:grid;grid-template-columns:32px 1fr auto 14px;align-items:center;gap:6px;font-size:13px;padding:10px 6px}
+.number{font-size:14px;text-align:center;font-variant-numeric:tabular-nums}
+.dir small{font-size:11px}.dir strong{font-weight:600}
+.active{background:#252525;box-shadow:inset 3px 0 var(--gold)}
+.entry strong{display:block;font-size:15px;line-height:1.3}.artist{font-size:14px;color:#ddd;margin-top:2px}
+.entry small{display:block;margin:3px 0;font-size:12px}
+.actions{margin-top:9px}.actions .spotify{color:#90e4a8}.youtube{color:#ffada6}
+.exports{justify-content:center;border-top:1px solid #333;padding:8px 0}.exports:empty{display:none}
+#results{align-self:start;max-height:100%}
+#results .window{flex:0 1 auto;min-height:0;display:flex}
+#results #rows{position:relative;inset:auto;width:100%;margin-right:16px}
+#results .exports{border-top:0}
+
+#status{text-align:center}
+#status:empty{height:0}
+.share-status{font-size:11px;color:#bbb}
+.share-status:empty{display:none}
+
+.mode{justify-content:center;padding:9px 0 0;gap:0}
+.mode button{padding:5px 18px;font-size:12px;border-radius:0 20px 20px 0}
+.mode button:first-child{border-radius:20px 0 0 20px}.mode button[aria-pressed="true"]{background:#385f88;color:white;border-color:#5788ba}
+#hint:empty{display:none}
+#hint{text-align:center;color:#aaa;font-size:11px;margin:4px 0}
+#chips{padding:0 4px;max-height:90px;overflow:auto}
+#chips button{color:var(--gold);overflow-wrap:anywhere}
+#facets section{padding:6px 4px;border-bottom:1px solid #333}
+.facetHead,.facet{width:100%;border:0;background:none;text-align:left;border-radius:3px}
+.facetHead{font-size:13px;font-weight:600;padding:5px 2px}
+.facet{display:grid;grid-template-columns:minmax(0,1fr) 30px;align-items:center;padding:4px;gap:5px;font-size:12px}
+.facet span{overflow-wrap:anywhere}.facet b{text-align:right;font-weight:500}
+.facet[aria-pressed=true]{color:var(--gold);background:#333}
+.more{margin:5px 2px}.dir{border-bottom:1px solid #333}.dir strong{overflow-wrap:anywhere}
+#summary{overflow-wrap:anywhere}
+@media(max-width:760px){
+ #results{max-height:min(70vh, 540px)}
+ main{height:auto}.grid{grid-template-columns:1fr;grid-template-rows:465px auto 490px}
+ h1{font-size:17px}.controls{flex-wrap:wrap;justify-content:center;border-radius:12px}.rail{min-width:40%}
+ .toolbar input{font-size:16px}.cover{width:min(36vw,135px)}
+ .actions button,.actions a,.toolbar button{padding:7px 9px}.dir{min-height:44px}.facet{padding:8px 4px}
+}
+
+#feature {
+ display:grid;
+ grid-template-columns:clamp(42px, 28%, 88px) minmax(0, 1fr);
+ align-items:start;
+ gap:10px;
+ text-align:left;
+}
+#feature .cover {width:100%;margin:0}
+#feature h3 {margin:0;font-size:16px;font-weight:550;line-height:1.25}
+#feature .meta {margin:4px 0}
+.soundtrack-actions {justify-content:flex-start;gap:6px;padding:11px 4px 0}
+#album {display:contents}
+#detail .soundtrack-actions button,#detail .soundtrack-actions a {font-weight:400;font-size:11px;padding:4px 8px}
+.entry strong {font-weight:550}
+.dir strong {font-weight:500}
+#results #rows {container-type:inline-size}
+article.entry {padding:9px 8px}
+article.entry .actions {margin-top:5px}
+@container (min-width:480px) {
+ article.entry {
+  display:grid;
+  grid-template-columns:minmax(0, 1fr) minmax(0, 52%);
+  align-items:center;
+  gap:10px;
+ }
+ article.entry .actions {justify-content:flex-end;margin-top:0}
+}
+</style></head>
+<body><main>
+<header><h1>WXPN Top 100 Soundtracks from Movies &amp; TV</h1>
+<div class="controls"><button id="prev" class="navbtn" aria-label="Previous in countdown">‹</button><button id="latest">Latest</button><button id="next" class="navbtn" aria-label="Next in countdown">›</button><input type="range" id="rail" class="rail" min="0" aria-label="Browse in countdown order"><span id="counts"></span></div></header>
+<p id="loading" role="status">Loading soundtracks…</p>
+<div id="app" hidden><div class="grid">
+<section class="box"><h2>Soundtracks</h2>
+<div class="caption row"><button id="order">100 → 1</button><span><span id="dirCount"></span></span><span>Songs</span></div>
+<div class="window"><div id="directory" class="scroll" tabindex="0" role="region" aria-label="Ranked soundtracks"></div><div class="track" aria-hidden="true"><div class="thumb"></div></div></div><div id="detail" role="region"><div id="feature" aria-live="polite"></div><div class="row wrap soundtrack-actions"><div id="album"></div><button id="share" hidden aria-label="Share soundtrack">Share</button></div>
+<div id="status" role="status"></div></div></section>
+<section class="box" id="results"><h2>Results</h2>
+<div class="mode row" role="group" aria-label="Track selection"><button id="played" aria-pressed="true">Played</button><button id="allTracks" aria-pressed="false" aria-describedby="hint">All</button></div>
+<p id="hint"></p>
+<div class="toolbar row"><input type="search" id="query" placeholder="Search all songs, artists, soundtracks…" aria-label="Search all songs and soundtracks"><button id="browse">Browse played</button><button id="clear" hidden>Clear</button></div>
+<div class="caption" id="summary" aria-live="polite"></div>
+<div class="window"><div id="rows" class="scroll" tabindex="0" role="region" aria-label="Song results"></div><div class="track" aria-hidden="true"><div class="thumb"></div></div></div>
+<div class="row wrap exports" id="exports"></div></section>
+<section class="box"><h2>Explore</h2>
+<div class="caption row"><span>Filter by soundtrack · counts are titles</span><button id="reset">Reset</button></div>
+<div id="chips" class="row wrap"></div>
+<div class="window"><div id="facets" class="scroll" tabindex="0" role="region" aria-label="Explore filters"></div><div class="track" aria-hidden="true"><div class="thumb"></div></div></div></section></div></div>
+
+</main>
+  <div id="floating-player" class="floating-player hidden" aria-live="polite">
+    <div class="floating-bar">
+      <div class="floating-title" id="floating-title">Now Playing</div>
+      <button id="player-sound-btn" class="hidden" type="button" aria-pressed="false">Turn sound on</button>
+      <button id="player-close-btn" type="button">Close</button>
+    </div>
+    <div style="padding:10px;">
+      <div id="floating-player-embed" class="player-embed"></div>
+      <div id="floating-player-links" class="player-links"></div>
+    </div>
+  </div>
+<script>
+const YOUTUBE_MUTED_STORAGE_KEY='greatest-movie-songs-youtube-muted',cleanLabelText=s=>String(s).trim()
+;
+function parseYouTubeUrl(candidate) {
+  try {
+    var url = new URL(candidate);
+    var host = url.hostname.toLowerCase();
+    var id = "";
+    if (host === "youtu.be") id = url.pathname.split("/").filter(Boolean)[0] || "";
+    else if (host === "youtube.com" || host.endsWith(".youtube.com")) {
+      id = url.pathname.indexOf("/embed/") === 0
+        ? url.pathname.split("/")[2] || ""
+        : url.searchParams.get("v") || "";
+    }
+    return /^[A-Za-z0-9_-]{11}$/.test(id) ? { id: id, url: url } : null;
+  } catch (err) { return null; }
+}
+
+function getYouTubeVideoId(youtube) {
+  if (!youtube || typeof youtube !== "object") return "";
+  var id = String(youtube.video_id || "").trim();
+  if (/^[A-Za-z0-9_-]{11}$/.test(id)) return id;
+  var parsed = parseYouTubeUrl(youtube.url) || parseYouTubeUrl(youtube.embed_src);
+  return parsed ? parsed.id : "";
+}
+
+function getYouTubeStartSeconds(youtube, videoId) {
+  if (!youtube || !videoId) return 0;
+  var candidates = [youtube.url, youtube.embed_src];
+  for (var i = 0; i < candidates.length; i++) {
+    var parsed = parseYouTubeUrl(candidates[i]);
+    if (!parsed || parsed.id !== videoId) continue;
+    var query = parsed.url.searchParams;
+    var raw = query.get("t") || query.get("start") || new URLSearchParams(parsed.url.hash.slice(1)).get("t") || "";
+    var seconds;
+    if (/^\d+$/.test(raw)) seconds = Number(raw);
+    else {
+      var parts = raw.match(/^(?:(\d+)h)?(?:(\d+)m)?(?:(\d+)s)?$/i);
+      if (!parts || !raw) continue;
+      seconds = Number(parts[1] || 0) * 3600 + Number(parts[2] || 0) * 60 + Number(parts[3] || 0);
+    }
+    if (Number.isSafeInteger(seconds) && seconds >= 0) return seconds;
+  }
+  return 0;
+}
+
+function getYouTubeSearchUrl(youtube, row) {
+  var supplied = youtube && typeof youtube.search_url === "string" ? youtube.search_url : "";
+  try {
+    var url = new URL(supplied);
+    if (url.protocol === "https:" && (url.hostname === "youtube.com" || url.hostname.endsWith(".youtube.com")) && url.pathname === "/results") {
+      return url.href;
+    }
+  } catch (err) { /* Build a search URL from the song details below. */ }
+
+  var parts = [row && row.artist, row && row.song, row && (row.movie || row.show)]
+    .filter(function(value) { return value != null && String(value).trim(); });
+  return "https://www.youtube.com/results?search_query=" + encodeURIComponent(parts.join(" "));
+}
+
+(function () {
+  if (window.Race2Player) return;
+
+  var state = { open: false, lastSong: null, youtubePlayer: null, youtubeMuted: true, youtubeMutePoll: null, youtubeRequestId: 0 };
+  var youtubeApiPromise = null;
+
+  function getSavedYouTubeMuted() {
+    try {
+      var saved = localStorage.getItem(YOUTUBE_MUTED_STORAGE_KEY);
+      return saved == null ? true : saved !== "false";
+    } catch (err) { return true; }
+  }
+
+  function saveYouTubeMuted(muted) {
+    state.youtubeMuted = !!muted;
+    try { localStorage.setItem(YOUTUBE_MUTED_STORAGE_KEY, state.youtubeMuted ? "true" : "false"); }
+    catch (err) { /* Storage may be unavailable; the current player still works. */ }
+    updateYouTubeSoundButton();
+  }
+
+  function updateYouTubeSoundButton() {
+    var button = document.getElementById("player-sound-btn");
+    if (!button) return;
+    button.textContent = state.youtubeMuted ? "Turn sound on" : "Mute sound";
+    button.setAttribute("aria-pressed", state.youtubeMuted ? "false" : "true");
+  }
+
+  function ensureYouTubeApi() {
+    if (window.YT && window.YT.Player) return Promise.resolve();
+    if (youtubeApiPromise) return youtubeApiPromise;
+    youtubeApiPromise = new Promise(function(resolve, reject) {
+      var previousCallback = window.onYouTubeIframeAPIReady;
+      window.onYouTubeIframeAPIReady = function() {
+        if (typeof previousCallback === "function") {
+          try { previousCallback(); } catch (err) { /* Preserve the player callback. */ }
+        }
+        resolve();
+      };
+      var script = document.createElement("script");
+      script.src = "https://www.youtube.com/iframe_api";
+      script.async = true;
+      script.onerror = function() {
+        youtubeApiPromise = null;
+        reject(new Error("Could not load the YouTube player API"));
+      };
+      document.head.appendChild(script);
+    });
+    return youtubeApiPromise;
+  }
+
+  function stopYouTubeMutePolling() {
+    if (state.youtubeMutePoll != null) window.clearInterval(state.youtubeMutePoll);
+    state.youtubeMutePoll = null;
+  }
+
+  function disposeYouTubePlayer() {
+    stopYouTubeMutePolling();
+    state.youtubeRequestId++;
+    if (state.youtubePlayer && typeof state.youtubePlayer.destroy === "function") {
+      try { state.youtubePlayer.destroy(); } catch (err) { /* The player may already be gone. */ }
+    }
+    state.youtubePlayer = null;
+    var soundButton = document.getElementById("player-sound-btn");
+    if (soundButton) {
+      soundButton.classList.add("hidden");
+      soundButton.disabled = true;
+    }
+  }
+
+  function showYouTubeMessage(message) {
+    var el = document.getElementById("youtube-player-message");
+    if (!el) return;
+    el.textContent = message || "";
+    el.classList.toggle("hidden", !message);
+  }
+
+  function startYouTubeMutePolling(player) {
+    stopYouTubeMutePolling();
+    state.youtubeMutePoll = window.setInterval(function() {
+      if (state.youtubePlayer !== player || !state.open || typeof player.isMuted !== "function") return;
+      try {
+        var actualMuted = player.isMuted();
+        if (actualMuted !== state.youtubeMuted) saveYouTubeMuted(actualMuted);
+      } catch (err) { /* Ignore transient cross-frame player errors. */ }
+    }, 750);
+  }
+
+  function createYouTubePoster(provider) {
+    var image = document.createElement("img");
+    image.src = "https://i.ytimg.com/vi/" + encodeURIComponent(provider.video_id) + "/hqdefault.jpg";
+    image.alt = "YouTube video thumbnail";
+    image.className = "youtube-loading-poster";
+    image.referrerPolicy = "no-referrer";
+    image.onerror = function() {
+      if (image.src.indexOf("mqdefault.jpg") === -1) {
+        image.src = "https://i.ytimg.com/vi/" + encodeURIComponent(provider.video_id) + "/mqdefault.jpg";
+      } else {
+        image.classList.add("hidden");
+      }
+    };
+
+    return image;
+  }
+
+  function createYouTubePlayer(provider, embedEl) {
+    var requestId = ++state.youtubeRequestId;
+    state.youtubeMuted = getSavedYouTubeMuted();
+    embedEl.innerHTML = '<div class="youtube-player-shell"><div id="youtube-player-target"></div></div><div class="youtube-ad-note">YouTube may show ads.</div><div id="youtube-player-message" class="youtube-player-message hidden" role="status" aria-live="polite"></div>';
+    var playerShell = embedEl.querySelector(".youtube-player-shell");
+    var poster = createYouTubePoster(provider);
+    playerShell.appendChild(poster);
+    var soundButton = document.getElementById("player-sound-btn");
+    if (soundButton) {
+      soundButton.classList.remove("hidden");
+      soundButton.disabled = true;
+      updateYouTubeSoundButton();
+    }
+    showYouTubeMessage("");
+    ensureYouTubeApi().then(function() {
+      if (requestId !== state.youtubeRequestId || !state.open || !embedEl.isConnected) return;
+      var player = new window.YT.Player("youtube-player-target", {
+        width: "100%",
+        height: provider.height || 220,
+        videoId: provider.video_id,
+        playerVars: { autoplay: 0, controls: 1, playsinline: 1, rel: 0, start: provider.start_seconds || 0 },
+        events: {
+          onReady: function(event) {
+            if (requestId !== state.youtubeRequestId || !state.open) return;
+            state.youtubePlayer = event.target;
+            state.youtubeMuted = getSavedYouTubeMuted();
+            if (state.youtubeMuted) event.target.mute();
+            else event.target.unMute();
+            if (poster.parentNode) poster.parentNode.removeChild(poster);
+            updateYouTubeSoundButton();
+            if (soundButton) soundButton.disabled = false;
+            startYouTubeMutePolling(event.target);
+            showYouTubeMessage("");
+            if (provider.playlist_ids) {
+              try {
+                event.target.loadPlaylist(provider.playlist_ids, 0, 0);
+              } catch (err) {
+                showYouTubeMessage("Could not start the playlist. Try the YouTube player controls.");
+              }
+            } else {
+              event.target.playVideo();
+            }
+          },
+          onAutoplayBlocked: function() {
+            if (requestId === state.youtubeRequestId && state.open) {
+              showYouTubeMessage("Playback was blocked. Press Play in the YouTube video.");
+            }
+          },
+          onError: function() {
+            if (requestId === state.youtubeRequestId && state.open) {
+              showYouTubeMessage(provider.playlist_ids ? "This video could not play here. Try Next in the YouTube player." : "This video could not play here. Try Open in YouTube below.");
+            }
+          },
+          onStateChange: function(event) {
+            if (requestId !== state.youtubeRequestId || !state.open || !provider.playlist_ids || event.data !== 1) return;
+            showYouTubeMessage("");
+            const list = event.target.getPlaylist();
+            const index = event.target.getPlaylistIndex();
+            const id = list && list[index];
+            const link = document.getElementById("youtube-playlist-current-link");
+            if (link && /^[A-Za-z0-9_-]{11}$/.test(id || "")) link.href = "https://www.youtube.com/watch?v=" + id;
+          }
+        }
+      });
+      state.youtubePlayer = player;
+    }).catch(function() {
+      if (requestId === state.youtubeRequestId && state.open) {
+        showYouTubeMessage("YouTube could not load. Try Open in YouTube below.");
+        if (soundButton) soundButton.classList.add("hidden");
+      }
+    });
+  }
+
+  function toggleYouTubeSound() {
+    var player = state.youtubePlayer;
+    if (!player) return;
+    var muted = true;
+    try { muted = player.isMuted(); } catch (err) { muted = state.youtubeMuted; }
+    if (muted) {
+      player.unMute();
+      saveYouTubeMuted(false);
+    } else {
+      player.mute();
+      saveYouTubeMuted(true);
+    }
+  }
+
+  function providerForKey(media, key) {
+    if (!media) return null;
+
+    if (key === "youtube") {
+      var videoId = getYouTubeVideoId(media.youtube);
+      return videoId ? {
+        key: "youtube",
+        video_id: videoId,
+        start_seconds: getYouTubeStartSeconds(media.youtube, videoId),
+        embed_src: "https://www.youtube.com/embed/" + videoId + "?controls=1&playsinline=1&rel=0",
+        height: 220
+      } : null;
+    }
+
+    if (key === "spotify") {
+      var sp = media.spotify;
+      if (!sp) return null;
+      const albumMatch = String(sp.url || "").match(/^https:\/\/open\.spotify\.com\/album\/([A-Za-z0-9]+)(?=[/?#]|$)/);
+      if (albumMatch) {
+        return { key: "spotify", embed_src: "https://open.spotify.com/embed/album/" + albumMatch[1], height: 352 };
+      }
+      var spotifyEmbed = sp.embed_src || "";
+      if (!spotifyEmbed && sp.id && /^[A-Za-z0-9]+$/.test(String(sp.id))) {
+        spotifyEmbed = "https://open.spotify.com/embed/track/" + encodeURIComponent(sp.id);
+      }
+      if (!spotifyEmbed && sp.url) {
+        var spotifyMatch = String(sp.url).match(/^https:\/\/open\.spotify\.com\/track\/([A-Za-z0-9]+)/);
+        if (spotifyMatch) spotifyEmbed = "https://open.spotify.com/embed/track/" + spotifyMatch[1];
+      }
+      return spotifyEmbed ? { key: "spotify", embed_src: spotifyEmbed, height: 152 } : null;
+    }
+
+    if (key === "applemusic") {
+      var am = media.applemusic || media.appleMusic || media.apple;
+      if (!am) return null;
+      var appleUrl = am.url || am.trackViewUrl;
+      if (appleUrl && typeof appleUrl === "string" && appleUrl.indexOf("music.apple.com") !== -1) {
+        var appleEmbed = appleUrl.replace("https://music.apple.com", "https://embed.music.apple.com")
+                                 .replace("http://music.apple.com", "https://embed.music.apple.com");
+        return { key: "applemusic", embed_src: appleEmbed, height: new URL(appleUrl).pathname.includes("/album/") && !new URL(appleUrl).searchParams.has("i") ? 350 : 175 };
+      }
+      if (am.previewUrl) return { key: "applemusic", audio_src: am.previewUrl, height: 60 };
+      return null;
+    }
+
+    if (key === "bandcamp" && media.bandcamp && media.bandcamp.embed_src) {
+      return { key: "bandcamp", embed_src: media.bandcamp.embed_src, height: 120 };
+    }
+    return null;
+  }
+
+  function pickProvider(media, preferredKey) {
+    var order = preferredKey ? [preferredKey] : ["youtube", "bandcamp", "spotify", "applemusic"];
+    for (var i = 0; i < order.length; i++) {
+      var provider = providerForKey(media, order[i]);
+      if (provider) return provider;
+    }
+    return null;
+  }
+
+  function setFloatingTitle(row) {
+    var el = document.getElementById("floating-title");
+    if (!el) return;
+    var t = cleanLabelText((row && row.song) || "");
+    var a = cleanLabelText((row && row.artist) || "");
+    el.textContent = (t && a) ? (t + " — " + a) : "Now Playing";
+  }
+
+  function setAttachedAvailability(row) {
+    var playBtn = document.getElementById("player-play-btn");
+    var msg = document.getElementById("player-unavailable-msg");
+    if (!playBtn || !msg) return;
+
+    var provider = pickProvider(row && row.media);
+    if (provider && (provider.audio_src || provider.embed_src)) {
+      playBtn.classList.remove("hidden");
+      playBtn.disabled = false;
+      playBtn.textContent = "Play";
+      msg.classList.add("hidden");
+      msg.textContent = "";
+    } else {
+      playBtn.classList.add("hidden");
+      msg.classList.remove("hidden");
+      msg.textContent = "Preview not available yet";
+    }
+  }
+
+  function renderFloating(row, provider) {
+    var embedEl = document.getElementById("floating-player-embed");
+    var linksEl = document.getElementById("floating-player-links");
+    if (!embedEl || !linksEl) return;
+
+    disposeYouTubePlayer();
+    if (provider && provider.key === "youtube" && provider.video_id) {
+      createYouTubePlayer(provider, embedEl);
+    } else if (provider && provider.audio_src) {
+      embedEl.innerHTML = "";
+      var audio = document.createElement("audio");
+      audio.controls = true;
+      audio.preload = "none";
+      audio.style.width = "100%";
+      audio.style.marginTop = "10px";
+      var src = document.createElement("source");
+      src.src = provider.audio_src;
+      audio.appendChild(src);
+      embedEl.appendChild(audio);
+    } else if (provider && provider.embed_src) {
+      embedEl.innerHTML =
+        '<iframe loading="lazy"' +
+        ' src="' + provider.embed_src + '"' +
+        ' style="width:100%;height:' + provider.height + 'px;border:0;border-radius:10px;margin-top:10px"' +
+        ' allow="autoplay; encrypted-media; fullscreen; picture-in-picture"' +
+        ' referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>';
+    } else {
+      embedEl.innerHTML = '<div class="song-meta" style="margin-top:10px;color:#aaa;">No embedded player available.</div>';
+    }
+
+    if (provider && provider.playlist_ids) {
+      linksEl.innerHTML = '<a id="youtube-playlist-current-link" target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=' + provider.video_id + '">Open video in YouTube</a>';
+      return;
+    }
+
+    var m = (row && row.media) ? row.media : {};
+    var links = [];
+    var youtubeId = getYouTubeVideoId(m.youtube);
+    var youtubeUrl = youtubeId ? "https://www.youtube.com/watch?v=" + youtubeId : getYouTubeSearchUrl(m.youtube, row);
+    var startSeconds = getYouTubeStartSeconds(m.youtube, youtubeId);
+    if (startSeconds) youtubeUrl += "&amp;t=" + startSeconds + "s";
+    if (youtubeId) links.push('<a target="_blank" rel="noopener" href="' + youtubeUrl + '">Open in YouTube</a>');
+    if (m.applemusic && (m.applemusic.url || m.applemusic.trackViewUrl)) links.push('<a target="_blank" rel="noopener" href="' + (m.applemusic.url || m.applemusic.trackViewUrl) + '">Open in Apple Music</a>');
+    if (m.spotify && m.spotify.url)  links.push('<a href="' + m.spotify.url + '">Open in Spotify</a>');
+    if (m.bandcamp && m.bandcamp.url) links.push('<a target="_blank" rel="noopener" href="' + m.bandcamp.url + '">Support on Bandcamp</a>');
+    linksEl.innerHTML = links.join("");
+  }
+
+  function open(row, provider) {
+    var floating = document.getElementById("floating-player");
+    if (!floating) return;
+    state.open = true;
+    floating.classList.remove("hidden");
+    setFloatingTitle(row);
+    renderFloating(row, provider);
+  }
+
+  function close() {
+    var floating = document.getElementById("floating-player");
+    if (!floating) return;
+    state.open = false;
+    floating.classList.add("hidden");
+    disposeYouTubePlayer();
+    var embedEl = document.getElementById("floating-player-embed");
+    if (embedEl) embedEl.innerHTML = "";
+  }
+
+  function play(preferredKey) {
+    var row = state.lastSong;
+    var provider = pickProvider(row && row.media, preferredKey);
+    if (!provider || (!provider.embed_src && !provider.audio_src)) return;
+    open(row, provider);
+    var playBtn = document.getElementById("player-play-btn");
+    if (playBtn) playBtn.textContent = "Playing";
+  }
+
+  function playYouTubePlaylist(ids, title) {
+    if (!Array.isArray(ids)) return;
+    const videos = Array.from(new Set(ids.filter(id => typeof id === "string" && /^[A-Za-z0-9_-]{11}$/.test(id))));
+    if (!videos.length) return;
+    open(null, { key: "youtube", video_id: videos[0], playlist_ids: videos, height: 220, start_seconds: 0 });
+    const heading = document.getElementById("floating-title");
+    if (heading) heading.textContent = "YouTube Playlist · " + (title || "Results") + " (" + videos.length + (videos.length === 1 ? " video)" : " videos)");
+    const playBtn = document.getElementById("player-play-btn");
+    if (playBtn) playBtn.textContent = "Play";
+  }
+
+  function update(row) {
+    state.lastSong = row;
+    setAttachedAvailability(row);
+    if (state.open) return;
+  }
+
+  window.Race2Player = { update: update, play: play, playYouTubePlaylist: playYouTubePlaylist, close: close, toggleYouTubeSound: toggleYouTubeSound };
+})();
+</script><script>
+const credits={"Garden State|2004":{"type":"film","directors":["Zach Braff"]},"The Blues Brothers|1980":{"type":"film","directors":["John Landis"],"franchises":["The Blues Brothers"]},"Singles|1992":{"type":"film","directors":["Cameron Crowe"]},"Almost Famous|2000":{"type":"film","directors":["Cameron Crowe"]},"Miami Vice|1984":{"type":"tv_series","creators":["Anthony Yerkovich"]},"Kill Bill: Volume 1|2003":{"type":"film","directors":["Quentin Tarantino"]},"Forrest Gump|1994":{"type":"film","directors":["Robert Zemeckis"]},"Empire Records|1995":{"type":"film","directors":["Allan Moyle"]},"The Life Aquatic with Steve Zissou|2004":{"type":"film","directors":["Wes Anderson"]},"Little Miss Sunshine|2006":{"type":"film","directors":["Jonathan Dayton","Valerie Faris"]},"Dazed and Confused|1993":{"type":"film","directors":["Richard Linklater"]},"Easy Rider|1969":{"type":"film","directors":["Dennis Hopper"]},"Stop Making Sense|1984":{"type":"concert_film","directors":["Jonathan Demme"]},"Moulin Rouge|2001":{"type":"film","directors":["Baz Luhrmann"]},"Dirty Dancing|1987":{"type":"film","directors":["Emile Ardolino"],"franchises":["Dirty Dancing"]},"The Lost Boys|1987":{"type":"film","directors":["Joel Schumacher"],"franchises":["The Lost Boys"]},"Grease|1978":{"type":"film","directors":["Randal Kleiser"]},"The Sopranos|1999":{"type":"tv_series","creators":["David Chase"],"franchises":["The Sopranos"]},"Rushmore|1998":{"type":"film","directors":["Wes Anderson"]},"Reality Bites|1994":{"type":"film","directors":["Ben Stiller"]},"O Brother, Where Art Thou?|2000":{"type":"film","directors":["Joel Coen"]},"Twilight|2008":{"type":"film","directors":["Catherine Hardwicke"],"franchises":["Twilight"]},"Saturday Night Fever|1977":{"type":"film","directors":["John Badham"],"franchises":["Saturday Night Fever"]},"The Sound of Music|1965":{"type":"film","directors":["Robert Wise"]},"Goodfellas|1990":{"type":"film","directors":["Martin Scorsese"]},"High Fidelity|2000":{"type":"film","directors":["Stephen Frears"],"franchises":["High Fidelity"]},"Ferris Bueller's Day Off|1986":{"type":"film","directors":["John Hughes"]},"Pulp Fiction|1994":{"type":"film","directors":["Quentin Tarantino"]},"Stranger Things|2016":{"type":"tv_series","creators":["Matt Duffer","Ross Duffer"],"franchises":["Stranger Things"]},"Vision Quest|1985":{"type":"film","directors":["Harold Becker"]},"Mad Men|2007":{"type":"tv_series","creators":["Matthew Weiner"]},"Repo Man|1984":{"type":"film","directors":["Alex Cox"]},"Purple Rain|1984":{"type":"film","directors":["Albert Magnoli"]},"The Monkees|1966":{"type":"tv_series","creators":["Bob Rafelson","Bert Schneider"],"franchises":["The Monkees"]},"Back to the Future|1985":{"type":"film","directors":["Robert Zemeckis"],"franchises":["Back to the Future"]},"Heated Rivalry|2025":{"type":"tv_series","directors":["Jacob Tierney"],"creators":["Jacob Tierney"]},"Guardians of the Galaxy Vol. 2|2017":{"type":"film","directors":["James Gunn"],"franchises":["Guardians of the Galaxy"],"universes":["Marvel Cinematic Universe"]},"The Bear|2022":{"type":"tv_series","creators":["Christopher Storer"]},"City of Angels|1998":{"type":"film","directors":["Brad Silberling"]},"The Deer Hunter|1978":{"type":"film","directors":["Michael Cimino"]},"Fame|1980":{"type":"film","directors":["Alan Parker"],"franchises":["Fame"]},"Sesame Street|1969":{"type":"tv_series","creators":["Joan Ganz Cooney","Lloyd Morrisett"],"franchises":["Sesame Street"]},"Juno|2007":{"type":"film","directors":["Jason Reitman"]},"Donnie Darko|2001":{"type":"film","directors":["Richard Kelly"]},"Shrek 2|2004":{"type":"film","directors":["Andrew Adamson","Kelly Asbury","Conrad Vernon"],"franchises":["Shrek"]},"The Big Chill|1983":{"type":"film","directors":["Lawrence Kasdan"]},"Mean Streets|1973":{"type":"film","directors":["Martin Scorsese"]},"La Bamba|1987":{"type":"film","directors":["Luis Valdez"]},"Boogie Nights|1997":{"type":"film","directors":["Paul Thomas Anderson"]},"Romeo + Juliet (1996)|1996":{"type":"film","directors":["Baz Luhrmann"]},"The Graduate|1967":{"type":"film","directors":["Mike Nichols"]},"This Is Spinal Tap|1984":{"type":"film","directors":["Rob Reiner"],"franchises":["Spinal Tap"]},"Freaks and Geeks|1999":{"type":"tv_series","creators":["Paul Feig"]},"Footloose|1984":{"type":"film","directors":["Herbert Ross"],"franchises":["Footloose"]},"Grey's Anatomy|2005":{"type":"tv_series","creators":["Shonda Rhimes"],"franchises":["Grey’s Anatomy"]},"Labyrinth|1986":{"type":"film","directors":["Jim Henson"]},"A Charlie Brown Christmas|1965":{"type":"tv_special","directors":["Bill Melendez"],"franchises":["Peanuts"]},"Drive|2011":{"type":"film","directors":["Nicolas Winding Refn"]},"Ted Lasso|2020":{"type":"tv_series","creators":["Jason Sudeikis","Bill Lawrence","Brendan Hunt","Joe Kelly"]},"Call Me by Your Name|2017":{"type":"film","directors":["Luca Guadagnino"]},"Star Wars|1977":{"type":"film","directors":["George Lucas"],"franchises":["Star Wars"]},"Pump Up the Volume|1990":{"type":"film","directors":["Allan Moyle"]},"Billy Elliot|2000":{"type":"film","directors":["Stephen Daldry"]},"The Last of the Mohicans|1992":{"type":"film","directors":["Michael Mann"]},"Scrubs|2001":{"type":"tv_series","creators":["Bill Lawrence"]},"Superfly|1972":{"type":"film","directors":["Gordon Parks Jr."],"franchises":["Super Fly"]},"The Commitments|1991":{"type":"film","directors":["Alan Parker"]},"Highlander|1986":{"type":"film","directors":["Russell Mulcahy"],"franchises":["Highlander"]},"The Big Lebowski|1998":{"type":"film","directors":["Joel Coen"]},"Jerry Maguire|1996":{"type":"film","directors":["Cameron Crowe"]},"Pretty Woman|1990":{"type":"film","directors":["Garry Marshall"]},"The Muppet Show|1976":{"type":"tv_series","directors":["Peter Harris","Philip Casson"],"creators":["Jim Henson"],"franchises":["The Muppets"]},"Spider-Man: Into the Spider-Verse|2018":{"type":"film","directors":["Bob Persichetti","Peter Ramsey","Rodney Rothman"],"franchises":["Spider-Man"]},"The Royal Tenenbaums|2001":{"type":"film","directors":["Wes Anderson"]},"The Crow|1994":{"type":"film","directors":["Alex Proyas"],"franchises":["The Crow"]},"The Darjeeling Limited|2007":{"type":"film","directors":["Wes Anderson"]},"Animal House|1978":{"type":"film","directors":["John Landis"]},"The Partridge Family|1970":{"type":"tv_series","creators":["Bernard Slade"]},"Xanadu|1980":{"type":"film","directors":["Robert Greenwald"]},"Grosse Pointe Blank|1997":{"type":"film","directors":["George Armitage"]},"Napoleon Dynamite|2004":{"type":"film","directors":["Jared Hess"]},"Clueless|1995":{"type":"film","directors":["Amy Heckerling"],"franchises":["Clueless"]},"Buffy the Vampire Slayer|1997":{"type":"tv_series","creators":["Joss Whedon"],"franchises":["Buffy the Vampire Slayer"]},"Notting Hill|1999":{"type":"film","directors":["Roger Michell"]},"Mary Poppins|1964":{"type":"film","directors":["Robert Stevenson","Hamilton Luske"],"franchises":["Mary Poppins"]},"Casino Royale (1967)|1967":{"type":"film","directors":["John Huston","Ken Hughes","Val Guest","Robert Parrish","Joe McGrath"],"franchises":["James Bond"]},"West Side Story|1961":{"type":"film","directors":["Robert Wise","Jerome Robbins"]},"An American Werewolf in London|1981":{"type":"film","directors":["John Landis"],"franchises":["An American Werewolf"]},"Rocky Horror Picture Show|1975":{"type":"film","directors":["Jim Sharman"],"franchises":["Rocky Horror"]},"The Muppet Movie|1979":{"type":"film","directors":["James Frawley"],"franchises":["The Muppets"]},"Pretty in Pink|1986":{"type":"film","directors":["Howard Deutch"]},"9 1/2 Weeks|1986":{"type":"film","directors":["Adrian Lyne"]},"Streets of Fire|1984":{"type":"film","directors":["Walter Hill"]},"Am?lie|2001":{"type":"film","directors":["Jean-Pierre Jeunet"]},"500 Days of Summer|2009":{"type":"film","directors":["Marc Webb"]},"Michael (1996)|1996":{"type":"film","directors":["Nora Ephron"]},"The Little Mermaid|1989":{"type":"film","directors":["John Musker","Ron Clements"],"franchises":["The Little Mermaid"]},"Jesus Christ Superstar|1973":{"type":"film","directors":["Norman Jewison"]},"Batman (1989)|1989":{"type":"film","directors":["Tim Burton"],"franchises":["Batman"]},"The Drew Carey Show|1995":{"type":"tv_series","creators":["Drew Carey","Bruce Helford"]},"A Clockwork Orange|1971":{"type":"film","directors":["Stanley Kubrick"]},"Remember the Titans|2000":{"type":"film","directors":["Boaz Yakin"]},"The Brady Bunch|1969":{"type":"tv_series","creators":["Sherwood Schwartz"],"franchises":["The Brady Bunch"]},"The Last Waltz|1978":{"type":"concert_film","directors":["Martin Scorsese"]},"Gilligan's Island|1964":{"type":"tv_series","creators":["Sherwood Schwartz"],"franchises":["Gilligan’s Island"]},"What We Do in the Shadows|2019":{"type":"tv_series","creators":["Jemaine Clement"],"franchises":["What We Do in the Shadows"]},"Batman (1966 TV series)|1966":{"type":"tv_series","creators":["William Dozier"],"franchises":["Batman"]},"To Live and Die in L.A.|1985":{"type":"film","directors":["William Friedkin"]},"Mulholland Drive|2001":{"type":"film","directors":["David Lynch"]},"Dukes of Hazzard|1979":{"type":"tv_series","creators":["Gy Waldron"],"franchises":["The Dukes of Hazzard"]},"Frozen|2013":{"type":"film","directors":["Chris Buck","Jennifer Lee"],"franchises":["Frozen"]},"National Lampoon's Vacation|1983":{"type":"film","directors":["Harold Ramis"],"franchises":["National Lampoon’s Vacation"]},"Dangerous Minds|1995":{"type":"film","directors":["John N. Smith"]},"In the Name of the Father|1993":{"type":"film","directors":["Jim Sheridan"]},"Lost|2004":{"type":"tv_series","creators":["Jeffrey Lieber","J. J. Abrams","Damon Lindelof"]},"Less Than Zero|1987":{"type":"film","directors":["Marek Kanievska"]},"Hill Street Blues|1981":{"type":"tv_series","creators":["Steven Bochco","Michael Kozoll"]},"The NeverEnding Story|1984":{"type":"film","directors":["Wolfgang Petersen"],"franchises":["The NeverEnding Story"]},"Benny and Joon|1993":{"type":"film","directors":["Jeremiah S. Chechik"]},"Eddie and the Cruisers|1983":{"type":"film","directors":["Martin Davidson"],"franchises":["Eddie and the Cruisers"]},"Big Bang Theory|2007":{"type":"tv_series","directors":["Mark Cendrowski"],"creators":["Chuck Lorre","Bill Prady"],"franchises":["The Big Bang Theory"]},"Beaches|1988":{"type":"film","directors":["Garry Marshall"]},"Secret Agent|1965":{"type":"tv_series","creators":["Ralph Smart"]},"The O.C.|2003":{"type":"tv_series","creators":["Josh Schwartz"]},"Love Actually|2003":{"type":"film","directors":["Richard Curtis"]},"WKRP in Cincinnati|1978":{"type":"tv_series","creators":["Hugh Wilson"]},"Malcolm in the Middle|2000":{"type":"tv_series","creators":["Linwood Boomer"]},"The Simpsons|1989":{"type":"tv_series","creators":["Matt Groening"],"franchises":["The Simpsons"]},"St. Elmo's Fire|1985":{"type":"film","directors":["Joel Schumacher"]},"Heartburn|1986":{"type":"film","directors":["Mike Nichols"]},"Reservoir Dogs|1992":{"type":"film","directors":["Quentin Tarantino"]},"Dog Day Afternoon|1975":{"type":"film","directors":["Sidney Lumet"]},"Charmed|1998":{"type":"tv_series","creators":["Constance M. Burge"]},"Hair|1979":{"type":"film","directors":["Miloš Forman"]},"Valley Girl|1983":{"type":"film","directors":["Martha Coolidge"]},"Shaun of the Dead|2004":{"type":"film","directors":["Edgar Wright"]},"Moonstruck|1987":{"type":"film","directors":["Norman Jewison"]},"The Addams Family|1964":{"type":"tv_series","creators":["David Levy"],"franchises":["The Addams Family"]},"A Knight's Tale|2001":{"type":"film","directors":["Brian Helgeland"]},"The Civil War|1990":{"type":"tv_miniseries","directors":["Ken Burns"],"creators":["Ken Burns"]},"Shrek|2001":{"type":"film","directors":["Andrew Adamson","Vicky Jenson"],"franchises":["Shrek"]},"The Godfather|1972":{"type":"film","directors":["Francis Ford Coppola"],"franchises":["The Godfather"]},"Northern Exposure|1990":{"type":"tv_series","creators":["Joshua Brand","John Falsey"]},"Robin Hood Prince of Thieves|1991":{"type":"film","directors":["Kevin Reynolds"]},"Good Morning Vietnam|1987":{"type":"film","directors":["Barry Levinson"]},"Bourne Identity|2002":{"type":"film","directors":["Doug Liman"],"franchises":["Bourne"]},"Soup for One|1982":{"type":"film","directors":["Jonathan Kaufer"]},"Twin Peaks|1990":{"type":"tv_series","creators":["Mark Frost","David Lynch"],"franchises":["Twin Peaks"]},"Superman|1978":{"type":"film","directors":["Richard Donner"],"franchises":["Superman"]},"The X-Files|1993":{"type":"tv_series","creators":["Chris Carter"],"franchises":["The X-Files"]},"Desperately Seeking Susan|1985":{"type":"film","directors":["Susan Seidelman"]},"Quadrophenia|1979":{"type":"film","directors":["Franc Roddam"]},"Twilight Zone|1959":{"type":"tv_series","creators":["Rod Serling"],"franchises":["The Twilight Zone"]},"Dr. Strangelove|1964":{"type":"film","directors":["Stanley Kubrick"]},"The Martian|2015":{"type":"film","directors":["Ridley Scott"]},"A Star Is Born (1976)|1976":{"type":"film","directors":["Frank Pierson"]},"Wall Street|1987":{"type":"film","directors":["Oliver Stone"]},"Supernatural|2005":{"type":"tv_series","creators":["Eric Kripke"]},"Beetlejuice|1988":{"type":"film","directors":["Tim Burton"],"franchises":["Beetlejuice"]},"Schitt's Creek|2015":{"type":"tv_series","creators":["Eugene Levy","Dan Levy"]},"The Hunger|1983":{"type":"film","directors":["Tony Scott"]},"Grosse Point Blank|1997":{"type":"film","directors":["George Armitage"]},"The Falcon and the Snowman|1985":{"type":"film","directors":["John Schlesinger"]},"Apocalypse Now|1979":{"type":"film","directors":["Francis Ford Coppola"]},"Barbie|2023":{"type":"film","directors":["Greta Gerwig"]},"Family Ties|1982":{"type":"tv_series","creators":["Gary David Goldberg"]},"The Lion King|1994":{"type":"film","directors":["Roger Allers","Rob Minkoff"],"franchises":["The Lion King"]},"The Munsters|1964":{"type":"tv_series","creators":["Allan Burns","Chris Hayward"],"franchises":["The Munsters"]},"An Officer and a Gentleman|1982":{"type":"film","directors":["Taylor Hackford"]},"Tarzan|1999":{"type":"film","directors":["Kevin Lima","Chris Buck"]},"Casino Royale (2006)|2006":{"type":"film","directors":["Martin Campbell"],"franchises":["James Bond"]},"2001: A Space Odyssey|1968":{"type":"film","directors":["Stanley Kubrick"],"franchises":["2001: A Space Odyssey"]},"Tommy|1975":{"type":"film","directors":["Ken Russell"]},"The Karate Kid Part II|1986":{"type":"film","directors":["John G. Avildsen"],"franchises":["The Karate Kid"]},"Snatch|2000":{"type":"film","directors":["Guy Ritchie"]},"Toy Story 2|1999":{"type":"film","directors":["John Lasseter"],"franchises":["Toy Story"]},"The Stand|1994":{"type":"tv_miniseries","directors":["Mick Garris"]},"Rocky|1976":{"type":"film","directors":["John G. Avildsen"],"franchises":["Rocky"]},"The Last of Us|2023":{"type":"tv_series","creators":["Craig Mazin","Neil Druckmann"],"franchises":["The Last of Us"]},"FM|1978":{"type":"film","directors":["John A. Alonzo"]},"Josie and the Pussycats|2001":{"type":"film","directors":["Harry Elfont","Deborah Kaplan"]},"Game of Thrones|2011":{"type":"tv_series","creators":["David Benioff","D. B. Weiss"],"franchises":["Game of Thrones"]},"Car Wash|1976":{"type":"film","directors":["Michael Schultz"]},"Inside Llewyn Davis|2013":{"type":"film","directors":["Joel Coen","Ethan Coen"]},"The Mission|1986":{"type":"film","directors":["Roland Joffé"]},"Performance|1970":{"type":"film","directors":["Donald Cammell","Nicolas Roeg"]},"The Harder They Come|1972":{"type":"film","directors":["Perry Henzell"]},"10 Things I Hate About You|1999":{"type":"film","directors":["Gil Junger"]},"Natural Born Killers|1994":{"type":"film","directors":["Oliver Stone"]},"Bosom Buddies|1980":{"type":"tv_series","creators":["Chris Thompson","Thomas L. Miller","Robert L. Boyett"]},"Mahogany|1975":{"type":"film","directors":["Berry Gordy"]},"Armageddon|1998":{"type":"film","directors":["Michael Bay"]},"The Lord of the Rings: The Return of the King|2003":{"type":"film","directors":["Peter Jackson"],"franchises":["The Lord of the Rings"]},"Star Trek (Original Series)|1966":{"type":"tv_series","creators":["Gene Roddenberry"],"franchises":["Star Trek"]},"The Wall|1982":{"type":"film","directors":["Alan Parker"]},"Romy & Michele's High School Reunion|1997":{"type":"film","directors":["David Mirkin"]},"Matilda|1996":{"type":"film","directors":["Danny DeVito"]},"Mamma Mia|2008":{"type":"film","directors":["Phyllida Lloyd"],"franchises":["Mamma Mia!"]},"The Third Man|1949":{"type":"film","directors":["Carol Reed"]},"Tour of Duty|1987":{"type":"tv_series","creators":["Steve Duncan","L. Travis Clark"]},"Harry Potter and the Sorcerer's Stone|2001":{"type":"film","directors":["Chris Columbus"],"franchises":["Harry Potter"]},"Dawson's Creek|1998":{"type":"tv_series","creators":["Kevin Williamson"]},"Jailhouse Rock|1957":{"type":"film","directors":["Richard Thorpe"]},"Midnight Cowboy|1969":{"type":"film","directors":["John Schlesinger"]},"Into the Wild|2007":{"type":"film","directors":["Sean Penn"]},"Viva Las Vegas|1964":{"type":"film","directors":["George Sidney"]},"Star Wars: The Phantom Menace|1999":{"type":"film","directors":["George Lucas"],"franchises":["Star Wars"]},"Real Genius|1985":{"type":"film","directors":["Martha Coolidge"]},"The Courtship of Eddie's Father|1969":{"type":"tv_series","creators":["James Komack"]},"China Beach|1988":{"type":"tv_series","creators":["William Broyles Jr.","John Sacret Young"]},"Risky Business|1983":{"type":"film","directors":["Paul Brickman"]},"Taxi Driver|1976":{"type":"film","directors":["Martin Scorsese"]},"Project Hail Mary|2026":{"type":"film","directors":["Phil Lord","Christopher Miller"]},"Friday Night Lights|2004":{"type":"film","directors":["Peter Berg"],"franchises":["Friday Night Lights"]},"Star Trek (2009)|2009":{"type":"film","directors":["J. J. Abrams"],"franchises":["Star Trek"]},"Laverne & Shirley|1976":{"type":"tv_series","creators":["Garry Marshall","Lowell Ganz","Mark Rothman"],"franchises":["Happy Days"]},"Guardians of the Galaxy|2014":{"type":"film","directors":["James Gunn"],"franchises":["Guardians of the Galaxy"],"universes":["Marvel Cinematic Universe"]},"Weeds|2005":{"type":"tv_series","creators":["Jenji Kohan"]},"E.T. the Extra-Terrestrial|1982":{"type":"film","directors":["Steven Spielberg"]},"Wild at Heart|1990":{"type":"film","directors":["David Lynch"]},"Seinfeld|1989":{"type":"tv_series","creators":["Larry David","Jerry Seinfeld"]},"Succession|2018":{"type":"tv_series","creators":["Jesse Armstrong"]},"The Karate Kid|1984":{"type":"film","directors":["John G. Avildsen"],"franchises":["The Karate Kid"]},"EuroTrip|2004":{"type":"film","directors":["Jeff Schaffer"]},"Happy Days|1974":{"type":"tv_series","creators":["Garry Marshall"],"franchises":["Happy Days"]},"Help|1965":{"type":"film","directors":["Richard Lester"]},"True Romance|1993":{"type":"film","directors":["Tony Scott"]},"Cars|2006":{"type":"film","directors":["John Lasseter"],"franchises":["Cars"]},"Doctor Zhivago|1965":{"type":"film","directors":["David Lean"]},"Despicable Me 2|2013":{"type":"film","directors":["Chris Renaud","Pierre Coffin"],"franchises":["Despicable Me"]},"Kids in the Hall|1988":{"type":"tv_series"},"My So-Called Life|1994":{"type":"tv_series","creators":["Winnie Holzman"]},"The Leftovers|2014":{"type":"tv_series","creators":["Damon Lindelof","Tom Perrotta"]},"True Detective|2014":{"type":"tv_series","creators":["Nic Pizzolatto","Issa López"]},"Terminator 2: Judgment Day|1991":{"type":"film","directors":["James Cameron"],"franchises":["Terminator"]},"Outlander|2014":{"type":"tv_series","franchises":["Outlander"]},"Moonlighting|1985":{"type":"tv_series","creators":["Glenn Gordon Caron"]},"Pocahontas|1995":{"type":"film","directors":["Mike Gabriel","Eric Goldberg"],"franchises":["Pocahontas"]},"For Your Eyes Only|1981":{"type":"film","directors":["John Glen"],"franchises":["James Bond"]},"Mulan|1998":{"type":"film","directors":["Barry Cook","Tony Bancroft"],"franchises":["Mulan"]},"Pinocchio|1940":{"type":"film","directors":["Ben Sharpsteen","Hamilton Luske"]},"Orange Is the New Black|2013":{"type":"tv_series","creators":["Jenji Kohan"]},"The Magnificent Seven|1960":{"type":"film","directors":["John Sturges"],"franchises":["The Magnificent Seven"]},"Weird Science|1985":{"type":"film","directors":["John Hughes"]},"The Rose|1979":{"type":"film","directors":["Mark Rydell"]},"Yellow Submarine|1968":{"type":"film","directors":["George Dunning"]},"The West Wing|1999":{"type":"tv_series","creators":["Aaron Sorkin"]},"Jojo's Bizarre Adventure|2012":{"type":"tv_series","franchises":["JoJo’s Bizarre Adventure"]},"Serendipity|2001":{"type":"film","directors":["Peter Chelsom"]},"The Departed|2006":{"type":"film","directors":["Martin Scorsese"]},"American Psycho|2000":{"type":"film","directors":["Mary Harron"]},"Flashdance|1983":{"type":"film","directors":["Adrian Lyne"]},"The Man Who Knew Too Much|1956":{"type":"film","directors":["Alfred Hitchcock"]},"Black Panther|2018":{"type":"film","directors":["Ryan Coogler"],"franchises":["Black Panther"],"universes":["Marvel Cinematic Universe"]},"Major League|1989":{"type":"film","directors":["David S. Ward"],"franchises":["Major League"]},"Pope of Greenwich Village|1984":{"type":"film","directors":["Stuart Rosenberg"]},"The Shawshank Redemption|1994":{"type":"film","directors":["Frank Darabont"]},"My Best Friend's Wedding|1997":{"type":"film","directors":["P. J. Hogan"]},"Young Frankenstein|1974":{"type":"film","directors":["Mel Brooks"]},"Saturday Night Live|1978":{"type":"tv_series","creators":["Lorne Michaels"]},"Beauty and the Beast|1991":{"type":"film","directors":["Gary Trousdale","Kirk Wise"],"franchises":["Beauty and the Beast"]},"Cinema Paradiso|1988":{"type":"film","directors":["Giuseppe Tornatore"]},"Funny Girl|1968":{"type":"film","directors":["William Wyler"]},"Beau Travail|1999":{"type":"film","directors":["Claire Denis"]},"Jackie Brown|1997":{"type":"film","directors":["Quentin Tarantino"]},"Head|1968":{"type":"film","directors":["Bob Rafelson"]},"Boyz N the Hood|1991":{"type":"film","directors":["John Singleton"]},"Legally Blonde|2001":{"type":"film","directors":["Robert Luketic"],"franchises":["Legally Blonde"]},"K-Pop Demon Hunters|2025":{"type":"film","directors":["Maggie Kang","Chris Appelhans"]},"The Lone Ranger|1949":{"type":"tv_series","creators":["George W. Trendle","Fran Striker"],"franchises":["The Lone Ranger"]},"Pirates of the Caribbean: The Curse of the Black Pearl|2003":{"type":"film","directors":["Gore Verbinski"],"franchises":["Pirates of the Caribbean"]},"Ocean's Eleven|2001":{"type":"film","directors":["Steven Soderbergh"],"franchises":["Ocean’s"]},"Portlandia|2011":{"type":"tv_series","creators":["Fred Armisen","Carrie Brownstein","Jonathan Krisel"]},"Tootsie|1982":{"type":"film","directors":["Sydney Pollack"]},"Koyaanisqatsi|1982":{"type":"documentary_film","directors":["Godfrey Reggio"]},"The Transformers: The Movie|1986":{"type":"film","directors":["Nelson Shin"],"franchises":["Transformers"]},"Stranger Than Fiction|2006":{"type":"film","directors":["Marc Forster"]},"Married with Children|1987":{"type":"tv_series","creators":["Michael G. Moye","Ron Leavitt"]},"The Warriors|1979":{"type":"film","directors":["Walter Hill"]},"An American Tail|1986":{"type":"film","directors":["Don Bluth"],"franchises":["An American Tail"]},"Gladiator|2000":{"type":"film","directors":["Ridley Scott"]},"Manhattan|1979":{"type":"film","directors":["Woody Allen"]},"Wednesday|2022":{"type":"tv_series","creators":["Alfred Gough","Miles Millar"],"franchises":["The Addams Family"]},"Nashville|1975":{"type":"film","directors":["Robert Altman"]},"The SpongeBob SquarePants Movie|2004":{"type":"film","directors":["Stephen Hillenburg"],"franchises":["SpongeBob SquarePants"]},"Pleasantville|1998":{"type":"film","directors":["Gary Ross"]},"Flash Gordon|1980":{"type":"film","directors":["Mike Hodges"],"franchises":["Flash Gordon"]},"A Goofy Movie|1995":{"type":"film","directors":["Kevin Lima"]},"Once|2006":{"type":"film","directors":["John Carney"]},"A Star Is Born (1954)|1954":{"type":"film","directors":["George Cukor"]},"St. Elsewhere|1982":{"type":"tv_series","creators":["Joshua Brand","John Falsey"]},"She's All That|1999":{"type":"film","directors":["Robert Iscove"]},"The Virgin Suicides|1999":{"type":"film","directors":["Sofia Coppola"]},"The Sandlot|1993":{"type":"film","directors":["David Mickey Evans"],"franchises":["The Sandlot"]},"That '70s Show|1998":{"type":"tv_series","creators":["Bonnie Turner","Terry Turner","Mark Brazill"],"franchises":["That ’70s Show"]},"Platoon|1986":{"type":"film","directors":["Oliver Stone"]},"The Bridge on the River Kwai|1957":{"type":"film","directors":["David Lean"]},"Magnolia|1999":{"type":"film","directors":["Paul Thomas Anderson"]},"A Man and a Woman|1966":{"type":"film","directors":["Claude Lelouch"]},"Batman Forever|1995":{"type":"film","directors":["Joel Schumacher"],"franchises":["Batman"]},"The Lord of the Rings: The Fellowship of the Ring|2001":{"type":"film","directors":["Peter Jackson"],"franchises":["The Lord of the Rings"]},"Practical Magic|1998":{"type":"film","directors":["Griffin Dunne"],"franchises":["Practical Magic"]},"Psycho|1960":{"type":"film","directors":["Alfred Hitchcock"],"franchises":["Psycho"]},"Top Gun|1986":{"type":"film","directors":["Tony Scott"],"franchises":["Top Gun"]},"Better Off Dead|1985":{"type":"film","directors":["Savage Steve Holland"]},"Monk|2002":{"type":"tv_series","creators":["Andy Breckman"],"franchises":["Monk"]},"The Producers|1967":{"type":"film","directors":["Mel Brooks"]},"Cabaret|1972":{"type":"film","directors":["Bob Fosse"]},"Crazy Heart|2009":{"type":"film","directors":["Scott Cooper"]},"You Only Live Twice|1967":{"type":"film","directors":["Lewis Gilbert"],"franchises":["James Bond"]},"Some Kind of Wonderful|1987":{"type":"film","directors":["Howard Deutch"]},"Breaking Bad|2008":{"type":"tv_series","creators":["Vince Gilligan"],"franchises":["Breaking Bad"]},"Russian Doll|2019":{"type":"tv_series","creators":["Natasha Lyonne","Leslye Headland","Amy Poehler"]},"Standing in the Shadows of Motown|2002":{"type":"documentary_film","directors":["Paul Justman"]},"One Tree Hill|2003":{"type":"tv_series","creators":["Mark Schwahn"]},"Bridesmaids|2011":{"type":"film","directors":["Paul Feig"]},"She's the One|1996":{"type":"film","directors":["Edward Burns"]},"American Graffiti|1973":{"type":"film","directors":["George Lucas"]},"13 Going on 30|2004":{"type":"film","directors":["Gary Winick"]},"The Thomas Crown Affair (1968)|1968":{"type":"film","directors":["Norman Jewison"]},"Harold and Maude|1971":{"type":"film","directors":["Hal Ashby"]},"Angus|1995":{"type":"film","directors":["Patrick Read Johnson"]},"S.W.A.T.|1975":{"type":"tv_series","creators":["Robert Hamner"],"franchises":["S.W.A.T."]},"Joe Pera Talks with You|2018":{"type":"tv_series","directors":["Marty Schousboe"],"creators":["Joe Pera"]},"Billy Jack|1971":{"type":"film","directors":["Tom Laughlin"]},"Until the End of the World|1991":{"type":"film","directors":["Wim Wenders"]},"Young Guns II|1990":{"type":"film","directors":["Geoff Murphy"],"franchises":["Young Guns"]},"The Americans|2013":{"type":"tv_series","creators":["Joe Weisberg"]},"The Andy Griffith Show|1960":{"type":"tv_series","creators":["Sheldon Leonard"],"franchises":["The Andy Griffith Show"]},"Saltburn|2023":{"type":"film","directors":["Emerald Fennell"]},"Absolute Beginners|1986":{"type":"film","directors":["Julien Temple"]},"Zodiac|2007":{"type":"film","directors":["David Fincher"]},"At Close Range|1986":{"type":"film","directors":["James Foley"]},"Casino|1995":{"type":"film","directors":["Martin Scorsese"]},"Kids|1995":{"type":"film","directors":["Larry Clark"]},"Rent|2005":{"type":"film","directors":["Chris Columbus"]},"Slumdog Millionaire|2008":{"type":"film","directors":["Danny Boyle"]},"Manhunter|1986":{"type":"film","directors":["Michael Mann"],"franchises":["Hannibal Lecter"]},"Lost in Translation|2003":{"type":"film","directors":["Sofia Coppola"]},"Kelly's Heroes|1970":{"type":"film","directors":["Brian G. Hutton"]},"CODA|2021":{"type":"film","directors":["Sian Heder"]},"McCabe & Mrs. Miller|1971":{"type":"film","directors":["Robert Altman"]},"White Chicks|2004":{"type":"film","directors":["Keenen Ivory Wayans"]},"School of Rock|2003":{"type":"film","directors":["Richard Linklater"]},"Planes, Trains and Automobiles|1987":{"type":"film","directors":["John Hughes"]},"The Flintstones|1960":{"type":"tv_series","directors":["William Hanna","Joseph Barbera"],"creators":["William Hanna","Joseph Barbera"],"franchises":["The Flintstones"]},"Back to School|1986":{"type":"film","directors":["Alan Metter"]},"Flight of the Conchords|2007":{"type":"tv_series","creators":["James Bobin","Jemaine Clement","Bret McKenzie"]},"Good Times|1974":{"type":"tv_series","creators":["Eric Monte","Mike Evans"],"franchises":["All in the Family"]},"Children of Men|2006":{"type":"film","directors":["Alfonso Cuarón"]},"Bend It Like Beckham|2002":{"type":"film","directors":["Gurinder Chadha"]},"The Color of Money|1986":{"type":"film","directors":["Martin Scorsese"],"franchises":["The Hustler"]},"The Crying Game|1992":{"type":"film","directors":["Neil Jordan"]},"Jungle Book|1967":{"type":"film","directors":["Wolfgang Reitherman"],"franchises":["The Jungle Book"]},"Party of Five|1994":{"type":"tv_series","creators":["Christopher Keyser","Amy Lippman"]},"Jackass|2000":{"type":"tv_series","directors":["Jeff Tremaine"],"creators":["Jeff Tremaine","Spike Jonze","Johnny Knoxville"],"franchises":["Jackass"]},"Firefly|2002":{"type":"tv_series","creators":["Joss Whedon"],"franchises":["Firefly"]},"Closer|2004":{"type":"film","directors":["Mike Nichols"]},"Office Space|1999":{"type":"film","directors":["Mike Judge"]},"Coco|2017":{"type":"film","directors":["Lee Unkrich"]},"Wicked|2024":{"type":"film","directors":["Jon M. Chu"],"universes":["Land of Oz"]},"The Righteous Gemstones|2019":{"type":"tv_series","creators":["Danny McBride"]},"Malcolm X|1992":{"type":"film","directors":["Spike Lee"]},"No Time to Die|2021":{"type":"film","directors":["Cary Joji Fukunaga"],"franchises":["James Bond"]},"Rescue Me|2004":{"type":"tv_series","creators":["Peter Tolan","Denis Leary"]},"Fly Away Home|1996":{"type":"film","directors":["Carroll Ballard"]},"There's Something About Mary|1998":{"type":"film","directors":["Peter Farrelly","Bobby Farrelly"]},"Treme|2010":{"type":"tv_series","creators":["David Simon","Eric Overmyer"]},"Tommy Boy|1995":{"type":"film","directors":["Peter Segal"]},"Daddy and Them|2001":{"type":"film","directors":["Billy Bob Thornton"]},"Sense8|2015":{"type":"tv_series","creators":["Lana Wachowski","Lilly Wachowski","J. Michael Straczynski"]},"Get a Life|1990":{"type":"tv_series","creators":["Chris Elliott","Adam Resnick","David Mirkin"]},"Mad Max Beyond Thunderdome|1985":{"type":"film","directors":["George Miller","George Ogilvie"],"franchises":["Mad Max"]},"The Legend of Billie Jean|1985":{"type":"film","directors":["Matthew Robbins"]},"A Mighty Wind|2003":{"type":"film","directors":["Christopher Guest"]},"Dancer in the Dark|2000":{"type":"film","directors":["Lars von Trier"]},"Monday Night Football|1970":{"type":"sports_broadcast","creators":["Roone Arledge"]},"Con Air|1997":{"type":"film","directors":["Simon West"]},"Parenthood (TV series)|2010":{"type":"tv_series","creators":["Jason Katims"]},"30 Rock|2006":{"type":"tv_series","creators":["Tina Fey"]},"Rocky IV|1985":{"type":"film","directors":["Sylvester Stallone"],"franchises":["Rocky"]},"Green Acres|1965":{"type":"tv_series","directors":["Richard L. Bare"],"creators":["Jay Sommers"],"universes":["Hooterville / Beverly Hillbillies"]},"The Wrestler|2008":{"type":"film","directors":["Darren Aronofsky"]},"Smallville|2001":{"type":"tv_series","creators":["Alfred Gough","Miles Millar"],"franchises":["Superman"]},"2004 Rock and Roll Hall of Fame|2004":{"type":"tv_special","directors":["Joel Gallen"]},"Curious George|2006":{"type":"film","directors":["Matthew O'Callaghan"],"franchises":["Curious George"]},"Teenage Sex and Death at Camp Miasma|2026":{"type":"film","directors":["Jane Schoenbrun"]},"Merry Christmas Mr. Lawrence|1983":{"type":"film","directors":["Nagisa Ōshima"]},"Full Metal Jacket|1987":{"type":"film","directors":["Stanley Kubrick"]},"Howl's Moving Castle|2004":{"type":"film","directors":["Hayao Miyazaki"]},"Friends (1971 film)|1971":{"type":"film","directors":["Lewis Gilbert"]},"New York, New York|1977":{"type":"film","directors":["Martin Scorsese"]},"Neon Genesis Evangelion|1995":{"type":"tv_series","directors":["Hideaki Anno"],"franchises":["Neon Genesis Evangelion"]},"Thank God It's Friday|1978":{"type":"film","directors":["Robert Klane"]},"A-Team|1983":{"type":"tv_series","creators":["Frank Lupo","Stephen J. Cannell"],"franchises":["The A-Team"]},"Battlestar Galactica|2004":{"type":"tv_series","creators":["Ronald D. Moore"],"franchises":["Battlestar Galactica"]},"Diamonds Are Forever|1971":{"type":"film","directors":["Guy Hamilton"],"franchises":["James Bond"]},"Bonnie and Clyde|1967":{"type":"film","directors":["Arthur Penn"]},"The Wild Thornberrys Movie|2002":{"type":"film","directors":["Jeff McGrath","Cathy Malkasian"]},"Get Smart|1965":{"type":"tv_series","creators":["Mel Brooks","Buck Henry"],"franchises":["Get Smart"]},"La La Land|2016":{"type":"film","directors":["Damien Chazelle"]},"Meet Me in St. Louis|1944":{"type":"film","directors":["Vincente Minnelli"]},"Blue Hawaii|1961":{"type":"film","directors":["Norman Taurog"]},"A Night at the Roxbury|1998":{"type":"film","directors":["John Fortenberry"]},"Bonanza|1959":{"type":"tv_series","creators":["David Dortort"]},"The Avengers (1965)|1965":{"type":"tv_series","creators":["Sydney Newman"],"franchises":["The Avengers (UK)"]},"Boardwalk Empire|2010":{"type":"tv_series","creators":["Terence Winter"]},"Weapons|2025":{"type":"film","directors":["Zach Cregger"]},"Night Court|1984":{"type":"tv_series","creators":["Reinhold Weege"],"franchises":["Night Court"]},"Valley of the Dolls|1967":{"type":"film","directors":["Mark Robson"]},"Shrinking|2023":{"type":"tv_series","creators":["Bill Lawrence","Jason Segel","Brett Goldstein"]},"Baby Driver|2017":{"type":"film","directors":["Edgar Wright"]},"The Secret Life of Walter Mitty|2013":{"type":"film","directors":["Ben Stiller"]},"Lost Highway|1997":{"type":"film","directors":["David Lynch"]},"A League of Their Own|1992":{"type":"film","directors":["Penny Marshall"]},"The Banana Splits Adventure Hour|1968":{"type":"tv_series","creators":["William Hanna","Joseph Barbera"]},"The Devil Wears Prada|2006":{"type":"film","directors":["David Frankel"],"franchises":["The Devil Wears Prada"]},"Curb Your Enthusiasm|2000":{"type":"tv_series","creators":["Larry David"]},"Men in Black|1997":{"type":"film","directors":["Barry Sonnenfeld"],"franchises":["Men in Black"]},"The Naked Gun|1988":{"type":"film","directors":["David Zucker"],"franchises":["The Naked Gun"]},"The Wedding Singer|1998":{"type":"film","directors":["Frank Coraci"]},"CSI: Miami|2002":{"type":"tv_series","creators":["Anthony E. Zuiker","Ann Donahue","Carol Mendelsohn"],"franchises":["CSI"]},"A Hard Day's Night|1964":{"type":"film","directors":["Richard Lester"]},"The Great Gatsby|2013":{"type":"film","directors":["Baz Luhrmann"]},"Hedwig and the Angry Inch|2001":{"type":"film","directors":["John Cameron Mitchell"]},"CSI: Crime Scene Investigation|2000":{"type":"tv_series","creators":["Anthony E. Zuiker"],"franchises":["CSI"]},"Slap Shot|1977":{"type":"film","directors":["George Roy Hill"],"franchises":["Slap Shot"]},"Cruel Intentions|1999":{"type":"film","directors":["Roger Kumble"],"franchises":["Cruel Intentions"]},"Mermaids|1990":{"type":"film","directors":["Richard Benjamin"]},"The Bodyguard|1992":{"type":"film","directors":["Mick Jackson"]},"The Twilight Saga: Breaking Dawn ? Part 1|2011":{"type":"film","directors":["Bill Condon"],"franchises":["Twilight"]},"Robin Hood (1973)|1973":{"type":"film","directors":["Wolfgang Reitherman"]},"Good Will Hunting|1997":{"type":"film","directors":["Gus Van Sant"]},"Love Story|1970":{"type":"film","directors":["Arthur Hiller"]},"The Facts of Life|1979":{"type":"tv_series","creators":["Dick Clair","Jenna McMahon"],"franchises":["Diff’rent Strokes"]},"Elf|2003":{"type":"film","directors":["Jon Favreau"]},"The Great Escape|1963":{"type":"film","directors":["John Sturges"]},"Judgment Night|1993":{"type":"film","directors":["Stephen Hopkins"]},"Casablanca|1942":{"type":"film","directors":["Michael Curtiz"]},"Love Boat|1977":{"type":"tv_series","creators":["Wilford Lloyd Baumes"],"franchises":["The Love Boat"]},"Chungking Express|1994":{"type":"film","directors":["Wong Kar-wai"]},"Knight Rider|1982":{"type":"tv_series","creators":["Glen A. Larson"],"franchises":["Knight Rider"]},"The Point!|1971":{"type":"tv_special","directors":["Fred Wolf"]},"Blue Velvet|1986":{"type":"film","directors":["David Lynch"]},"Joan of Arcadia|2003":{"type":"tv_series","creators":["Barbara Hall"]},"Woodstock|1970":{"type":"documentary_film","directors":["Michael Wadleigh"]},"How the Grinch Stole Christmas|1966":{"type":"tv_special","directors":["Chuck Jones","Ben Washam"]},"Urban Cowboy|1980":{"type":"film","directors":["James Bridges"]},"Pet Sematary|1989":{"type":"film","directors":["Mary Lambert"],"franchises":["Pet Sematary"]},"Sing Street|2016":{"type":"film","directors":["John Carney"]},"Gilmore Girls|2000":{"type":"tv_series","creators":["Amy Sherman-Palladino"]},"Frasier|1993":{"type":"tv_series","creators":["David Angell","Peter Casey","David Lee"],"franchises":["Cheers / Frasier"]},"The Greatest Showman|2017":{"type":"film","directors":["Michael Gracey"]},"It's Always Sunny in Philadelphia|2005":{"type":"tv_series","creators":["Rob McElhenney"]},"Trolls|2016":{"type":"film","directors":["Mike Mitchell"],"franchises":["Trolls"]},"27 Dresses|2008":{"type":"film","directors":["Anne Fletcher"]},"Harry Potter and the Deathly Hallows ? Part 1|2010":{"type":"film","directors":["David Yates"],"franchises":["Harry Potter"]},"Parks and Recreation|2009":{"type":"tv_series","creators":["Greg Daniels","Michael Schur"]},"Top Hat|1935":{"type":"film","directors":["Mark Sandrich"]},"Spider-Man 2|2004":{"type":"film","directors":["Sam Raimi"],"franchises":["Spider-Man"]},"The Social Network|2010":{"type":"film","directors":["David Fincher"]},"Wet Hot American Summer|2001":{"type":"film","directors":["David Wain"],"franchises":["Wet Hot American Summer"]},"Fantastic Mr. Fox|2009":{"type":"film","directors":["Wes Anderson"]},"Get Back|2021":{"type":"tv_miniseries","directors":["Peter Jackson"]},"Stranger Than Paradise|1984":{"type":"film","directors":["Jim Jarmusch"]},"Coming Home|1978":{"type":"film","directors":["Hal Ashby"]},"Arrested Development|2003":{"type":"tv_series","creators":["Mitchell Hurwitz"]},"Phantom of the Paradise|1974":{"type":"film","directors":["Brian De Palma"]},"It's the Great Pumpkin, Charlie Brown|1966":{"type":"tv_special","directors":["Bill Melendez"],"franchises":["Peanuts"]},"True Stories|1986":{"type":"film","directors":["David Byrne"]},"How to Train Your Dragon|2010":{"type":"film","directors":["Chris Sanders","Dean DeBlois"],"franchises":["How to Train Your Dragon"]},"Coneheads|1993":{"type":"film","directors":["Steve Barron"]},"NBA on NBC|1990":{"type":"sports_broadcast"},"Play Misty for Me|1971":{"type":"film","directors":["Clint Eastwood"]},"The Blob|1958":{"type":"film","directors":["Irvin S. Yeaworth Jr.","Russell Doughten"],"franchises":["The Blob"]},"Speed Racer|1967":{"type":"tv_series","directors":["Hiroshi Sasagawa"],"creators":["Tatsuo Yoshida"],"franchises":["Speed Racer"]},"The Sting|1973":{"type":"film","directors":["George Roy Hill"],"franchises":["The Sting"]},"Yo Home to Bel-Air|1990":{"type":"tv_series","creators":["Andy Borowitz","Susan Borowitz"],"franchises":["The Fresh Prince of Bel-Air"]},"Cowboy Bebop|1998":{"type":"tv_series","directors":["Shinichirō Watanabe"],"franchises":["Cowboy Bebop"]},"A View to a Kill|1985":{"type":"film","directors":["John Glen"],"franchises":["James Bond"]},"Barney Miller|1975":{"type":"tv_series","creators":["Danny Arnold","Theodore J. Flicker"]},"The Rockford Files|1974":{"type":"tv_series","creators":["Roy Huggins","Stephen J. Cannell"],"franchises":["The Rockford Files"]},"Monty Python's Life of Brian|1979":{"type":"film","directors":["Terry Jones"]},"Slow Horses|2022":{"type":"tv_series","creators":["Will Smith"]},"Pee-wee's Big Adventure|1985":{"type":"film","directors":["Tim Burton"],"franchises":["Pee-wee Herman"]},"Philadelphia|1993":{"type":"film","directors":["Jonathan Demme"]},"The Perks of Being a Wallflower|2012":{"type":"film","directors":["Stephen Chbosky"]},"Pat Garrett and Billy the Kid|1973":{"type":"film","directors":["Sam Peckinpah"]},"Against All Odds|1984":{"type":"film","directors":["Taylor Hackford"]},"Thor: Ragnarok|2017":{"type":"film","directors":["Taika Waititi"],"franchises":["Thor"],"universes":["Marvel Cinematic Universe"]},"Trainspotting|1996":{"type":"film","directors":["Danny Boyle"],"franchises":["Trainspotting"]},"House|2004":{"type":"tv_series","creators":["David Shore"]},"Willy Wonka & the Chocolate Factory|1971":{"type":"film","directors":["Mel Stuart"],"franchises":["Willy Wonka"]},"Local Hero|1983":{"type":"film","directors":["Bill Forsyth"]},"Deliverance|1972":{"type":"film","directors":["John Boorman"]},"Action News|1970":{"type":"news_broadcast"},"Girls|2012":{"type":"tv_series","creators":["Lena Dunham"]},"Sixteen Candles|1984":{"type":"film","directors":["John Hughes"]},"The Good, the Bad and the Ugly|1966":{"type":"film","directors":["Sergio Leone"],"franchises":["Dollars Trilogy"]},"Scott Pilgrim vs. the World|2010":{"type":"film","directors":["Edgar Wright"],"franchises":["Scott Pilgrim"]},"All in the Family|1971":{"type":"tv_series","creators":["Norman Lear"],"franchises":["All in the Family"]},"True Blood|2008":{"type":"tv_series","creators":["Alan Ball"]},"Groundhog Day|1993":{"type":"film","directors":["Harold Ramis"]},"The Nightmare Before Christmas|1993":{"type":"film","directors":["Henry Selick"]},"Derry Girls|2018":{"type":"tv_series","directors":["Michael Lennox"],"creators":["Lisa McGee"]},"Austin Powers|1997":{"type":"film","directors":["Jay Roach"],"franchises":["Austin Powers"]},"American Gigolo|1980":{"type":"film","directors":["Paul Schrader"]},"Mobland|2025":{"type":"tv_series","creators":["Ronan Bennett"]},"Mister Rogers' Neighborhood|1968":{"type":"tv_series","creators":["Fred Rogers"]},"Halloween|1978":{"type":"film","directors":["John Carpenter"],"franchises":["Halloween"]},"Beverly Hills Cop|1984":{"type":"film","directors":["Martin Brest"],"franchises":["Beverly Hills Cop"]},"Smokey and the Bandit|1977":{"type":"film","directors":["Hal Needham"],"franchises":["Smokey and the Bandit"]},"The Princess Bride|1987":{"type":"film","directors":["Rob Reiner"]},"Arthur|1981":{"type":"film","directors":["Steve Gordon"]},"Eternal Sunshine of the Spotless Mind|2004":{"type":"film","directors":["Michel Gondry"]},"The Goonies|1985":{"type":"film","directors":["Richard Donner"]},"Veronica Mars|2004":{"type":"tv_series","creators":["Rob Thomas"],"franchises":["Veronica Mars"]},"The Thomas Crown Affair (1999)|1999":{"type":"film","directors":["John McTiernan"]},"Jurassic Park|1993":{"type":"film","directors":["Steven Spielberg"],"franchises":["Jurassic Park"]},"The Matrix|1999":{"type":"film","directors":["Lana Wachowski","Lilly Wachowski"],"franchises":["The Matrix"]},"Rock 'n' Roll High School|1979":{"type":"film","directors":["Allan Arkush"]},"The Beverly Hillbillies|1962":{"type":"tv_series","creators":["Paul Henning"],"universes":["Hooterville / Beverly Hillbillies"]},"Jojo Rabbit|2019":{"type":"film","directors":["Taika Waititi"]},"Bagdad Cafe|1987":{"type":"film","directors":["Percy Adlon"]},"The Adventures of Pete and Pete|1993":{"type":"tv_series","creators":["Will McRobb","Chris Viscardi"]},"When Harry Met Sally|1989":{"type":"film","directors":["Rob Reiner"]},"Wonder Boys|2000":{"type":"film","directors":["Curtis Hanson"]},"So I Married an Axe Murderer|1993":{"type":"film","directors":["Thomas Schlamme"]},"Sinners|2025":{"type":"film","directors":["Ryan Coogler"]},"Doctor Who|1963":{"type":"tv_series","creators":["Sydney Newman","C. E. Webber","Donald Wilson"],"franchises":["Doctor Who"]},"ER|1994":{"type":"tv_series","creators":["Michael Crichton"]},"The Mary Tyler Moore Show|1970":{"type":"tv_series","creators":["James L. Brooks","Allan Burns"],"franchises":["The Mary Tyler Moore Show"]},"Dr. No|1962":{"type":"film","directors":["Terence Young"],"franchises":["James Bond"]},"The Spy Who Loved Me|1977":{"type":"film","directors":["Lewis Gilbert"],"franchises":["James Bond"]},"The Golden Girls|1985":{"type":"tv_series","creators":["Susan Harris"],"franchises":["The Golden Girls"]},"Stand by Me|1986":{"type":"film","directors":["Rob Reiner"]},"Big Little Lies|2017":{"type":"tv_series","creators":["David E. Kelley"]},"The Silence of the Lambs|1991":{"type":"film","directors":["Jonathan Demme"],"franchises":["Hannibal Lecter"]},"Skyfall|2012":{"type":"film","directors":["Sam Mendes"],"franchises":["James Bond"]},"Taxi|1978":{"type":"tv_series","creators":["James L. Brooks","Stan Daniels","David Davis","Ed. Weinberger"]},"Mission Impossible|1966":{"type":"tv_series","creators":["Bruce Geller"],"franchises":["Mission: Impossible"]},"The Jeffersons|1975":{"type":"tv_series","creators":["Don Nicholl","Michael Ross","Bernie West"],"franchises":["All in the Family"]},"Fast Times at Ridgemont High|1982":{"type":"film","directors":["Amy Heckerling"]},"Caddyshack|1980":{"type":"film","directors":["Harold Ramis"],"franchises":["Caddyshack"]},"Raiders of the Lost Ark|1981":{"type":"film","directors":["Steven Spielberg"],"franchises":["Indiana Jones"]},"Cat People|1982":{"type":"film","directors":["Paul Schrader"]},"White Christmas|1954":{"type":"film","directors":["Michael Curtiz"]},"Toy Story|1995":{"type":"film","directors":["John Lasseter"],"franchises":["Toy Story"]},"The Way We Were|1973":{"type":"film","directors":["Sydney Pollack"]},"Chariots of Fire|1981":{"type":"film","directors":["Hugh Hudson"]},"She's Having a Baby|1988":{"type":"film","directors":["John Hughes"]},"Jaws|1975":{"type":"film","directors":["Steven Spielberg"]},"Working Girl|1988":{"type":"film","directors":["Mike Nichols"]},"Peter Gunn|1958":{"type":"tv_series","creators":["Blake Edwards"]},"A Star Is Born (2018)|2018":{"type":"film","directors":["Bradley Cooper"]},"Titanic|1997":{"type":"film","directors":["James Cameron"]},"Butch Cassidy and the Sundance Kid|1969":{"type":"film","directors":["George Roy Hill"]},"The Pink Panther|1963":{"type":"film","directors":["Blake Edwards"],"franchises":["The Pink Panther"]},"Do the Right Thing|1989":{"type":"film","directors":["Spike Lee"]},"Hawaii Five-O|1968":{"type":"tv_series","creators":["Leonard Freeman"],"franchises":["Hawaii Five-O"]},"Sanford and Son|1972":{"type":"tv_series","creators":["Norman Lear","Bud Yorkin"],"franchises":["Sanford and Son"]},"The Empire Strikes Back|1980":{"type":"film","directors":["Irvin Kershner"],"franchises":["Star Wars"]},"Welcome Back, Kotter|1975":{"type":"tv_series","creators":["Gabe Kaplan","Alan Sacks"]},"Singin' in the Rain|1952":{"type":"film","directors":["Gene Kelly","Stanley Donen"]},"The Greatest American Hero|1981":{"type":"tv_series","creators":["Stephen J. Cannell"]},"Ghost|1990":{"type":"film","directors":["Jerry Zucker"]},"The Exorcist|1973":{"type":"film","directors":["William Friedkin"],"franchises":["The Exorcist"]},"Ghostbusters|1984":{"type":"film","directors":["Ivan Reitman"],"franchises":["Ghostbusters"]},"9 to 5|1980":{"type":"film","directors":["Colin Higgins"]},"Wayne's World|1992":{"type":"film","directors":["Penelope Spheeris"]},"M*A*S*H|1972":{"type":"tv_series","creators":["Larry Gelbart"],"franchises":["M*A*S*H"]},"Live and Let Die|1973":{"type":"film","directors":["Guy Hamilton"],"franchises":["James Bond"]},"Shaft|1971":{"type":"film","directors":["Gordon Parks"],"franchises":["Shaft"]},"Fight Club|1999":{"type":"film","directors":["David Fincher"]},"Six Feet Under|2001":{"type":"tv_series","creators":["Alan Ball"]},"Breakfast at Tiffany's|1961":{"type":"film","directors":["Blake Edwards"]},"That Thing You Do!|1996":{"type":"film","directors":["Tom Hanks"]},"The Wire|2002":{"type":"tv_series","creators":["David Simon"]},"Rocky III|1982":{"type":"film","directors":["Sylvester Stallone"],"franchises":["Rocky"]},"Goldfinger|1964":{"type":"film","directors":["Guy Hamilton"],"franchises":["James Bond"]},"8 Mile|2002":{"type":"film","directors":["Curtis Hanson"]},"Cheers|1982":{"type":"tv_series","creators":["Glen Charles","Les Charles","James Burrows"],"franchises":["Cheers / Frasier"]},"Peaky Blinders|2013":{"type":"tv_series","creators":["Steven Knight"],"franchises":["Peaky Blinders"]},"To Sir with Love|1967":{"type":"film","directors":["James Clavell"]},"The Wonder Years|1988":{"type":"tv_series","creators":["Neal Marlens","Carol Black"]},"Friends|1994":{"type":"tv_series","creators":["David Crane","Marta Kauffman"]},"The Wizard of Oz|1939":{"type":"film","directors":["Victor Fleming"],"universes":["Land of Oz"]},"The Breakfast Club|1985":{"type":"film","directors":["John Hughes"]},"Say Anything|1989":{"type":"film","directors":["Cameron Crowe"]}};
+const $=id=>document.getElementById(id), esc=v=>String(v??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+
+function scrollbar(list){
+ const track=list.nextElementSibling,thumb=track.firstElementChild;
+function syncScrollbar(){
+ const max=list.scrollHeight-list.clientHeight;
+ track.hidden=max<=0;
+ if(max<=0)return;
+ const height=Math.max(32,track.clientHeight*list.clientHeight/list.scrollHeight);
+ thumb.style.height=height+'px';
+ thumb.style.top=(track.clientHeight-height)*list.scrollTop/max+'px';
+}
+let grab=0;
+function moveThumb(e){
+ const pos=e.clientY-track.getBoundingClientRect().top-grab;
+ list.scrollTop=pos*(list.scrollHeight-list.clientHeight)/Math.max(1,track.clientHeight-thumb.offsetHeight);
+}
+track.onpointerdown=e=>{
+ if(e.button!==0)return;
+ e.preventDefault();track.setPointerCapture(e.pointerId);
+ grab=e.target===thumb?e.clientY-thumb.getBoundingClientRect().top:thumb.offsetHeight/2;
+ moveThumb(e);
+};
+track.onpointermove=e=>{if(track.hasPointerCapture(e.pointerId))moveThumb(e)};
+list.addEventListener('scroll',syncScrollbar,{passive:true});
+new ResizeObserver(syncScrollbar).observe(list);
+
+ return syncScrollbar;
+}
+const syncResults=scrollbar($('rows')),syncDirectory=scrollbar($('directory'));
+let groups=[],current,reverse=false;
+const resultsPanel = $('results');
+const player = $('floating-player');
+function alignPlayer() {
+ const bounds = resultsPanel.getBoundingClientRect();
+ if (!bounds.width) return;
+ player.style.left = (bounds.left + bounds.width / 2) + 'px';
+ player.style.setProperty('--player-width', bounds.width + 'px');
+}
+new ResizeObserver(alignPlayer).observe(resultsPanel);
+window.addEventListener('resize', alignPlayer);
+
+function button(parent,label,action,cls=''){
+ const el=document.createElement('button');el.textContent=label;el.className=cls;el.onclick=action;parent.append(el);return el
+}
+function link(parent,label,url){
+ const el=document.createElement('a');el.textContent=label;el.href=url;el.target='_blank';el.rel='noopener';el.className='btn';parent.append(el)
+}
+let showAlbum=false;let available=[],scope='current';
+const fields=['Production Years','Artists','Directors & Creators','Franchises & Universes'];
+const filters=new Map(),expanded=new Set(),folded=new Set();
+const syncExplore=scrollbar($('facets'));
+function values(g){
+ return [[String(g.year)],g.songs.map(s=>s.artist),[...(g.c.directors||[]),...(g.c.creators||[])],[...(g.c.franchises||[]),...(g.c.universes||[])]].map(a=>new Set(a.filter(Boolean)))
+}
+function passes(g,except=-1){
+ for(const [i,t] of filters)if(i!==except&&!g.facets[i].has(t))return false;
+ return true
+}
+function explore(){
+ const box=$('facets'),position=box.scrollTop;box.replaceChildren();
+ $('reset').disabled=!filters.size;
+ $('chips').replaceChildren();
+ for(const [i,t] of filters)button($('chips'),t+' ×',()=>{filters.delete(i);applyFilters()});
+ fields.forEach((label,i)=>{
+  const counts=new Map();
+  for(const g of groups)if(passes(g,i))for(const value of g.facets[i])counts.set(value,(counts.get(value)||0)+1);
+  const items=[...counts].sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0]));
+  const block=document.createElement('section');box.append(block);
+  const head=button(block,(folded.has(i)?'▸ ':'▾ ')+label+' ('+items.length+')',()=>{
+   if(folded.has(i))folded.delete(i);else folded.add(i);explore()
+  },'facetHead');
+  head.setAttribute('aria-expanded',String(!folded.has(i)));
+  if(folded.has(i))return;
+  if(!items.length){const p=document.createElement('p');p.textContent='No matching credits';p.className='caption';block.append(p)}
+  for(const [t,n] of items.slice(0,expanded.has(i)?items.length:5)){
+   const b=button(block,'',()=>{if(filters.get(i)===t)filters.delete(i);else filters.set(i,t);applyFilters()},'facet');
+   b.setAttribute('aria-pressed',String(filters.get(i)===t));b.title=t;
+   b.innerHTML='<span>'+esc(t)+'</span><b>'+n+'</b>'
+  }
+  if(items.length>5)button(block,expanded.has(i)?'Show fewer':'Show all '+items.length,()=>{
+    if(expanded.has(i))expanded.delete(i);else expanded.add(i);explore();
+    $('facets').children[i].scrollIntoView({block:'nearest'})
+  },'more')
+ });
+ box.scrollTop=position;requestAnimationFrame(syncExplore)
+}
+function applyFilters(){
+ available=groups.filter(g=>passes(g));
+ $('rail').max=available.length-1;
+ const target=available.includes(current)?current:available.at(-1);
+ explore();select(target,null,filters.size?'filtered':'current')
+}
+$('reset').onclick=()=>{filters.clear();applyFilters()};
+let artTimer,activeButton,renderedList,renderedReverse;
+function scheduleCover(g,immediate){
+ clearTimeout(artTimer);
+ const cover=$('feature').firstChild;
+ const url=g.album_art||g.songs[0].album_art||g.songs[0].albumArt;
+ if(!url)return;
+ function load(){
+  if(current!==g||$('feature').firstChild!==cover)return;
+  const img=new Image();
+  img.alt='';img.decoding='async';
+  img.onload=()=>{if(current===g&&$('feature').firstChild===cover)cover.append(img)};
+  img.src=url;
+ }
+ if(immediate)load();else artTimer=setTimeout(load,120)
+}
+function directory(){
+ const box=$('directory'),old=box.scrollTop,detail=$('detail');
+ if(renderedList!==available||renderedReverse!==reverse){
+  renderedList=available;renderedReverse=reverse;
+  box.replaceChildren();activeButton=null;
+  $('dirCount').textContent=available.length+' of '+groups.length;
+  for(const g of reverse?available:[...available].reverse()){
+   const b=button(box,'',()=>{select(g);b.focus({preventScroll:true})},'dir');
+   b.id='dir-'+g.rank;b.dataset.rank=g.rank;
+   b.setAttribute('aria-expanded','false');
+   b.setAttribute('aria-controls','detail');
+   b.innerHTML='<span class="number">'+g.rank+'</span><span><strong>'+esc(g.movie)+'</strong> <small>'+esc(g.year)+'</small></span><span>'+g.songs.length+'</span><span aria-hidden="true">▸</span>';
+  }
+ }
+ const active=$('dir-'+current.rank);
+ if(active!==activeButton){
+  if(activeButton){
+   activeButton.classList.remove('active');
+   activeButton.setAttribute('aria-expanded','false');
+   activeButton.lastElementChild.textContent='▸'
+  }
+  activeButton=active;active.classList.add('active');active.setAttribute('aria-expanded','true');
+  active.lastElementChild.textContent='▾';active.after(detail);detail.setAttribute('aria-labelledby',active.id)
+ }
+ // Keep the previous offset within the range that shows the entire open item.
+ // The header pins at the top going up, the details pin at the bottom going down.
+ const v=box.getBoundingClientRect(),offset=box.scrollTop-v.top;
+ const top=active.getBoundingClientRect().top+offset;
+ const bottom=detail.getBoundingClientRect().bottom+offset;
+ box.scrollTop=Math.min(Math.floor(top),Math.max(old,Math.ceil(bottom-box.clientHeight)));
+ requestAnimationFrame(syncDirectory)
+}
+function select(g,id,mode='current'){
+ if(!g)return;const initial=!current;current=g;const j=available.indexOf(g);$('rail').value=j;$('rail').setAttribute('aria-valuetext','#'+g.rank+' '+g.movie);
+ $('prev').disabled=j===0;$('next').disabled=j===available.length-1;
+ const c=g.c,people=c.directors?.length?c.directors:c.creators||[],type=g.media_type||({film:'Movie',tv_series:'TV',tv_special:'TV special',tv:'TV'}[c.type]||'');
+ $('feature').innerHTML='<div class="cover">♫</div><div class="soundtrack-details"><h3>'+esc(g.movie)+'</h3><p class="meta">'+esc([g.year,type].filter(Boolean).join(' · '))+'</p>'+
+ (people.length?'<p class="meta">'+(c.directors?.length?'Directed by ':'Created by ')+esc(people.join(', '))+'</p>':'')+'<p class="meta">'+g.songs.length+(g.songs.length===1?' song':' songs')+' played</p></div>';
+ scheduleCover(g,initial);
+ $('album').replaceChildren();
+ for(const [key,label,host] of [['spotify','Spotify album','open.spotify.com'],['applemusic','Apple Music album','music.apple.com']]){
+ const url=g.album_links?.[key]?.url;
+ if (!url) continue;
+ const albumUrl = new URL(url);
+ if (albumUrl.origin !== 'https://' + host || !albumUrl.pathname.includes('/album/') || albumUrl.searchParams.has('i')) continue;
+ button($('album'), 'Play ' + label, () => {
+  Race2Player.update({ song: g.edition || g.movie, artist: label, media: { [key]: { url } } });
+  Race2Player.play(key);
+ }, key);
+ }
+ $('status').textContent='';directory();scope=mode;$('query').value='';results(id)
+}
+function clearResults(id){scope='current';$('query').value='';results(id)}
+function play(s,key){
+ Race2Player.update(s);Race2Player.play(key);
+ for(const el of $('rows').children)el.classList.toggle('active',el.dataset.id===String(s.id))
+}
+const showSongSharing = false;
+function results(id){
+ const listing=current.listing;
+ const enabled=!!listing?.length;
+ if(id||!enabled||scope!=='current'||$('query').value)showAlbum=false;
+ $('allTracks').disabled=!enabled;
+ $('allTracks').setAttribute('aria-pressed',String(showAlbum));
+ $('played').setAttribute('aria-pressed',String(!showAlbum));
+ $('hint').textContent=showAlbum?current.edition:enabled?'':'Album track list unavailable';
+
+ const q=$('query').value.trim().toLowerCase(),exact=q.length>1&&q.startsWith('"')&&q.endsWith('"');
+ const multi=q||scope!=='current';
+ const extra=showAlbum?current.songs.filter(s=>!listing.some(t=>t.playedId===s.id)):[];
+ const matches=showAlbum?[...listing,...extra]:(multi?available:[current]).flatMap(g=>g.songs.filter(s=>{
+  const fields=[s.song,s.artist,s.album,g.movie,g.year,'#'+g.rank,...(g.c.directors||[]),...(g.c.creators||[])].map(v=>String(v||'').toLowerCase());
+  return exact?fields.includes(q.slice(1,-1)):q.split(/\s+/).every(w=>fields.some(f=>f.includes(w)))
+ }));
+ $('clear').hidden=!multi;$('browse').hidden=!!(scope!=='current'&&!q);
+ $('summary').textContent=(q?'Search results':multi?(filters.size?'Filtered soundtracks':'Broadcast order'):'#'+current.rank+' · '+current.movie)+' · '+matches.length+(matches.length===1?' song':' songs');
+ if(showAlbum)$('summary').textContent=listing.length+' album tracks'+(extra.length?' · '+extra.length+' additional broadcast '+(extra.length===1?'entry':'entries'):'');
+ const box=$('rows'), ex=$('exports');
+ box.replaceChildren();box.scrollTop=0;
+ if(!matches.length)box.innerHTML='<p class="entry">No matches. Try another title or artist.</p>';
+ for(const s of matches){
+  const el=document.createElement('article');el.className='entry';el.dataset.id=s.id;
+  el.innerHTML='<div class="track-details"><strong>'+esc(s.song)+'</strong><div class="artist">'+esc(s.artist)+'</div><small>'+esc((multi?'#'+s.rank+' · '+s.movie+' · ':'')+(s.timeslice||'').slice(11,16))+' ET</small></div>';
+  if(s.position){
+   const seconds=Math.round(s.duration/1000);
+   el.querySelector('small').textContent='Track '+s.position+(seconds?' · '+Math.floor(seconds/60)+':'+String(seconds%60).padStart(2,'0'):'')+(s.playedId?' · Played title':'');
+  } else if(showAlbum && s===extra[0]){
+   const note=document.createElement('div');note.className='entry gold';note.textContent='Other broadcast entries · missing or different versions';box.append(note)
+  }
+  const act=document.createElement('div');act.className='row wrap actions';el.append(act);
+  for(const [key,label] of [['spotify','Spotify'],['applemusic','Apple Music'],['youtube','YouTube']]){
+   if(key==='youtube'?!getYouTubeVideoId(s.media.youtube):!s.media[key]?.url)continue;
+   button(act,'▶ '+label,()=>play(s,key),key)
+  }
+  if (showSongSharing && !s.position) {
+   const shareStatus = document.createElement('span');
+   shareStatus.className = 'share-status';
+   shareStatus.setAttribute('role', 'status');
+   button(act, 'Share song', () => share(s.rank, s.movie, s, shareStatus));
+   act.append(shareStatus);
+  }
+  box.append(el);if(String(s.id)===id){el.classList.add('active');box.scrollTop=el.offsetTop}
+ }
+ ex.replaceChildren();
+ box.append(ex);
+ for(const [key,label,ext] of [['spotify','Spotify links','m3u'],['applemusic','Apple links','txt']]){
+  let urls=matches.map(s=>s.media[key]?.url).filter(Boolean);
+  if(urls.length)button(ex,label+' ('+ext.toUpperCase()+')',()=>{
+   let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([(ext==='m3u'?'#EXTM3U\n':'')+urls.join('\n')+'\n'],{type:'text/plain'}));a.download='soundtracks-'+key+'.'+ext;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000)
+  })
+ }
+ let videos=matches.map(s=>getYouTubeVideoId(s.media.youtube)).filter(Boolean);
+ if(new Set(videos).size>1)button(ex,'Play YouTube Playlist',()=>Race2Player.playYouTubePlaylist(videos,'Results'));
+ requestAnimationFrame(syncResults)
+}
+async function share(rank,movie,s,feedback){
+ let u=new URL(location.href);u.hash='';u.search='';u.searchParams.set('rank',rank);if(s)u.searchParams.set('song',s.id);
+ let title='#'+rank+' '+movie+(s?' — '+s.song+' by '+s.artist:'');
+ if(location.protocol==='file:')return alert('Sharing requires the hosted dashboard.');
+ try{if(navigator.share&&matchMedia('(pointer:coarse)').matches)await navigator.share({title,url:u.href});else{await navigator.clipboard.writeText(u.href);feedback.textContent=(s?'Song':'Soundtrack')+' link copied'}}catch(e){if(e.name!=='AbortError')prompt('Copy link',u.href)}
+}
+$('share').onclick=()=>share(current.rank,current.movie,null,$('status'));
+$('order').onclick=()=>{reverse=!reverse;$('order').textContent=reverse?'1 → 100':'100 → 1';directory()};
+$('directory').addEventListener('keydown', event => {
+ if (event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
+ if (event.key !== 'ArrowUp' && event.key !== 'ArrowDown') return;
+ const directory = event.currentTarget;
+ const focusedRow = event.target.closest('button.dir');
+ if (!focusedRow && event.target !== directory) return;
+
+ const rows = Array.from(directory.querySelectorAll('button.dir'));
+ const index = rows.indexOf(focusedRow || $('dir-' + current?.rank));
+ if (index < 0) return;
+ event.preventDefault();
+ const offset = event.key === 'ArrowDown' ? 1 : -1;
+ rows[index + offset]?.click();
+});
+$('query').oninput=()=>results();
+$('clear').onclick=()=>clearResults();$('played').onclick=()=>{showAlbum=false;clearResults()};$('allTracks').onclick=()=>{showAlbum=true;clearResults()};
+$('browse').onclick=()=>{scope='filtered';$('query').value='';results()};
+$('rail').oninput=e=>select(available[+e.target.value]);
+$('prev').onclick=()=>select(available[available.indexOf(current)-1]);
+$('next').onclick=()=>select(available[available.indexOf(current)+1]);
+$('latest').onclick=()=>select(available.at(-1));
+$('player-close-btn').onclick=()=>{Race2Player.close();for(const el of $('rows').children)el.classList.remove('active')};
+$('player-sound-btn').onclick=()=>Race2Player.toggleYouTubeSound();
+async function get(path){let r=await fetch(path,{cache:'no-store'});if(!r.ok)throw Error(path);return r.json()}
+async function start(){
+ const [data, media, albums] = await Promise.all([
+  get('part2_reconciled.json'),
+  get('media-links.json'),
+  get('soundtrack-albums.json')
+ ]);
+ for (const group of data) {
+  Object.assign(group, albums[String(group.rank)]);
+ }
+ 
+ groups=data.filter(g=>g.songs?.length).sort((a,b)=>b.rank-a.rank);
+ let total=0;
+ for(const g of groups){
+  g.c=credits[g.movie+'|'+g.year]||{};
+  g.facets=values(g);g.songs.sort((a,b)=>a.timeslice.localeCompare(b.timeslice));
+  const albumTracksByPlay = new Map((g.listing || [])
+   .filter(track => track.playedId != null)
+   .map(track => [String(track.playedId), track]));
+  for (const song of g.songs) {
+   total++;
+   song.movie = g.movie;
+   song.rank = g.rank;
+   const linkedTrack = albumTracksByPlay.get(String(song.id));
+   song.media = { ...linkedTrack?.media, ...media?.tracks?.[song.id] };
+  }
+ }
+ $('counts').textContent=groups.length+' / 100 · '+total+' songs · Through #'+groups.at(-1).rank;$('rail').max=groups.length-1;
+ const params=new URLSearchParams(location.search),id=params.get('song');
+ const g=groups.find(x=>x.songs.some(s=>String(s.id)===id))||groups.find(x=>x.rank===Number(params.get('rank')))||groups.at(-1);
+ $('latest').textContent=groups.at(-1).rank===1?'#1':'Latest';
+ $('app').hidden=false;$('loading').hidden=true;available=groups;explore();select(g,id)
+}
+start().catch(e=>{$('app').hidden=true;$('loading').hidden=false;$('loading').textContent='Unable to load soundtrack data. Serve index.html and its three JSON files from the same directory.';console.error(e)})
+</script></body></html>
