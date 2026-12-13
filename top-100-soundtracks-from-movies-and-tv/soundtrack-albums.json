@@ -12623,6 +12623,9 @@
     "album_links": {
       "applemusic": {
         "url": "https://music.apple.com/us/album/the-graduate-original-motion-picture-soundtrack/1463652542?uo=4"
+      },
+      "spotify": {
+        "url": "https://open.spotify.com/album/4Y6Y51075ZorxVXgeFikcZ"
       }
     },
     "album_art": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/38/4b/c8/384bc80c-0617-cf55-b6f4-34cf4e30c11e/886447698648.jpg/100x100bb.jpg",
@@ -12638,6 +12641,10 @@
           "applemusic": {
             "id": "1463652551",
             "url": "https://music.apple.com/us/album/the-sound-of-silence-electric-version/1463652542?i=1463652551&uo=4"
+          },
+          "spotify": {
+            "id": "01CunmrRdM33szwPd3PYtm",
+            "url": "https://open.spotify.com/track/01CunmrRdM33szwPd3PYtm"
           }
         },
         "position": 1,
@@ -12654,6 +12661,10 @@
           "applemusic": {
             "id": "1463652558",
             "url": "https://music.apple.com/us/album/the-singleman-party-foxtrot/1463652542?i=1463652558&uo=4"
+          },
+          "spotify": {
+            "id": "5PpEo00up8Yfd3V7MZoQyj",
+            "url": "https://open.spotify.com/track/5PpEo00up8Yfd3V7MZoQyj"
           }
         },
         "position": 2,
@@ -12670,6 +12681,10 @@
           "applemusic": {
             "id": "1463652726",
             "url": "https://music.apple.com/us/album/mrs-robinson-version-1/1463652542?i=1463652726&uo=4"
+          },
+          "spotify": {
+            "id": "2Aa7a2Fr6IAVzngTSoAUNx",
+            "url": "https://open.spotify.com/track/2Aa7a2Fr6IAVzngTSoAUNx"
           }
         },
         "position": 3,
@@ -12686,6 +12701,10 @@
           "applemusic": {
             "id": "1463652727",
             "url": "https://music.apple.com/us/album/sunporch-cha-cha-cha/1463652542?i=1463652727&uo=4"
+          },
+          "spotify": {
+            "id": "3w5Azq90Kur3qbMLqITLIZ",
+            "url": "https://open.spotify.com/track/3w5Azq90Kur3qbMLqITLIZ"
           }
         },
         "position": 4,
@@ -12702,6 +12721,10 @@
           "applemusic": {
             "id": "1463652728",
             "url": "https://music.apple.com/us/album/scarborough-fair-canticle-interlude/1463652542?i=1463652728&uo=4"
+          },
+          "spotify": {
+            "id": "2z03vqSJmlGDi9SS7pVIFh",
+            "url": "https://open.spotify.com/track/2z03vqSJmlGDi9SS7pVIFh"
           }
         },
         "position": 5,
@@ -12718,6 +12741,10 @@
           "applemusic": {
             "id": "1463652730",
             "url": "https://music.apple.com/us/album/on-the-strip/1463652542?i=1463652730&uo=4"
+          },
+          "spotify": {
+            "id": "2CXElHlC9mXlYEgKpT0mDb",
+            "url": "https://open.spotify.com/track/2CXElHlC9mXlYEgKpT0mDb"
           }
         },
         "position": 6,
@@ -12734,6 +12761,10 @@
           "applemusic": {
             "id": "1463652741",
             "url": "https://music.apple.com/us/album/april-come-she-will/1463652542?i=1463652741&uo=4"
+          },
+          "spotify": {
+            "id": "3T9BSF5aI9NsxMwoyG5e9x",
+            "url": "https://open.spotify.com/track/3T9BSF5aI9NsxMwoyG5e9x"
           }
         },
         "position": 7,
@@ -12750,6 +12781,10 @@
           "applemusic": {
             "id": "1463652743",
             "url": "https://music.apple.com/us/album/the-folks/1463652542?i=1463652743&uo=4"
+          },
+          "spotify": {
+            "id": "1kWFeWUvoimZ5X3164yvJt",
+            "url": "https://open.spotify.com/track/1kWFeWUvoimZ5X3164yvJt"
           }
         },
         "position": 8,
@@ -12766,6 +12801,10 @@
           "applemusic": {
             "id": "1463652898",
             "url": "https://music.apple.com/us/album/scarborough-fair-canticle-extended-version/1463652542?i=1463652898&uo=4"
+          },
+          "spotify": {
+            "id": "3n7fX1PpAi4E4Izkvoj5M9",
+            "url": "https://open.spotify.com/track/3n7fX1PpAi4E4Izkvoj5M9"
           }
         },
         "position": 9,
@@ -12782,6 +12821,10 @@
           "applemusic": {
             "id": "1463652902",
             "url": "https://music.apple.com/us/album/a-great-effect/1463652542?i=1463652902&uo=4"
+          },
+          "spotify": {
+            "id": "70xU15z2cENH3VFw1yjamN",
+            "url": "https://open.spotify.com/track/70xU15z2cENH3VFw1yjamN"
           }
         },
         "position": 10,
@@ -12798,6 +12841,10 @@
           "applemusic": {
             "id": "1463652912",
             "url": "https://music.apple.com/us/album/the-big-bright-green-pleasure-machine-alternate-version/1463652542?i=1463652912&uo=4"
+          },
+          "spotify": {
+            "id": "0ukMJRQa8UoAbtNVIhEgYE",
+            "url": "https://open.spotify.com/track/0ukMJRQa8UoAbtNVIhEgYE"
           }
         },
         "position": 11,
@@ -12814,6 +12861,10 @@
           "applemusic": {
             "id": "1463652918",
             "url": "https://music.apple.com/us/album/whew/1463652542?i=1463652918&uo=4"
+          },
+          "spotify": {
+            "id": "3FoOSSLKE5dngrFsmDi6Yt",
+            "url": "https://open.spotify.com/track/3FoOSSLKE5dngrFsmDi6Yt"
           }
         },
         "position": 12,
@@ -12830,6 +12881,10 @@
           "applemusic": {
             "id": "1463652924",
             "url": "https://music.apple.com/us/album/mrs-robinson-version-2/1463652542?i=1463652924&uo=4"
+          },
+          "spotify": {
+            "id": "0Z8bVp8wkMa9OfL3buCdwC",
+            "url": "https://open.spotify.com/track/0Z8bVp8wkMa9OfL3buCdwC"
           }
         },
         "position": 13,
@@ -12846,6 +12901,10 @@
           "applemusic": {
             "id": "1463653077",
             "url": "https://music.apple.com/us/album/the-sound-of-silence-reprise/1463652542?i=1463653077&uo=4"
+          },
+          "spotify": {
+            "id": "6rWcj4WPPODZIRtJenwce3",
+            "url": "https://open.spotify.com/track/6rWcj4WPPODZIRtJenwce3"
           }
         },
         "position": 14,
@@ -12858,6 +12917,9 @@
     "album_links": {
       "applemusic": {
         "url": "https://music.apple.com/us/album/garden-state-music-from-the-motion-picture/153445128?uo=4"
+      },
+      "spotify": {
+        "url": "https://open.spotify.com/album/24mCiOTIF5Ob1uwluRFERv"
       }
     },
     "album_art": "https://is1-ssl.mzstatic.com/image/thumb/Features/d8/3a/0c/dj.rwbqmicn.jpg/100x100bb.jpg",
@@ -12873,6 +12935,10 @@
           "applemusic": {
             "id": "153445230",
             "url": "https://music.apple.com/us/album/dont-panic/153445128?i=153445230&uo=4"
+          },
+          "spotify": {
+            "id": "2QhURnm7mQDxBb5jWkbDug",
+            "url": "https://open.spotify.com/track/2QhURnm7mQDxBb5jWkbDug"
           }
         },
         "position": 1,
@@ -12889,6 +12955,10 @@
           "applemusic": {
             "id": "153445291",
             "url": "https://music.apple.com/us/album/caring-is-creepy/153445128?i=153445291&uo=4"
+          },
+          "spotify": {
+            "id": "1d1Uc9yNUMvUb0RbakGDt0",
+            "url": "https://open.spotify.com/track/1d1Uc9yNUMvUb0RbakGDt0"
           }
         },
         "position": 2,
@@ -12905,6 +12975,10 @@
           "applemusic": {
             "id": "153445309",
             "url": "https://music.apple.com/us/album/in-the-waiting-line/153445128?i=153445309&uo=4"
+          },
+          "spotify": {
+            "id": "6EOJjwcPgGWe98IDyCsBmY",
+            "url": "https://open.spotify.com/track/6EOJjwcPgGWe98IDyCsBmY"
           }
         },
         "position": 3,
@@ -12921,6 +12995,10 @@
           "applemusic": {
             "id": "153445410",
             "url": "https://music.apple.com/us/album/new-slang/153445128?i=153445410&uo=4"
+          },
+          "spotify": {
+            "id": "0NslHuacjxQYfUTOW3HCIV",
+            "url": "https://open.spotify.com/track/0NslHuacjxQYfUTOW3HCIV"
           }
         },
         "position": 4,
@@ -12937,6 +13015,10 @@
           "applemusic": {
             "id": "153445426",
             "url": "https://music.apple.com/us/album/i-just-dont-think-ill-ever-get-over-you/153445128?i=153445426&uo=4"
+          },
+          "spotify": {
+            "id": "3wTs7JMHnJWe08vKOZWu7D",
+            "url": "https://open.spotify.com/track/3wTs7JMHnJWe08vKOZWu7D"
           }
         },
         "position": 5,
@@ -12953,6 +13035,10 @@
           "applemusic": {
             "id": "153445459",
             "url": "https://music.apple.com/us/album/blue-eyes/153445128?i=153445459&uo=4"
+          },
+          "spotify": {
+            "id": "3EUm2KcYdgRhdrh7oYKZ3V",
+            "url": "https://open.spotify.com/track/3EUm2KcYdgRhdrh7oYKZ3V"
           }
         },
         "position": 6,
@@ -12969,6 +13055,10 @@
           "applemusic": {
             "id": "153445471",
             "url": "https://music.apple.com/us/album/fair/153445128?i=153445471&uo=4"
+          },
+          "spotify": {
+            "id": "6BGgrZYXAYXiRDBdW1yl2O",
+            "url": "https://open.spotify.com/track/6BGgrZYXAYXiRDBdW1yl2O"
           }
         },
         "position": 7,
@@ -12985,6 +13075,10 @@
           "applemusic": {
             "id": "153445484",
             "url": "https://music.apple.com/us/album/one-of-these-things-first/153445128?i=153445484&uo=4"
+          },
+          "spotify": {
+            "id": "6wuekNiL0KqFbvfdwuequN",
+            "url": "https://open.spotify.com/track/6wuekNiL0KqFbvfdwuequN"
           }
         },
         "position": 8,
@@ -13001,6 +13095,10 @@
           "applemusic": {
             "id": "153445536",
             "url": "https://music.apple.com/us/album/lebanese-blonde/153445128?i=153445536&uo=4"
+          },
+          "spotify": {
+            "id": "0KVNBXWdsyZs5dicoOTUyq",
+            "url": "https://open.spotify.com/track/0KVNBXWdsyZs5dicoOTUyq"
           }
         },
         "position": 9,
@@ -13017,6 +13115,10 @@
           "applemusic": {
             "id": "153445585",
             "url": "https://music.apple.com/us/album/the-only-living-boy-in-new-york/153445128?i=153445585&uo=4"
+          },
+          "spotify": {
+            "id": "5h6GtBMMb29l3EsbegykTD",
+            "url": "https://open.spotify.com/track/5h6GtBMMb29l3EsbegykTD"
           }
         },
         "position": 10,
@@ -13033,6 +13135,10 @@
           "applemusic": {
             "id": "153445610",
             "url": "https://music.apple.com/us/album/such-great-heights/153445128?i=153445610&uo=4"
+          },
+          "spotify": {
+            "id": "6dDxgfvM8pJm7AzmLZB1nN",
+            "url": "https://open.spotify.com/track/6dDxgfvM8pJm7AzmLZB1nN"
           }
         },
         "position": 11,
@@ -13049,6 +13155,10 @@
           "applemusic": {
             "id": "153445633",
             "url": "https://music.apple.com/us/album/let-go/153445128?i=153445633&uo=4"
+          },
+          "spotify": {
+            "id": "3xKTpGCsafXzV4muM1Hpl3",
+            "url": "https://open.spotify.com/track/3xKTpGCsafXzV4muM1Hpl3"
           }
         },
         "position": 12,
@@ -13065,6 +13175,10 @@
           "applemusic": {
             "id": "153445727",
             "url": "https://music.apple.com/us/album/winding-road/153445128?i=153445727&uo=4"
+          },
+          "spotify": {
+            "id": "1UgJSScZFHosKKrG7UzYNm",
+            "url": "https://open.spotify.com/track/1UgJSScZFHosKKrG7UzYNm"
           }
         },
         "position": 13,
@@ -13077,6 +13191,9 @@
     "album_links": {
       "applemusic": {
         "url": "https://music.apple.com/us/album/saturday-night-fever-the-original-movie-soundtrack/1442259177?uo=4"
+      },
+      "spotify": {
+        "url": "https://open.spotify.com/album/3xaCKtqadm4KnviPFKEjs7"
       }
     },
     "album_art": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/45/db/1d/45db1dac-fe00-3681-b216-266deea6e4cc/17UM1IM26789.rgb.jpg/100x100bb.jpg",
@@ -13417,6 +13534,337 @@
         "position": 21,
         "playedId": null,
         "duration": 254607
+      }
+    ]
+  },
+  "1": {
+    "album_links": {
+      "applemusic": {
+        "url": "https://music.apple.com/us/album/pulp-fiction-original-motion-picture-soundtrack/1469583186?uo=4"
+      }
+    },
+    "album_art": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/31/15/15/31151512-97d0-6abd-6218-b9800d9b71bc/06UMGIM02037.rgb.jpg/100x100bb.jpg",
+    "edition": "Pulp Fiction (Original Motion Picture Soundtrack)",
+    "listing": [
+      {
+        "id": "album-1-1",
+        "song": "Pumpkin and Honey Bunny (Dialogue Excerpt From \"Pulp Fiction\")",
+        "artist": "Tim Roth & Amanda Plummer",
+        "rank": 1,
+        "movie": "Pulp Fiction",
+        "media": {
+          "applemusic": {
+            "id": "1469583195",
+            "url": "https://music.apple.com/us/album/pumpkin-and-honey-bunny-dialogue-excerpt-from-pulp-fiction/1469583186?i=1469583195&uo=4"
+          }
+        },
+        "position": 1,
+        "playedId": null,
+        "duration": 13717
+      },
+      {
+        "id": "album-1-2",
+        "song": "Misirlou",
+        "artist": "Dick Dale & His Del-Tones",
+        "rank": 1,
+        "movie": "Pulp Fiction",
+        "media": {
+          "applemusic": {
+            "id": "1469583198",
+            "url": "https://music.apple.com/us/album/misirlou/1469583186?i=1469583198&uo=4"
+          }
+        },
+        "position": 2,
+        "playedId": null,
+        "duration": 133987
+      },
+      {
+        "id": "album-1-3",
+        "song": "Royale With Cheese (Dialogue Excerpt From \"Pulp Fiction\")",
+        "artist": "John Travolta & Samuel L. Jackson",
+        "rank": 1,
+        "movie": "Pulp Fiction",
+        "media": {
+          "applemusic": {
+            "id": "1469583200",
+            "url": "https://music.apple.com/us/album/royale-with-cheese-dialogue-excerpt-from-pulp-fiction/1469583186?i=1469583200&uo=4"
+          }
+        },
+        "position": 3,
+        "playedId": null,
+        "duration": 103854
+      },
+      {
+        "id": "album-1-4",
+        "song": "Jungle Boogie",
+        "artist": "Kool & The Gang",
+        "rank": 1,
+        "movie": "Pulp Fiction",
+        "media": {
+          "applemusic": {
+            "id": "1469583204",
+            "url": "https://music.apple.com/us/album/jungle-boogie/1469583186?i=1469583204&uo=4"
+          }
+        },
+        "position": 4,
+        "playedId": null,
+        "duration": 185672
+      },
+      {
+        "id": "album-1-5",
+        "song": "Let's Stay Together",
+        "artist": "Al Green",
+        "rank": 1,
+        "movie": "Pulp Fiction",
+        "media": {
+          "applemusic": {
+            "id": "1469583388",
+            "url": "https://music.apple.com/us/album/lets-stay-together/1469583186?i=1469583388&uo=4"
+          }
+        },
+        "position": 5,
+        "playedId": null,
+        "duration": 196093
+      },
+      {
+        "id": "album-1-6",
+        "song": "Bustin' Surfboards",
+        "artist": "The Tornados",
+        "rank": 1,
+        "movie": "Pulp Fiction",
+        "media": {
+          "applemusic": {
+            "id": "1469583405",
+            "url": "https://music.apple.com/us/album/bustin-surfboards/1469583186?i=1469583405&uo=4"
+          }
+        },
+        "position": 6,
+        "playedId": null,
+        "duration": 147193
+      },
+      {
+        "id": "album-1-7",
+        "song": "Lonesome Town",
+        "artist": "Ricky Nelson",
+        "rank": 1,
+        "movie": "Pulp Fiction",
+        "media": {
+          "applemusic": {
+            "id": "1469583408",
+            "url": "https://music.apple.com/us/album/lonesome-town/1469583186?i=1469583408&uo=4"
+          }
+        },
+        "position": 7,
+        "playedId": null,
+        "duration": 133553
+      },
+      {
+        "id": "album-1-8",
+        "song": "Son of a Preacher Man",
+        "artist": "Dusty Springfield",
+        "rank": 1,
+        "movie": "Pulp Fiction",
+        "media": {
+          "applemusic": {
+            "id": "1469583411",
+            "url": "https://music.apple.com/us/album/son-of-a-preacher-man/1469583186?i=1469583411&uo=4"
+          }
+        },
+        "position": 8,
+        "playedId": null,
+        "duration": 146495
+      },
+      {
+        "id": "album-1-9",
+        "song": "Zed's Dead Baby (Dialogue Excerpt From \"Pulp Fiction\")",
+        "artist": "Maria De Medeiros & Bruce Willis",
+        "rank": 1,
+        "movie": "Pulp Fiction",
+        "media": {
+          "applemusic": {
+            "id": "1469583508",
+            "url": "https://music.apple.com/us/album/zeds-dead-baby-dialogue-excerpt-from-pulp-fiction/1469583186?i=1469583508&uo=4"
+          }
+        },
+        "position": 9,
+        "playedId": null,
+        "duration": 12296
+      },
+      {
+        "id": "album-1-10",
+        "song": "Bullwinkle, Pt. II",
+        "artist": "The Centurians",
+        "rank": 1,
+        "movie": "Pulp Fiction",
+        "media": {
+          "applemusic": {
+            "id": "1469583511",
+            "url": "https://music.apple.com/us/album/bullwinkle-pt-ii/1469583186?i=1469583511&uo=4"
+          }
+        },
+        "position": 10,
+        "playedId": null,
+        "duration": 137977
+      },
+      {
+        "id": "album-1-11",
+        "song": "Jack Rabbit Slims Twist Contest (Dialogue Excerpt From \"Pulp Fiction\")",
+        "artist": "Jerome Patrick Hoban",
+        "rank": 1,
+        "movie": "Pulp Fiction",
+        "media": {
+          "applemusic": {
+            "id": "1469583515",
+            "url": "https://music.apple.com/us/album/jack-rabbit-slims-twist-contest-dialogue-excerpt-from/1469583186?i=1469583515&uo=4"
+          }
+        },
+        "position": 11,
+        "playedId": null,
+        "duration": 31995
+      },
+      {
+        "id": "album-1-12",
+        "song": "You Never Can Tell",
+        "artist": "Chuck Berry",
+        "rank": 1,
+        "movie": "Pulp Fiction",
+        "media": {
+          "applemusic": {
+            "id": "1469583520",
+            "url": "https://music.apple.com/us/album/you-never-can-tell/1469583186?i=1469583520&uo=4"
+          }
+        },
+        "position": 12,
+        "playedId": "air-9c72f9926b21bec9",
+        "duration": 161198
+      },
+      {
+        "id": "album-1-13",
+        "song": "Girl, You'll Be a Woman Soon",
+        "artist": "Urge Overkill",
+        "rank": 1,
+        "movie": "Pulp Fiction",
+        "media": {
+          "applemusic": {
+            "id": "1469583523",
+            "url": "https://music.apple.com/us/album/girl-youll-be-a-woman-soon/1469583186?i=1469583523&uo=4"
+          }
+        },
+        "position": 13,
+        "playedId": "air-62cf3b889611d19e",
+        "duration": 190465
+      },
+      {
+        "id": "album-1-14",
+        "song": "If Love Is a Red Dress (Hang Me In Rags)",
+        "artist": "Maria McKee",
+        "rank": 1,
+        "movie": "Pulp Fiction",
+        "media": {
+          "applemusic": {
+            "id": "1469583525",
+            "url": "https://music.apple.com/us/album/if-love-is-a-red-dress-hang-me-in-rags/1469583186?i=1469583525&uo=4"
+          }
+        },
+        "position": 14,
+        "playedId": null,
+        "duration": 296142
+      },
+      {
+        "id": "album-1-15",
+        "song": "Bring Out the Gimp (Dialogue Excerpt From \"Pulp Fiction\")",
+        "artist": "Peter Greene & Duane Whitaker",
+        "rank": 1,
+        "movie": "Pulp Fiction",
+        "media": {
+          "applemusic": {
+            "id": "1469583527",
+            "url": "https://music.apple.com/us/album/bring-out-the-gimp-dialogue-excerpt-from-pulp-fiction/1469583186?i=1469583527&uo=4"
+          }
+        },
+        "position": 15,
+        "playedId": null,
+        "duration": 8215
+      },
+      {
+        "id": "album-1-16",
+        "song": "Comanche",
+        "artist": "The Revels",
+        "rank": 1,
+        "movie": "Pulp Fiction",
+        "media": {
+          "applemusic": {
+            "id": "1469583533",
+            "url": "https://music.apple.com/us/album/comanche/1469583186?i=1469583533&uo=4"
+          }
+        },
+        "position": 16,
+        "playedId": null,
+        "duration": 123856
+      },
+      {
+        "id": "album-1-17",
+        "song": "Flowers On the Wall",
+        "artist": "The Statler Brothers",
+        "rank": 1,
+        "movie": "Pulp Fiction",
+        "media": {
+          "applemusic": {
+            "id": "1469583535",
+            "url": "https://music.apple.com/us/album/flowers-on-the-wall/1469583186?i=1469583535&uo=4"
+          }
+        },
+        "position": 17,
+        "playedId": null,
+        "duration": 143583
+      },
+      {
+        "id": "album-1-18",
+        "song": "Personality Goes a Long Way (Dialogue Excerpt From \"Pulp Fiction\")",
+        "artist": "John Travolta & Samuel L. Jackson",
+        "rank": 1,
+        "movie": "Pulp Fiction",
+        "media": {
+          "applemusic": {
+            "id": "1469583657",
+            "url": "https://music.apple.com/us/album/personality-goes-a-long-way-dialogue-excerpt-from/1469583186?i=1469583657&uo=4"
+          }
+        },
+        "position": 18,
+        "playedId": null,
+        "duration": 61584
+      },
+      {
+        "id": "album-1-19",
+        "song": "Surf Rider",
+        "artist": "The Lively Ones",
+        "rank": 1,
+        "movie": "Pulp Fiction",
+        "media": {
+          "applemusic": {
+            "id": "1469583665",
+            "url": "https://music.apple.com/us/album/surf-rider/1469583186?i=1469583665&uo=4"
+          }
+        },
+        "position": 19,
+        "playedId": null,
+        "duration": 200025
+      },
+      {
+        "id": "album-1-20",
+        "song": "Ezekiel 25:17 (Dialogue Excerpt From \"Pulp Fiction\")",
+        "artist": "Samuel L. Jackson",
+        "rank": 1,
+        "movie": "Pulp Fiction",
+        "media": {
+          "applemusic": {
+            "id": "1469583668",
+            "url": "https://music.apple.com/us/album/ezekiel-25-17-dialogue-excerpt-from-pulp-fiction/1469583186?i=1469583668&uo=4"
+          }
+        },
+        "position": 20,
+        "playedId": null,
+        "duration": 51573
       }
     ]
   }
