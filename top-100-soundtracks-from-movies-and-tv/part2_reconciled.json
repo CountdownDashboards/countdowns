@@ -1,5 +1,637 @@
 [
   {
+    "rank": 5,
+    "id": null,
+    "movie": "Goodfellas",
+    "year": 1990,
+    "media_type": null,
+    "total_votes": null,
+    "songs": [
+      {
+        "id": "air-205d32451d55aa2c",
+        "rank": 5,
+        "artist": "Harry Nilsson",
+        "song": "Jump Into The Fire",
+        "album": "Nilsson Schmilsson",
+        "timeslice": "2026-12-13 16:46:13",
+        "albumArt": "https://i.scdn.co/image/ab67616d00001e02b0eab1f14835fd46184ef69e",
+        "streamPreview": "https://p.scdn.co/mp3-preview/278d85ae5ca1c4e842e084c392b872fcbaa8bf3d?cid=50356117fdab41979e6d5089fcf2dce4",
+        "preview_status": "unverified",
+        "additional_data": {
+          "movie": "Goodfellas",
+          "movie_year": "1990",
+          "xpn_rank": 5,
+          "other": ""
+        },
+        "soundtrack_id": null,
+        "wxpn_song_id": null,
+        "media_type": null,
+        "song_rank": null,
+        "votes": null,
+        "released_at": null,
+        "album_art": "https://i.scdn.co/image/ab67616d00001e02b0eab1f14835fd46184ef69e"
+      },
+      {
+        "id": "air-eec6e2e45e7c61eb",
+        "rank": 5,
+        "artist": "The Rolling Stones",
+        "song": "Gimme Shelter",
+        "album": "Let It Bleed",
+        "timeslice": "2026-12-13 16:53:23",
+        "albumArt": "https://i.scdn.co/image/ab67616d00001e022af30c881bb23cfb82a8cf99",
+        "streamPreview": "",
+        "preview_status": "missing",
+        "additional_data": {
+          "movie": "Goodfellas",
+          "movie_year": "1990",
+          "xpn_rank": 5,
+          "other": ""
+        },
+        "soundtrack_id": null,
+        "wxpn_song_id": null,
+        "media_type": null,
+        "song_rank": null,
+        "votes": null,
+        "released_at": null,
+        "album_art": "https://i.scdn.co/image/ab67616d00001e022af30c881bb23cfb82a8cf99"
+      },
+      {
+        "id": "air-e0ae79a04e249a73",
+        "rank": 5,
+        "artist": "Derek & The Dominos",
+        "song": "Layla",
+        "album": "Layla And Other Assorted Love Songs",
+        "timeslice": "2026-12-13 16:58:32",
+        "albumArt": "https://i.scdn.co/image/ab67616d00001e02fbcaf7402f38faac27610efc",
+        "streamPreview": "",
+        "preview_status": "missing",
+        "additional_data": {
+          "movie": "Goodfellas",
+          "movie_year": "1990",
+          "xpn_rank": 5,
+          "other": ""
+        },
+        "soundtrack_id": null,
+        "wxpn_song_id": null,
+        "media_type": null,
+        "song_rank": null,
+        "votes": null,
+        "released_at": null,
+        "album_art": "https://i.scdn.co/image/ab67616d00001e02fbcaf7402f38faac27610efc"
+      }
+    ]
+  },
+  {
+    "rank": 6,
+    "id": null,
+    "movie": "Purple Rain",
+    "year": 1984,
+    "media_type": null,
+    "total_votes": null,
+    "songs": [
+      {
+        "id": "air-6821013737cfe98c",
+        "rank": 6,
+        "artist": "Prince & The Revolution",
+        "song": "Let's Go Crazy",
+        "album": "Purple Rain",
+        "timeslice": "2026-12-13 16:24:00",
+        "albumArt": "https://i.scdn.co/image/ab67616d00001e028a2ce3f148f57584269c3782",
+        "streamPreview": "https://p.scdn.co/mp3-preview/2060da11535d45b9c3baa76de001eed8ac06e726?cid=50356117fdab41979e6d5089fcf2dce4",
+        "preview_status": "unverified",
+        "additional_data": {
+          "movie": "Purple Rain",
+          "movie_year": "1984",
+          "xpn_rank": 6,
+          "other": ""
+        },
+        "soundtrack_id": null,
+        "wxpn_song_id": null,
+        "media_type": null,
+        "song_rank": null,
+        "votes": null,
+        "released_at": null,
+        "album_art": "https://i.scdn.co/image/ab67616d00001e028a2ce3f148f57584269c3782"
+      },
+      {
+        "id": "air-3d1a92c2dcb935cc",
+        "rank": 6,
+        "artist": "Prince & The Revolution",
+        "song": "When Doves Cry",
+        "album": "Purple Rain",
+        "timeslice": "2026-12-13 16:28:38",
+        "albumArt": "https://i.scdn.co/image/ab67616d00001e028a2ce3f148f57584269c3782",
+        "streamPreview": "https://p.scdn.co/mp3-preview/f7110b93ffc4b3746092e331c2e7188cfc283800?cid=50356117fdab41979e6d5089fcf2dce4",
+        "preview_status": "unverified",
+        "additional_data": {
+          "movie": "Purple Rain",
+          "movie_year": "1984",
+          "xpn_rank": 6,
+          "other": ""
+        },
+        "soundtrack_id": null,
+        "wxpn_song_id": null,
+        "media_type": null,
+        "song_rank": null,
+        "votes": null,
+        "released_at": null,
+        "album_art": "https://i.scdn.co/image/ab67616d00001e028a2ce3f148f57584269c3782"
+      },
+      {
+        "id": "air-7bd1e13bd67bc844",
+        "rank": 6,
+        "artist": "Prince & The Revolution",
+        "song": "Purple Rain",
+        "album": "Purple Rain",
+        "timeslice": "2026-12-13 16:36:02",
+        "albumArt": "https://i.scdn.co/image/ab67616d00001e028a2ce3f148f57584269c3782",
+        "streamPreview": "https://p.scdn.co/mp3-preview/81bd92ac70dc7b6dd32aabfb186fe67857147834?cid=50356117fdab41979e6d5089fcf2dce4",
+        "preview_status": "unverified",
+        "additional_data": {
+          "movie": "Purple Rain",
+          "movie_year": "1984",
+          "xpn_rank": 6,
+          "other": ""
+        },
+        "soundtrack_id": null,
+        "wxpn_song_id": null,
+        "media_type": null,
+        "song_rank": null,
+        "votes": null,
+        "released_at": null,
+        "album_art": "https://i.scdn.co/image/ab67616d00001e028a2ce3f148f57584269c3782"
+      }
+    ]
+  },
+  {
+    "rank": 7,
+    "id": null,
+    "movie": "The Sopranos",
+    "year": 1999,
+    "media_type": null,
+    "total_votes": null,
+    "songs": [
+      {
+        "id": "air-5df08de248f0cd30",
+        "rank": 7,
+        "artist": "Alabama 3",
+        "song": "Woke Up This Morning",
+        "album": "Exile On Coldharbour Lane",
+        "timeslice": "2026-12-13 16:10:29",
+        "albumArt": "https://i.scdn.co/image/ab67616d00001e0211e9d24e20e92ca8132f1d61",
+        "streamPreview": "",
+        "preview_status": "missing",
+        "additional_data": {
+          "movie": "The Sopranos",
+          "movie_year": "1999",
+          "xpn_rank": 7,
+          "other": ""
+        },
+        "soundtrack_id": null,
+        "wxpn_song_id": null,
+        "media_type": null,
+        "song_rank": null,
+        "votes": null,
+        "released_at": null,
+        "album_art": "https://i.scdn.co/image/ab67616d00001e0211e9d24e20e92ca8132f1d61"
+      },
+      {
+        "id": "air-65d294f98d6e86ac",
+        "rank": 7,
+        "artist": "Steely Dan",
+        "song": "Dirty Work",
+        "album": "Can't Buy A Thrill",
+        "timeslice": "2026-12-13 16:14:03",
+        "albumArt": "https://i.scdn.co/image/ab67616d00001e020ddd7e736f870994f4707947",
+        "streamPreview": "",
+        "preview_status": "missing",
+        "additional_data": {
+          "movie": "The Sopranos",
+          "movie_year": "1999",
+          "xpn_rank": 7,
+          "other": ""
+        },
+        "soundtrack_id": null,
+        "wxpn_song_id": null,
+        "media_type": null,
+        "song_rank": null,
+        "votes": null,
+        "released_at": null,
+        "album_art": "https://i.scdn.co/image/ab67616d00001e020ddd7e736f870994f4707947"
+      },
+      {
+        "id": "air-5fc3fab445ef4dc3",
+        "rank": 7,
+        "artist": "Journey",
+        "song": "Don't Stop Believin'",
+        "album": "Escape",
+        "timeslice": "2026-12-13 16:17:23",
+        "albumArt": "https://i.scdn.co/image/ab67616d00001e0223290120a609a65e14cfe018",
+        "streamPreview": "https://p.scdn.co/mp3-preview/a67d5e362ce395391e0a9dadb0dd26b2cc56baec?cid=50356117fdab41979e6d5089fcf2dce4",
+        "preview_status": "unverified",
+        "additional_data": {
+          "movie": "The Sopranos",
+          "movie_year": "1999",
+          "xpn_rank": 7,
+          "other": ""
+        },
+        "soundtrack_id": null,
+        "wxpn_song_id": null,
+        "media_type": null,
+        "song_rank": null,
+        "votes": null,
+        "released_at": null,
+        "album_art": "https://i.scdn.co/image/ab67616d00001e0223290120a609a65e14cfe018"
+      }
+    ]
+  },
+  {
+    "rank": 8,
+    "id": null,
+    "movie": "Almost Famous",
+    "year": 2000,
+    "media_type": null,
+    "total_votes": null,
+    "songs": [
+      {
+        "id": "air-ac1fad337e84838c",
+        "rank": 8,
+        "artist": "Simon & Garfunkel",
+        "song": "America",
+        "album": "Bookends",
+        "timeslice": "2026-12-13 15:56:11",
+        "albumArt": "https://i.scdn.co/image/ab67616d00001e02e67cbc6061edcdaa6f0cf570",
+        "streamPreview": "https://p.scdn.co/mp3-preview/73b1ad2a60c144b21a3a3e464f0cf79d71e5f68c?cid=50356117fdab41979e6d5089fcf2dce4",
+        "preview_status": "unverified",
+        "additional_data": {
+          "movie": "Almost Famous",
+          "movie_year": "2000",
+          "xpn_rank": 8,
+          "other": ""
+        },
+        "soundtrack_id": null,
+        "wxpn_song_id": null,
+        "media_type": null,
+        "song_rank": null,
+        "votes": null,
+        "released_at": null,
+        "album_art": "https://i.scdn.co/image/ab67616d00001e02e67cbc6061edcdaa6f0cf570"
+      },
+      {
+        "id": "air-d3bf7aaf3b3ad6cf",
+        "rank": 8,
+        "artist": "Cat Stevens",
+        "song": "The Wind",
+        "album": "Teaser And The Firecat",
+        "timeslice": "2026-12-13 15:59:41",
+        "albumArt": "https://i.scdn.co/image/ab67616d00001e020f284f5845974aa71ebc395d",
+        "streamPreview": "",
+        "preview_status": "missing",
+        "additional_data": {
+          "movie": "Almost Famous",
+          "movie_year": "2000",
+          "xpn_rank": 8,
+          "other": ""
+        },
+        "soundtrack_id": null,
+        "wxpn_song_id": null,
+        "media_type": null,
+        "song_rank": null,
+        "votes": null,
+        "released_at": null,
+        "album_art": "https://i.scdn.co/image/ab67616d00001e020f284f5845974aa71ebc395d"
+      },
+      {
+        "id": "air-35630ceca01f8ac3",
+        "rank": 8,
+        "artist": "Elton John",
+        "song": "Tiny Dancer",
+        "album": "Madman Across The Water",
+        "timeslice": "2026-12-13 16:01:19",
+        "albumArt": "https://i.scdn.co/image/ab67616d00001e02d03ab2da904d8251a87bbc31",
+        "streamPreview": "",
+        "preview_status": "missing",
+        "additional_data": {
+          "movie": "Almost Famous",
+          "movie_year": "2000",
+          "xpn_rank": 8,
+          "other": ""
+        },
+        "soundtrack_id": null,
+        "wxpn_song_id": null,
+        "media_type": null,
+        "song_rank": null,
+        "votes": null,
+        "released_at": null,
+        "album_art": "https://i.scdn.co/image/ab67616d00001e02d03ab2da904d8251a87bbc31"
+      }
+    ]
+  },
+  {
+    "rank": 9,
+    "id": null,
+    "movie": "O Brother, Where Art Thou?",
+    "year": 2000,
+    "media_type": null,
+    "total_votes": null,
+    "songs": [
+      {
+        "id": "air-984550e0f6ffcded",
+        "rank": 9,
+        "artist": "Alison Krauss",
+        "song": "Down To The River to Pray",
+        "album": "O Brother Where Art Thou (soundtrack)",
+        "timeslice": "2026-12-13 15:43:59",
+        "albumArt": "https://i.scdn.co/image/ab67616d00001e020343574603e6094988bfedda",
+        "streamPreview": "",
+        "preview_status": "missing",
+        "additional_data": {
+          "movie": "O Brother, Where Art Thou?",
+          "movie_year": "2000",
+          "xpn_rank": 9,
+          "other": ""
+        },
+        "soundtrack_id": null,
+        "wxpn_song_id": null,
+        "media_type": null,
+        "song_rank": null,
+        "votes": null,
+        "released_at": null,
+        "album_art": "https://i.scdn.co/image/ab67616d00001e020343574603e6094988bfedda"
+      },
+      {
+        "id": "air-79a327faf2a949cb",
+        "rank": 9,
+        "artist": "Soggy Bottom Boys",
+        "song": "I Am A Man Of Constant Sorrow",
+        "album": "O Brother Where Art Thou (soundtrack)",
+        "timeslice": "2026-12-13 15:47:17",
+        "albumArt": "https://i.scdn.co/image/ab67616d00001e02a7e90e0f6a18e36a594d39c2",
+        "streamPreview": "",
+        "preview_status": "missing",
+        "additional_data": {
+          "movie": "O Brother, Where Art Thou?",
+          "movie_year": "2000",
+          "xpn_rank": 9,
+          "other": ""
+        },
+        "soundtrack_id": null,
+        "wxpn_song_id": null,
+        "media_type": null,
+        "song_rank": null,
+        "votes": null,
+        "released_at": null,
+        "album_art": "https://i.scdn.co/image/ab67616d00001e02a7e90e0f6a18e36a594d39c2"
+      },
+      {
+        "id": "air-cf24ae02c8e6c579",
+        "rank": 9,
+        "artist": "Alison Krauss & Gillian Welch",
+        "song": "I'll Fly Away",
+        "album": "O Brother Where Art Thou (soundtrack)",
+        "timeslice": "2026-12-13 15:50:17",
+        "albumArt": "https://i.scdn.co/image/ab67616d00001e02a7e90e0f6a18e36a594d39c2",
+        "streamPreview": "",
+        "preview_status": "missing",
+        "additional_data": {
+          "movie": "O Brother, Where Art Thou?",
+          "movie_year": "2000",
+          "xpn_rank": 9,
+          "other": ""
+        },
+        "soundtrack_id": null,
+        "wxpn_song_id": null,
+        "media_type": null,
+        "song_rank": null,
+        "votes": null,
+        "released_at": null,
+        "album_art": "https://i.scdn.co/image/ab67616d00001e02a7e90e0f6a18e36a594d39c2"
+      }
+    ]
+  },
+  {
+    "rank": 10,
+    "id": null,
+    "movie": "Philadelphia",
+    "year": 1993,
+    "media_type": null,
+    "total_votes": null,
+    "songs": [
+      {
+        "id": "air-cb81df5f679b0c27",
+        "rank": 10,
+        "artist": "Bruce Springsteen",
+        "song": "Streets Of Philadelphia",
+        "album": "Philadelphia (soundtrack)",
+        "timeslice": "2026-12-13 15:30:15",
+        "albumArt": "https://i.scdn.co/image/ab67616d00001e02e2834dd2e3c55382ee00355d",
+        "streamPreview": "https://p.scdn.co/mp3-preview/160badedd924bd1ebec6dbbd8ba7a1831e3b4809?cid=50356117fdab41979e6d5089fcf2dce4",
+        "preview_status": "unverified",
+        "additional_data": {
+          "movie": "Philadelphia",
+          "movie_year": "1993",
+          "xpn_rank": 10,
+          "other": ""
+        },
+        "soundtrack_id": null,
+        "wxpn_song_id": null,
+        "media_type": null,
+        "song_rank": null,
+        "votes": null,
+        "released_at": null,
+        "album_art": "https://i.scdn.co/image/ab67616d00001e02e2834dd2e3c55382ee00355d"
+      },
+      {
+        "id": "air-2b2e33636c74ed5b",
+        "rank": 10,
+        "artist": "Neil Young",
+        "song": "Philadelphia",
+        "album": "Philadelphia (soundtrack)",
+        "timeslice": "2026-12-13 15:34:44",
+        "albumArt": "https://i.scdn.co/image/ab67616d00001e02c22eeca945d43c39a319f718",
+        "streamPreview": "https://p.scdn.co/mp3-preview/7d37f68395669c6e3d18f9ac306c48b962767a8c?cid=50356117fdab41979e6d5089fcf2dce4",
+        "preview_status": "unverified",
+        "additional_data": {
+          "movie": "Philadelphia",
+          "movie_year": "1993",
+          "xpn_rank": 10,
+          "other": ""
+        },
+        "soundtrack_id": null,
+        "wxpn_song_id": null,
+        "media_type": null,
+        "song_rank": null,
+        "votes": null,
+        "released_at": null,
+        "album_art": "https://i.scdn.co/image/ab67616d00001e02c22eeca945d43c39a319f718"
+      }
+    ]
+  },
+  {
+    "rank": 11,
+    "id": null,
+    "movie": "Stranger Things",
+    "year": 2016,
+    "media_type": null,
+    "total_votes": null,
+    "songs": [
+      {
+        "id": "air-93ee94fc46eefd8e",
+        "rank": 11,
+        "artist": "Kate Bush",
+        "song": "Running Up That Hill (A Deal with God)",
+        "album": "Hounds Of Love",
+        "timeslice": "2026-12-13 15:09:57",
+        "albumArt": "https://i.scdn.co/image/ab67616d00001e02ad08f4b38efbff0c0da0f252",
+        "streamPreview": "https://p.scdn.co/mp3-preview/861d26b52ece3e3ad72a7dc3463daece3478801a?cid=50356117fdab41979e6d5089fcf2dce4",
+        "preview_status": "unverified",
+        "additional_data": {
+          "movie": "Stranger Things",
+          "movie_year": "2016",
+          "xpn_rank": 11,
+          "other": ""
+        },
+        "soundtrack_id": null,
+        "wxpn_song_id": null,
+        "media_type": null,
+        "song_rank": null,
+        "votes": null,
+        "released_at": null,
+        "album_art": "https://i.scdn.co/image/ab67616d00001e02ad08f4b38efbff0c0da0f252"
+      },
+      {
+        "id": "air-c636db4eb750a423",
+        "rank": 11,
+        "artist": "Peter Gabriel",
+        "song": "Heroes",
+        "album": "Scratch My Back",
+        "timeslice": "2026-12-13 15:14:33",
+        "albumArt": "https://i.scdn.co/image/ab67616d00001e028e81e0ba9909580b35e4648f",
+        "streamPreview": "https://p.scdn.co/mp3-preview/aa8c07bf17d99a7da500552a93acd7060839a02f?cid=50356117fdab41979e6d5089fcf2dce4",
+        "preview_status": "unverified",
+        "additional_data": {
+          "movie": "Stranger Things",
+          "movie_year": "2016",
+          "xpn_rank": 11,
+          "other": ""
+        },
+        "soundtrack_id": null,
+        "wxpn_song_id": null,
+        "media_type": null,
+        "song_rank": null,
+        "votes": null,
+        "released_at": null,
+        "album_art": "https://i.scdn.co/image/ab67616d00001e028e81e0ba9909580b35e4648f"
+      },
+      {
+        "id": "air-454db0e73d98ab8e",
+        "rank": 11,
+        "artist": "Metallica",
+        "song": "Master Of Puppets",
+        "album": "Master Of Puppets",
+        "timeslice": "2026-12-13 15:19:54",
+        "albumArt": "https://i.scdn.co/image/ab67616d00001e02cad4832cb7b5844343278daa",
+        "streamPreview": "https://p.scdn.co/mp3-preview/0fdb849c9a1fa299ac76146ea3337c5c19820c07?cid=50356117fdab41979e6d5089fcf2dce4",
+        "preview_status": "unverified",
+        "additional_data": {
+          "movie": "Stranger Things",
+          "movie_year": "2016",
+          "xpn_rank": 11,
+          "other": ""
+        },
+        "soundtrack_id": null,
+        "wxpn_song_id": null,
+        "media_type": null,
+        "song_rank": null,
+        "votes": null,
+        "released_at": null,
+        "album_art": "https://i.scdn.co/image/ab67616d00001e02cad4832cb7b5844343278daa"
+      }
+    ]
+  },
+  {
+    "rank": 12,
+    "id": null,
+    "movie": "Pretty in Pink",
+    "year": 1986,
+    "media_type": null,
+    "total_votes": null,
+    "songs": [
+      {
+        "id": "air-7183009701097313",
+        "rank": 12,
+        "artist": "Psychedelic Furs",
+        "song": "Pretty In Pink",
+        "album": "Pretty In Pink (soundtrack)",
+        "timeslice": "2026-12-13 14:55:13",
+        "albumArt": "https://i.scdn.co/image/ab67616d00001e0268fe324f22bf71d65a16aac6",
+        "streamPreview": "https://p.scdn.co/mp3-preview/1cc3778719b9038a370090c90c097e30f4d3a7a5?cid=50356117fdab41979e6d5089fcf2dce4",
+        "preview_status": "unverified",
+        "additional_data": {
+          "movie": "Pretty in Pink",
+          "movie_year": "1986",
+          "xpn_rank": 12,
+          "other": ""
+        },
+        "soundtrack_id": null,
+        "wxpn_song_id": null,
+        "media_type": null,
+        "song_rank": null,
+        "votes": null,
+        "released_at": null,
+        "album_art": "https://i.scdn.co/image/ab67616d00001e0268fe324f22bf71d65a16aac6"
+      },
+      {
+        "id": "air-0727fd0119e4c984",
+        "rank": 12,
+        "artist": "Orchestral Manoeuvres in the Dark",
+        "song": "If You Leave",
+        "album": "Pretty In Pink (soundtrack)",
+        "timeslice": "2026-12-13 14:59:57",
+        "albumArt": "https://i.scdn.co/image/ab67616d00001e02c6985eb4aa624192f461b988",
+        "streamPreview": "",
+        "preview_status": "missing",
+        "additional_data": {
+          "movie": "Pretty in Pink",
+          "movie_year": "1986",
+          "xpn_rank": 12,
+          "other": ""
+        },
+        "soundtrack_id": null,
+        "wxpn_song_id": null,
+        "media_type": null,
+        "song_rank": null,
+        "votes": null,
+        "released_at": null,
+        "album_art": "https://i.scdn.co/image/ab67616d00001e02c6985eb4aa624192f461b988"
+      },
+      {
+        "id": "air-6851583256f0f0ec",
+        "rank": 12,
+        "artist": "Otis Redding",
+        "song": "Try A Little Tenderness",
+        "album": "Complete & Unbelieveable: The Otis Redding Dictionary Of Soul",
+        "timeslice": "2026-12-13 15:04:19",
+        "albumArt": "https://i.scdn.co/image/ab67616d00001e02ffffe932598090498459b77c",
+        "streamPreview": "https://p.scdn.co/mp3-preview/af34706907d76ff5e20104c9b8fc4454006e5e58?cid=50356117fdab41979e6d5089fcf2dce4",
+        "preview_status": "unverified",
+        "additional_data": {
+          "movie": "Pretty in Pink",
+          "movie_year": "1986",
+          "xpn_rank": 12,
+          "other": ""
+        },
+        "soundtrack_id": null,
+        "wxpn_song_id": null,
+        "media_type": null,
+        "song_rank": null,
+        "votes": null,
+        "released_at": null,
+        "album_art": "https://i.scdn.co/image/ab67616d00001e02ffffe932598090498459b77c"
+      }
+    ]
+  },
+  {
     "rank": 13,
     "id": null,
     "movie": "Rocky Horror Picture Show",
@@ -636,9 +1268,9 @@
         "song": "Oh Yeah",
         "album": "12\" Single",
         "timeslice": "2026-12-13 13:11:11",
-        "albumArt": "https://i.scdn.co/image/ab67616d00001e026b9e2cd3c76bc7e3c1c52f95",
-        "streamPreview": "https://p.scdn.co/mp3-preview/0fc3aad2474b4569231a16b08b3b62c2419b22b8?cid=50356117fdab41979e6d5089fcf2dce4",
-        "preview_status": "unverified",
+        "albumArt": "https://i.scdn.co/image/ab67616d00001e02387799441ba867649dfbb702",
+        "streamPreview": "",
+        "preview_status": "missing",
         "additional_data": {
           "movie": "Ferris Bueller's Day Off",
           "movie_year": "1986",
@@ -651,7 +1283,7 @@
         "song_rank": null,
         "votes": null,
         "released_at": null,
-        "album_art": "https://i.scdn.co/image/ab67616d00001e026b9e2cd3c76bc7e3c1c52f95"
+        "album_art": "https://i.scdn.co/image/ab67616d00001e02387799441ba867649dfbb702"
       }
     ]
   },
@@ -1360,8 +1992,8 @@
         "song": "Take My Breath Away",
         "album": "Count Three & Pray",
         "timeslice": "2026-12-13 10:53:39",
-        "albumArt": "https://i.scdn.co/image/ab67616d00001e028d18d73bbfc8985d52865edf",
-        "streamPreview": "https://p.scdn.co/mp3-preview/023ecc53465fc16782a581cbdc2e9d738cde1453?cid=50356117fdab41979e6d5089fcf2dce4",
+        "albumArt": "https://i.scdn.co/image/ab67616d00001e02d6371b93dc556ff52b4cd945",
+        "streamPreview": "https://p.scdn.co/mp3-preview/9b8e2cfc32d050f5569e6ebd711ec30809a32a4f?cid=50356117fdab41979e6d5089fcf2dce4",
         "preview_status": "unverified",
         "additional_data": {
           "movie": "Top Gun",
@@ -1375,7 +2007,7 @@
         "song_rank": null,
         "votes": null,
         "released_at": null,
-        "album_art": "https://i.scdn.co/image/ab67616d00001e028d18d73bbfc8985d52865edf"
+        "album_art": "https://i.scdn.co/image/ab67616d00001e02d6371b93dc556ff52b4cd945"
       }
     ]
   },

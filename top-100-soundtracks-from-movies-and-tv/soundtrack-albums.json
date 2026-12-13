@@ -11063,5 +11063,1538 @@
         "url": "https://open.spotify.com/album/4pFfvZt1riTaIWzkHFfmsF"
       }
     }
+  },
+  "5": {
+    "album_links": {
+      "applemusic": {
+        "url": "https://music.apple.com/us/album/goodfellas-music-from-the-motion-picture/322025393?uo=4"
+      }
+    },
+    "album_art": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/cf/22/5b/cf225bda-2fb1-1f90-1e8f-c2c767017eaf/dj.yhjhokaj.jpg/100x100bb.jpg",
+    "edition": "Goodfellas (Music from the Motion Picture)",
+    "listing": [
+      {
+        "id": "album-5-1",
+        "song": "Rags to Riches",
+        "artist": "Tony Bennett",
+        "rank": 5,
+        "movie": "Goodfellas",
+        "media": {
+          "applemusic": {
+            "id": "322025682",
+            "url": "https://music.apple.com/us/album/rags-to-riches/322025393?i=322025682&uo=4"
+          }
+        },
+        "position": 1,
+        "playedId": null,
+        "duration": 171507
+      },
+      {
+        "id": "album-5-2",
+        "song": "Sincerely",
+        "artist": "The Moonglows",
+        "rank": 5,
+        "movie": "Goodfellas",
+        "media": {
+          "applemusic": {
+            "id": "322025709",
+            "url": "https://music.apple.com/us/album/sincerely/322025393?i=322025709&uo=4"
+          }
+        },
+        "position": 2,
+        "playedId": null,
+        "duration": 188733
+      },
+      {
+        "id": "album-5-3",
+        "song": "Speedo",
+        "artist": "The Cadillacs",
+        "rank": 5,
+        "movie": "Goodfellas",
+        "media": {
+          "applemusic": {
+            "id": "322025725",
+            "url": "https://music.apple.com/us/album/speedo/322025393?i=322025725&uo=4"
+          }
+        },
+        "position": 3,
+        "playedId": null,
+        "duration": 144133
+      },
+      {
+        "id": "album-5-4",
+        "song": "Stardust",
+        "artist": "Billy Ward & The Dominoes",
+        "rank": 5,
+        "movie": "Goodfellas",
+        "media": {
+          "applemusic": {
+            "id": "322025751",
+            "url": "https://music.apple.com/us/album/stardust/322025393?i=322025751&uo=4"
+          }
+        },
+        "position": 4,
+        "playedId": null,
+        "duration": 194600
+      },
+      {
+        "id": "album-5-5",
+        "song": "Look In My Eyes",
+        "artist": "The Chantels",
+        "rank": 5,
+        "movie": "Goodfellas",
+        "media": {
+          "applemusic": {
+            "id": "322025790",
+            "url": "https://music.apple.com/us/album/look-in-my-eyes/322025393?i=322025790&uo=4"
+          }
+        },
+        "position": 5,
+        "playedId": null,
+        "duration": 140467
+      },
+      {
+        "id": "album-5-6",
+        "song": "Life Is But a Dream",
+        "artist": "The Harptones",
+        "rank": 5,
+        "movie": "Goodfellas",
+        "media": {
+          "applemusic": {
+            "id": "322025805",
+            "url": "https://music.apple.com/us/album/life-is-but-a-dream/322025393?i=322025805&uo=4"
+          }
+        },
+        "position": 6,
+        "playedId": null,
+        "duration": 163533
+      },
+      {
+        "id": "album-5-7",
+        "song": "Remember (Walkin' In the Sand)",
+        "artist": "The Shangri-Las",
+        "rank": 5,
+        "movie": "Goodfellas",
+        "media": {
+          "applemusic": {
+            "id": "322025856",
+            "url": "https://music.apple.com/us/album/remember-walkin-in-the-sand/322025393?i=322025856&uo=4"
+          }
+        },
+        "position": 7,
+        "playedId": null,
+        "duration": 138333
+      },
+      {
+        "id": "album-5-8",
+        "song": "Baby I Love You",
+        "artist": "Aretha Franklin",
+        "rank": 5,
+        "movie": "Goodfellas",
+        "media": {
+          "applemusic": {
+            "id": "322025931",
+            "url": "https://music.apple.com/us/album/baby-i-love-you/322025393?i=322025931&uo=4"
+          }
+        },
+        "position": 8,
+        "playedId": null,
+        "duration": 158733
+      },
+      {
+        "id": "album-5-9",
+        "song": "Beyond the Sea",
+        "artist": "Bobby Darin",
+        "rank": 5,
+        "movie": "Goodfellas",
+        "media": {
+          "applemusic": {
+            "id": "322025962",
+            "url": "https://music.apple.com/us/album/beyond-the-sea/322025393?i=322025962&uo=4"
+          }
+        },
+        "position": 9,
+        "playedId": null,
+        "duration": 175360
+      },
+      {
+        "id": "album-5-10",
+        "song": "Sunshine of Your Love",
+        "artist": "Cream",
+        "rank": 5,
+        "movie": "Goodfellas",
+        "media": {
+          "applemusic": {
+            "id": "322025985",
+            "url": "https://music.apple.com/us/album/sunshine-of-your-love/322025393?i=322025985&uo=4"
+          }
+        },
+        "position": 10,
+        "playedId": null,
+        "duration": 253040
+      },
+      {
+        "id": "album-5-11",
+        "song": "Mannish Boy",
+        "artist": "Muddy Waters",
+        "rank": 5,
+        "movie": "Goodfellas",
+        "media": {
+          "applemusic": {
+            "id": "322026030",
+            "url": "https://music.apple.com/us/album/mannish-boy/322025393?i=322026030&uo=4"
+          }
+        },
+        "position": 11,
+        "playedId": null,
+        "duration": 324693
+      },
+      {
+        "id": "album-5-12",
+        "song": "Layla (Piano Exit)",
+        "artist": "Derek & The Dominos",
+        "rank": 5,
+        "movie": "Goodfellas",
+        "media": {
+          "applemusic": {
+            "id": "322026207",
+            "url": "https://music.apple.com/us/album/layla-piano-exit/322025393?i=322026207&uo=4"
+          }
+        },
+        "position": 12,
+        "playedId": null,
+        "duration": 233307
+      }
+    ]
+  },
+  "6": {
+    "album_links": {
+      "applemusic": {
+        "url": "https://music.apple.com/us/album/purple-rain/1746833068?uo=4"
+      }
+    },
+    "album_art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/00/17/f2/0017f24f-e580-b77a-71a8-1bc7b75881bf/603497822065.jpg/100x100bb.jpg",
+    "edition": "Purple Rain",
+    "listing": [
+      {
+        "id": "album-6-1",
+        "song": "Let's Go Crazy",
+        "artist": "Prince & The Revolution",
+        "rank": 6,
+        "movie": "Purple Rain",
+        "media": {
+          "applemusic": {
+            "id": "1746833069",
+            "url": "https://music.apple.com/us/album/lets-go-crazy/1746833068?i=1746833069&uo=4"
+          }
+        },
+        "position": 1,
+        "playedId": "air-6821013737cfe98c",
+        "duration": 279240
+      },
+      {
+        "id": "album-6-2",
+        "song": "Take Me with U",
+        "artist": "Prince & The Revolution",
+        "rank": 6,
+        "movie": "Purple Rain",
+        "media": {
+          "applemusic": {
+            "id": "1746833073",
+            "url": "https://music.apple.com/us/album/take-me-with-u/1746833068?i=1746833073&uo=4"
+          }
+        },
+        "position": 2,
+        "playedId": null,
+        "duration": 234133
+      },
+      {
+        "id": "album-6-3",
+        "song": "The Beautiful Ones",
+        "artist": "Prince & The Revolution",
+        "rank": 6,
+        "movie": "Purple Rain",
+        "media": {
+          "applemusic": {
+            "id": "1746833076",
+            "url": "https://music.apple.com/us/album/the-beautiful-ones/1746833068?i=1746833076&uo=4"
+          }
+        },
+        "position": 3,
+        "playedId": null,
+        "duration": 313960
+      },
+      {
+        "id": "album-6-4",
+        "song": "Computer Blue",
+        "artist": "Prince & The Revolution",
+        "rank": 6,
+        "movie": "Purple Rain",
+        "media": {
+          "applemusic": {
+            "id": "1746833077",
+            "url": "https://music.apple.com/us/album/computer-blue/1746833068?i=1746833077&uo=4"
+          }
+        },
+        "position": 4,
+        "playedId": null,
+        "duration": 239507
+      },
+      {
+        "id": "album-6-5",
+        "song": "Darling Nikki",
+        "artist": "Prince & The Revolution",
+        "rank": 6,
+        "movie": "Purple Rain",
+        "media": {
+          "applemusic": {
+            "id": "1746833078",
+            "url": "https://music.apple.com/us/album/darling-nikki/1746833068?i=1746833078&uo=4"
+          }
+        },
+        "position": 5,
+        "playedId": null,
+        "duration": 254493
+      },
+      {
+        "id": "album-6-6",
+        "song": "When Doves Cry",
+        "artist": "Prince & The Revolution",
+        "rank": 6,
+        "movie": "Purple Rain",
+        "media": {
+          "applemusic": {
+            "id": "1746833079",
+            "url": "https://music.apple.com/us/album/when-doves-cry/1746833068?i=1746833079&uo=4"
+          }
+        },
+        "position": 6,
+        "playedId": "air-3d1a92c2dcb935cc",
+        "duration": 354133
+      },
+      {
+        "id": "album-6-7",
+        "song": "I Would Die 4 U",
+        "artist": "Prince & The Revolution",
+        "rank": 6,
+        "movie": "Purple Rain",
+        "media": {
+          "applemusic": {
+            "id": "1746833479",
+            "url": "https://music.apple.com/us/album/i-would-die-4-u/1746833068?i=1746833479&uo=4"
+          }
+        },
+        "position": 7,
+        "playedId": null,
+        "duration": 169667
+      },
+      {
+        "id": "album-6-8",
+        "song": "Baby I'm a Star",
+        "artist": "Prince & The Revolution",
+        "rank": 6,
+        "movie": "Purple Rain",
+        "media": {
+          "applemusic": {
+            "id": "1746833480",
+            "url": "https://music.apple.com/us/album/baby-im-a-star/1746833068?i=1746833480&uo=4"
+          }
+        },
+        "position": 8,
+        "playedId": null,
+        "duration": 264400
+      },
+      {
+        "id": "album-6-9",
+        "song": "Purple Rain",
+        "artist": "Prince & The Revolution",
+        "rank": 6,
+        "movie": "Purple Rain",
+        "media": {
+          "applemusic": {
+            "id": "1746833484",
+            "url": "https://music.apple.com/us/album/purple-rain/1746833068?i=1746833484&uo=4"
+          }
+        },
+        "position": 9,
+        "playedId": "air-7bd1e13bd67bc844",
+        "duration": 521867
+      }
+    ]
+  },
+  "7": {
+    "album_links": {
+      "applemusic": {
+        "url": "https://music.apple.com/us/album/the-sopranos-music-from-the-hbo-original-series/192770592?uo=4"
+      }
+    },
+    "album_art": "https://is1-ssl.mzstatic.com/image/thumb/Features/cb/63/48/dj.ngeierrl.jpg/100x100bb.jpg",
+    "edition": "The Sopranos (Music from the HBO Original Series)",
+    "listing": [
+      {
+        "id": "album-7-1",
+        "song": "Woke Up This Morning (Chosen One Mix)",
+        "artist": "A3",
+        "rank": 7,
+        "movie": "The Sopranos",
+        "media": {
+          "applemusic": {
+            "id": "192770635",
+            "url": "https://music.apple.com/us/album/woke-up-this-morning-chosen-one-mix/192770592?i=192770635&uo=4"
+          }
+        },
+        "position": 1,
+        "playedId": null,
+        "duration": 243667
+      },
+      {
+        "id": "album-7-2",
+        "song": "It's Bad You Know",
+        "artist": "R.L. Burnside",
+        "rank": 7,
+        "movie": "The Sopranos",
+        "media": {
+          "applemusic": {
+            "id": "192770654",
+            "url": "https://music.apple.com/us/album/its-bad-you-know/192770592?i=192770654&uo=4"
+          }
+        },
+        "position": 2,
+        "playedId": null,
+        "duration": 282667
+      },
+      {
+        "id": "album-7-3",
+        "song": "It Was a Very Good Year",
+        "artist": "Frank Sinatra",
+        "rank": 7,
+        "movie": "The Sopranos",
+        "media": {
+          "applemusic": {
+            "id": "192770672",
+            "url": "https://music.apple.com/us/album/it-was-a-very-good-year/192770592?i=192770672&uo=4"
+          }
+        },
+        "position": 3,
+        "playedId": null,
+        "duration": 267107
+      },
+      {
+        "id": "album-7-4",
+        "song": "Gotta Serve Somebody",
+        "artist": "Bob Dylan",
+        "rank": 7,
+        "movie": "The Sopranos",
+        "media": {
+          "applemusic": {
+            "id": "192770773",
+            "url": "https://music.apple.com/us/album/gotta-serve-somebody/192770592?i=192770773&uo=4"
+          }
+        },
+        "position": 4,
+        "playedId": null,
+        "duration": 319533
+      },
+      {
+        "id": "album-7-5",
+        "song": "Inside of Me",
+        "artist": "Little Steven & The Disciples of Soul",
+        "rank": 7,
+        "movie": "The Sopranos",
+        "media": {
+          "applemusic": {
+            "id": "192771135",
+            "url": "https://music.apple.com/us/album/inside-of-me/192770592?i=192771135&uo=4"
+          }
+        },
+        "position": 5,
+        "playedId": null,
+        "duration": 301093
+      },
+      {
+        "id": "album-7-6",
+        "song": "I Feel Free",
+        "artist": "Cream",
+        "rank": 7,
+        "movie": "The Sopranos",
+        "media": {
+          "applemusic": {
+            "id": "192771198",
+            "url": "https://music.apple.com/us/album/i-feel-free/192770592?i=192771198&uo=4"
+          }
+        },
+        "position": 6,
+        "playedId": null,
+        "duration": 171333
+      },
+      {
+        "id": "album-7-7",
+        "song": "Mystic Eyes",
+        "artist": "Them",
+        "rank": 7,
+        "movie": "The Sopranos",
+        "media": {
+          "applemusic": {
+            "id": "192771237",
+            "url": "https://music.apple.com/us/album/mystic-eyes/192770592?i=192771237&uo=4"
+          }
+        },
+        "position": 7,
+        "playedId": null,
+        "duration": 161067
+      },
+      {
+        "id": "album-7-8",
+        "song": "State Trooper",
+        "artist": "Bruce Springsteen",
+        "rank": 7,
+        "movie": "The Sopranos",
+        "media": {
+          "applemusic": {
+            "id": "192771246",
+            "url": "https://music.apple.com/us/album/state-trooper/192770592?i=192771246&uo=4"
+          }
+        },
+        "position": 8,
+        "playedId": null,
+        "duration": 191427
+      },
+      {
+        "id": "album-7-9",
+        "song": "I'm a Man",
+        "artist": "Bo Diddley",
+        "rank": 7,
+        "movie": "The Sopranos",
+        "media": {
+          "applemusic": {
+            "id": "192771252",
+            "url": "https://music.apple.com/us/album/im-a-man/192770592?i=192771252&uo=4"
+          }
+        },
+        "position": 9,
+        "playedId": null,
+        "duration": 164133
+      },
+      {
+        "id": "album-7-10",
+        "song": "Complicated Shadows",
+        "artist": "Elvis Costello & The Attractions",
+        "rank": 7,
+        "movie": "The Sopranos",
+        "media": {
+          "applemusic": {
+            "id": "192771793",
+            "url": "https://music.apple.com/us/album/complicated-shadows/192770592?i=192771793&uo=4"
+          }
+        },
+        "position": 10,
+        "playedId": null,
+        "duration": 283440
+      },
+      {
+        "id": "album-7-11",
+        "song": "The Beast In Me",
+        "artist": "Nick Lowe",
+        "rank": 7,
+        "movie": "The Sopranos",
+        "media": {
+          "applemusic": {
+            "id": "192772203",
+            "url": "https://music.apple.com/us/album/the-beast-in-me/192770592?i=192772203&uo=4"
+          }
+        },
+        "position": 11,
+        "playedId": null,
+        "duration": 148227
+      },
+      {
+        "id": "album-7-12",
+        "song": "Viking",
+        "artist": "Los Lobos",
+        "rank": 7,
+        "movie": "The Sopranos",
+        "media": {
+          "applemusic": {
+            "id": "192772419",
+            "url": "https://music.apple.com/us/album/viking/192770592?i=192772419&uo=4"
+          }
+        },
+        "position": 12,
+        "playedId": null,
+        "duration": 209267
+      },
+      {
+        "id": "album-7-13",
+        "song": "Blood Is Thicker Than Water",
+        "artist": "Wyclef Jean",
+        "rank": 7,
+        "movie": "The Sopranos",
+        "media": {
+          "applemusic": {
+            "id": "192772435",
+            "url": "https://music.apple.com/us/album/blood-is-thicker-than-water/192770592?i=192772435&uo=4"
+          }
+        },
+        "position": 13,
+        "playedId": null,
+        "duration": 251093
+      },
+      {
+        "id": "album-7-14",
+        "song": "I've Tried Everything",
+        "artist": "Eurythmics",
+        "rank": 7,
+        "movie": "The Sopranos",
+        "media": {
+          "applemusic": {
+            "id": "192772482",
+            "url": "https://music.apple.com/us/album/ive-tried-everything/192770592?i=192772482&uo=4"
+          }
+        },
+        "position": 14,
+        "playedId": null,
+        "duration": 257133
+      }
+    ]
+  },
+  "8": {
+    "album_links": {
+      "applemusic": {
+        "url": "https://music.apple.com/us/album/almost-famous-music-from-the-motion-picture/1434905226?uo=4"
+      }
+    },
+    "album_art": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/22/3e/b5/223eb5dd-bb8a-379c-15ec-9c650332bbb9/06UMGIM73032.rgb.jpg/100x100bb.jpg",
+    "edition": "Almost Famous (Music from the Motion Picture)",
+    "listing": [
+      {
+        "id": "album-8-1",
+        "song": "America",
+        "artist": "Simon & Garfunkel",
+        "rank": 8,
+        "movie": "Almost Famous",
+        "media": {
+          "applemusic": {
+            "id": "1434905229",
+            "url": "https://music.apple.com/us/album/america/1434905226?i=1434905229&uo=4"
+          }
+        },
+        "position": 1,
+        "playedId": "air-ac1fad337e84838c",
+        "duration": 215960
+      },
+      {
+        "id": "album-8-2",
+        "song": "Sparks (Remixed)",
+        "artist": "The Who",
+        "rank": 8,
+        "movie": "Almost Famous",
+        "media": {
+          "applemusic": {
+            "id": "1434905326",
+            "url": "https://music.apple.com/us/album/sparks-remixed/1434905226?i=1434905326&uo=4"
+          }
+        },
+        "position": 2,
+        "playedId": null,
+        "duration": 226960
+      },
+      {
+        "id": "album-8-3",
+        "song": "It Wouldn't Have Made Any Difference",
+        "artist": "Todd Rundgren",
+        "rank": 8,
+        "movie": "Almost Famous",
+        "media": {
+          "applemusic": {
+            "id": "1434905328",
+            "url": "https://music.apple.com/us/album/it-wouldnt-have-made-any-difference/1434905226?i=1434905328&uo=4"
+          }
+        },
+        "position": 3,
+        "playedId": null,
+        "duration": 229840
+      },
+      {
+        "id": "album-8-4",
+        "song": "I've Seen All Good People: Your Move (Single Version)",
+        "artist": "Yes",
+        "rank": 8,
+        "movie": "Almost Famous",
+        "media": {
+          "applemusic": {
+            "id": "1434905329",
+            "url": "https://music.apple.com/us/album/ive-seen-all-good-people-your-move-single-version/1434905226?i=1434905329&uo=4"
+          }
+        },
+        "position": 4,
+        "playedId": null,
+        "duration": 212507
+      },
+      {
+        "id": "album-8-5",
+        "song": "Feel Flows",
+        "artist": "The Beach Boys",
+        "rank": 8,
+        "movie": "Almost Famous",
+        "media": {
+          "applemusic": {
+            "id": "1434905330",
+            "url": "https://music.apple.com/us/album/feel-flows/1434905226?i=1434905330&uo=4"
+          }
+        },
+        "position": 5,
+        "playedId": null,
+        "duration": 284133
+      },
+      {
+        "id": "album-8-6",
+        "song": "Fever Dog",
+        "artist": "Stillwater",
+        "rank": 8,
+        "movie": "Almost Famous",
+        "media": {
+          "applemusic": {
+            "id": "1434905331",
+            "url": "https://music.apple.com/us/album/fever-dog/1434905226?i=1434905331&uo=4"
+          }
+        },
+        "position": 6,
+        "playedId": null,
+        "duration": 189093
+      },
+      {
+        "id": "album-8-7",
+        "song": "Every Picture Tells a Story",
+        "artist": "Rod Stewart",
+        "rank": 8,
+        "movie": "Almost Famous",
+        "media": {
+          "applemusic": {
+            "id": "1434905333",
+            "url": "https://music.apple.com/us/album/every-picture-tells-a-story/1434905226?i=1434905333&uo=4"
+          }
+        },
+        "position": 7,
+        "playedId": null,
+        "duration": 355853
+      },
+      {
+        "id": "album-8-8",
+        "song": "Mr. Farmer",
+        "artist": "The Seeds",
+        "rank": 8,
+        "movie": "Almost Famous",
+        "media": {
+          "applemusic": {
+            "id": "1434905334",
+            "url": "https://music.apple.com/us/album/mr-farmer/1434905226?i=1434905334&uo=4"
+          }
+        },
+        "position": 8,
+        "playedId": null,
+        "duration": 171880
+      },
+      {
+        "id": "album-8-9",
+        "song": "One Way Out (Live at the Fillmore East, June 27, 1971)",
+        "artist": "The Allman Brothers Band",
+        "rank": 8,
+        "movie": "Almost Famous",
+        "media": {
+          "applemusic": {
+            "id": "1434905335",
+            "url": "https://music.apple.com/us/album/one-way-out-live-at-the-fillmore-east-june-27-1971/1434905226?i=1434905335&uo=4"
+          }
+        },
+        "position": 9,
+        "playedId": null,
+        "duration": 299333
+      },
+      {
+        "id": "album-8-10",
+        "song": "Simple Man",
+        "artist": "Lynyrd Skynyrd",
+        "rank": 8,
+        "movie": "Almost Famous",
+        "media": {
+          "applemusic": {
+            "id": "1434905336",
+            "url": "https://music.apple.com/us/album/simple-man/1434905226?i=1434905336&uo=4"
+          }
+        },
+        "position": 10,
+        "playedId": null,
+        "duration": 355827
+      },
+      {
+        "id": "album-8-11",
+        "song": "That's the Way",
+        "artist": "Led Zeppelin",
+        "rank": 8,
+        "movie": "Almost Famous",
+        "media": {
+          "applemusic": {
+            "id": "1434905337",
+            "url": "https://music.apple.com/us/album/thats-the-way/1434905226?i=1434905337&uo=4"
+          }
+        },
+        "position": 11,
+        "playedId": null,
+        "duration": 337333
+      },
+      {
+        "id": "album-8-12",
+        "song": "Tiny Dancer",
+        "artist": "Elton John",
+        "rank": 8,
+        "movie": "Almost Famous",
+        "media": {
+          "applemusic": {
+            "id": "1434905339",
+            "url": "https://music.apple.com/us/album/tiny-dancer/1434905226?i=1434905339&uo=4"
+          }
+        },
+        "position": 12,
+        "playedId": "air-35630ceca01f8ac3",
+        "duration": 373893
+      },
+      {
+        "id": "album-8-13",
+        "song": "Lucky Trumble",
+        "artist": "Nancy Wilson",
+        "rank": 8,
+        "movie": "Almost Famous",
+        "media": {
+          "applemusic": {
+            "id": "1434905340",
+            "url": "https://music.apple.com/us/album/lucky-trumble/1434905226?i=1434905340&uo=4"
+          }
+        },
+        "position": 13,
+        "playedId": null,
+        "duration": 161107
+      },
+      {
+        "id": "album-8-14",
+        "song": "Waiting for the Man (Live from the Santa Monica Civic Auditorium, U.S.A., 1972)",
+        "artist": "David Bowie",
+        "rank": 8,
+        "movie": "Almost Famous",
+        "media": {
+          "applemusic": {
+            "id": "1434905341",
+            "url": "https://music.apple.com/us/album/waiting-for-the-man-live-from-the-santa-monica/1434905226?i=1434905341&uo=4"
+          }
+        },
+        "position": 14,
+        "playedId": null,
+        "duration": 341493
+      },
+      {
+        "id": "album-8-15",
+        "song": "The Wind",
+        "artist": "Cat Stevens",
+        "rank": 8,
+        "movie": "Almost Famous",
+        "media": {
+          "applemusic": {
+            "id": "1434905345",
+            "url": "https://music.apple.com/us/album/the-wind/1434905226?i=1434905345&uo=4"
+          }
+        },
+        "position": 15,
+        "playedId": "air-d3bf7aaf3b3ad6cf",
+        "duration": 99707
+      },
+      {
+        "id": "album-8-16",
+        "song": "Slip Away",
+        "artist": "Clarence Carter",
+        "rank": 8,
+        "movie": "Almost Famous",
+        "media": {
+          "applemusic": {
+            "id": "1434905346",
+            "url": "https://music.apple.com/us/album/slip-away/1434905226?i=1434905346&uo=4"
+          }
+        },
+        "position": 16,
+        "playedId": null,
+        "duration": 151227
+      },
+      {
+        "id": "album-8-17",
+        "song": "Something In the Air",
+        "artist": "Thunderclap Newman",
+        "rank": 8,
+        "movie": "Almost Famous",
+        "media": {
+          "applemusic": {
+            "id": "1434905347",
+            "url": "https://music.apple.com/us/album/something-in-the-air/1434905226?i=1434905347&uo=4"
+          }
+        },
+        "position": 17,
+        "playedId": null,
+        "duration": 234227
+      }
+    ]
+  },
+  "9": {
+    "album_links": {
+      "applemusic": {
+        "url": "https://music.apple.com/us/album/o-brother-where-art-thou-music-from-the-motion-picture/1469575447?uo=4"
+      }
+    },
+    "album_art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/6c/9b/66/6c9b6682-cdbd-7454-4f3b-69a9fcc74b5b/06UMGIM06980.rgb.jpg/100x100bb.jpg",
+    "edition": "O Brother, Where Art Thou? (Music from the Motion Picture)",
+    "listing": [
+      {
+        "id": "album-9-1",
+        "song": "Po Lazarus (From \"O Brother, Where Art Thou?\" Soundtrack)",
+        "artist": "James Carter and the Prisoners",
+        "rank": 9,
+        "movie": "O Brother, Where Art Thou?",
+        "media": {
+          "applemusic": {
+            "id": "1469575456",
+            "url": "https://music.apple.com/us/album/po-lazarus-from-o-brother-where-art-thou-soundtrack/1469575447?i=1469575456&uo=4"
+          }
+        },
+        "position": 1,
+        "playedId": null,
+        "duration": 272799
+      },
+      {
+        "id": "album-9-2",
+        "song": "Big Rock Candy Mountain",
+        "artist": "Harry McClintock",
+        "rank": 9,
+        "movie": "O Brother, Where Art Thou?",
+        "media": {
+          "applemusic": {
+            "id": "1469575461",
+            "url": "https://music.apple.com/us/album/big-rock-candy-mountain/1469575447?i=1469575461&uo=4"
+          }
+        },
+        "position": 2,
+        "playedId": null,
+        "duration": 138519
+      },
+      {
+        "id": "album-9-3",
+        "song": "You Are My Sunshine",
+        "artist": "Norman Blake",
+        "rank": 9,
+        "movie": "O Brother, Where Art Thou?",
+        "media": {
+          "applemusic": {
+            "id": "1469575463",
+            "url": "https://music.apple.com/us/album/you-are-my-sunshine/1469575447?i=1469575463&uo=4"
+          }
+        },
+        "position": 3,
+        "playedId": null,
+        "duration": 264372
+      },
+      {
+        "id": "album-9-4",
+        "song": "Down to the River to Pray",
+        "artist": "Alison Krauss",
+        "rank": 9,
+        "movie": "O Brother, Where Art Thou?",
+        "media": {
+          "applemusic": {
+            "id": "1469575557",
+            "url": "https://music.apple.com/us/album/down-to-the-river-to-pray/1469575447?i=1469575557&uo=4"
+          }
+        },
+        "position": 4,
+        "playedId": "air-984550e0f6ffcded",
+        "duration": 176919
+      },
+      {
+        "id": "album-9-5",
+        "song": "I Am a Man of Constant Sorrow (feat. Dan Tyminski) [Radio Station Version]",
+        "artist": "The Soggy Bottom Boys",
+        "rank": 9,
+        "movie": "O Brother, Where Art Thou?",
+        "media": {
+          "applemusic": {
+            "id": "1469575561",
+            "url": "https://music.apple.com/us/album/i-am-a-man-of-constant-sorrow-feat-dan-tyminski/1469575447?i=1469575561&uo=4"
+          }
+        },
+        "position": 5,
+        "playedId": null,
+        "duration": 189866
+      },
+      {
+        "id": "album-9-6",
+        "song": "Hard Time Killing Floor Blues",
+        "artist": "Chris Thomas King",
+        "rank": 9,
+        "movie": "O Brother, Where Art Thou?",
+        "media": {
+          "applemusic": {
+            "id": "1469575562",
+            "url": "https://music.apple.com/us/album/hard-time-killing-floor-blues/1469575447?i=1469575562&uo=4"
+          }
+        },
+        "position": 6,
+        "playedId": null,
+        "duration": 164119
+      },
+      {
+        "id": "album-9-7",
+        "song": "I Am a Man of Constant Sorrow (Instrumental)",
+        "artist": "Norman Blake",
+        "rank": 9,
+        "movie": "O Brother, Where Art Thou?",
+        "media": {
+          "applemusic": {
+            "id": "1469575564",
+            "url": "https://music.apple.com/us/album/i-am-a-man-of-constant-sorrow-instrumental/1469575447?i=1469575564&uo=4"
+          }
+        },
+        "position": 7,
+        "playedId": null,
+        "duration": 269372
+      },
+      {
+        "id": "album-9-8",
+        "song": "Keep On the Sunny Side",
+        "artist": "The Whites",
+        "rank": 9,
+        "movie": "O Brother, Where Art Thou?",
+        "media": {
+          "applemusic": {
+            "id": "1469575566",
+            "url": "https://music.apple.com/us/album/keep-on-the-sunny-side/1469575447?i=1469575566&uo=4"
+          }
+        },
+        "position": 8,
+        "playedId": null,
+        "duration": 215279
+      },
+      {
+        "id": "album-9-9",
+        "song": "I'll Fly Away",
+        "artist": "Gillian Welch & Alison Krauss",
+        "rank": 9,
+        "movie": "O Brother, Where Art Thou?",
+        "media": {
+          "applemusic": {
+            "id": "1469575568",
+            "url": "https://music.apple.com/us/album/ill-fly-away/1469575447?i=1469575568&uo=4"
+          }
+        },
+        "position": 9,
+        "playedId": "air-cf24ae02c8e6c579",
+        "duration": 238066
+      },
+      {
+        "id": "album-9-10",
+        "song": "Didn't Leave Nobody But the Baby",
+        "artist": "Emmylou Harris, Alison Krauss & Gillian Welch",
+        "rank": 9,
+        "movie": "O Brother, Where Art Thou?",
+        "media": {
+          "applemusic": {
+            "id": "1469575572",
+            "url": "https://music.apple.com/us/album/didnt-leave-nobody-but-the-baby/1469575447?i=1469575572&uo=4"
+          }
+        },
+        "position": 10,
+        "playedId": null,
+        "duration": 119226
+      },
+      {
+        "id": "album-9-11",
+        "song": "In the Highways",
+        "artist": "The Peasall Sisters",
+        "rank": 9,
+        "movie": "O Brother, Where Art Thou?",
+        "media": {
+          "applemusic": {
+            "id": "1469575576",
+            "url": "https://music.apple.com/us/album/in-the-highways/1469575447?i=1469575576&uo=4"
+          }
+        },
+        "position": 11,
+        "playedId": null,
+        "duration": 97092
+      },
+      {
+        "id": "album-9-12",
+        "song": "I Am Weary (Let Me Rest)",
+        "artist": "The Cox Family",
+        "rank": 9,
+        "movie": "O Brother, Where Art Thou?",
+        "media": {
+          "applemusic": {
+            "id": "1469575577",
+            "url": "https://music.apple.com/us/album/i-am-weary-let-me-rest/1469575447?i=1469575577&uo=4"
+          }
+        },
+        "position": 12,
+        "playedId": null,
+        "duration": 196159
+      },
+      {
+        "id": "album-9-13",
+        "song": "I Am a Man of Constant Sorrow (Instrumental)",
+        "artist": "John Hartford",
+        "rank": 9,
+        "movie": "O Brother, Where Art Thou?",
+        "media": {
+          "applemusic": {
+            "id": "1469575578",
+            "url": "https://music.apple.com/us/album/i-am-a-man-of-constant-sorrow-instrumental/1469575447?i=1469575578&uo=4"
+          }
+        },
+        "position": 13,
+        "playedId": null,
+        "duration": 155719
+      },
+      {
+        "id": "album-9-14",
+        "song": "O Death",
+        "artist": "Ralph Stanley",
+        "rank": 9,
+        "movie": "O Brother, Where Art Thou?",
+        "media": {
+          "applemusic": {
+            "id": "1469575579",
+            "url": "https://music.apple.com/us/album/o-death/1469575447?i=1469575579&uo=4"
+          }
+        },
+        "position": 14,
+        "playedId": null,
+        "duration": 201279
+      },
+      {
+        "id": "album-9-15",
+        "song": "In the Jailhouse Now (feat. Tim Blake Nelson)",
+        "artist": "The Soggy Bottom Boys",
+        "rank": 9,
+        "movie": "O Brother, Where Art Thou?",
+        "media": {
+          "applemusic": {
+            "id": "1469575584",
+            "url": "https://music.apple.com/us/album/in-the-jailhouse-now-feat-tim-blake-nelson/1469575447?i=1469575584&uo=4"
+          }
+        },
+        "position": 15,
+        "playedId": null,
+        "duration": 217066
+      },
+      {
+        "id": "album-9-16",
+        "song": "I Am a Man of Constant Sorrow",
+        "artist": "The Soggy Bottom Boys",
+        "rank": 9,
+        "movie": "O Brother, Where Art Thou?",
+        "media": {
+          "applemusic": {
+            "id": "1469575797",
+            "url": "https://music.apple.com/us/album/i-am-a-man-of-constant-sorrow/1469575447?i=1469575797&uo=4"
+          }
+        },
+        "position": 16,
+        "playedId": "air-79a327faf2a949cb",
+        "duration": 257426
+      },
+      {
+        "id": "album-9-17",
+        "song": "Indian War Whoop",
+        "artist": "John Hartford",
+        "rank": 9,
+        "movie": "O Brother, Where Art Thou?",
+        "media": {
+          "applemusic": {
+            "id": "1469575804",
+            "url": "https://music.apple.com/us/album/indian-war-whoop/1469575447?i=1469575804&uo=4"
+          }
+        },
+        "position": 17,
+        "playedId": null,
+        "duration": 91719
+      },
+      {
+        "id": "album-9-18",
+        "song": "Lonesome Valley",
+        "artist": "Fairfield Four",
+        "rank": 9,
+        "movie": "O Brother, Where Art Thou?",
+        "media": {
+          "applemusic": {
+            "id": "1469575806",
+            "url": "https://music.apple.com/us/album/lonesome-valley/1469575447?i=1469575806&uo=4"
+          }
+        },
+        "position": 18,
+        "playedId": null,
+        "duration": 248906
+      },
+      {
+        "id": "album-9-19",
+        "song": "Angel Band",
+        "artist": "The Stanley Brothers & The Clinch Mountain Boys",
+        "rank": 9,
+        "movie": "O Brother, Where Art Thou?",
+        "media": {
+          "applemusic": {
+            "id": "1469575811",
+            "url": "https://music.apple.com/us/album/angel-band/1469575447?i=1469575811&uo=4"
+          }
+        },
+        "position": 19,
+        "playedId": null,
+        "duration": 140593
+      }
+    ]
+  },
+  "10": {
+    "album_links": {
+      "applemusic": {
+        "url": "https://music.apple.com/us/album/philadelphia-music-from-the-motion-picture/272899249?uo=4"
+      }
+    },
+    "album_art": "https://is1-ssl.mzstatic.com/image/thumb/Music/e5/d6/fc/mzi.npwnakpt.jpg/100x100bb.jpg",
+    "edition": "Philadelphia (Music From the Motion Picture)",
+    "listing": [
+      {
+        "id": "album-10-1",
+        "song": "Streets of Philadelphia",
+        "artist": "Bruce Springsteen",
+        "rank": 10,
+        "movie": "Philadelphia",
+        "media": {
+          "applemusic": {
+            "id": "272899288",
+            "url": "https://music.apple.com/us/album/streets-of-philadelphia/272899249?i=272899288&uo=4"
+          }
+        },
+        "position": 1,
+        "playedId": "air-cb81df5f679b0c27",
+        "duration": 252493
+      },
+      {
+        "id": "album-10-2",
+        "song": "Lovetown",
+        "artist": "Peter Gabriel",
+        "rank": 10,
+        "movie": "Philadelphia",
+        "media": {
+          "applemusic": {
+            "id": "272899289",
+            "url": "https://music.apple.com/us/album/lovetown/272899249?i=272899289&uo=4"
+          }
+        },
+        "position": 2,
+        "playedId": null,
+        "duration": 326640
+      },
+      {
+        "id": "album-10-3",
+        "song": "It's In Your Eyes",
+        "artist": "Pauletta Washington",
+        "rank": 10,
+        "movie": "Philadelphia",
+        "media": {
+          "applemusic": {
+            "id": "272899290",
+            "url": "https://music.apple.com/us/album/its-in-your-eyes/272899249?i=272899290&uo=4"
+          }
+        },
+        "position": 3,
+        "playedId": null,
+        "duration": 223907
+      },
+      {
+        "id": "album-10-4",
+        "song": "Ibo Lele (Dreams Come True)",
+        "artist": "Ram",
+        "rank": 10,
+        "movie": "Philadelphia",
+        "media": {
+          "applemusic": {
+            "id": "272899292",
+            "url": "https://music.apple.com/us/album/ibo-lele-dreams-come-true/272899249?i=272899292&uo=4"
+          }
+        },
+        "position": 4,
+        "playedId": null,
+        "duration": 253200
+      },
+      {
+        "id": "album-10-5",
+        "song": "Please Send Me Someone to Love",
+        "artist": "Sade",
+        "rank": 10,
+        "movie": "Philadelphia",
+        "media": {
+          "applemusic": {
+            "id": "272899293",
+            "url": "https://music.apple.com/us/album/please-send-me-someone-to-love/272899249?i=272899293&uo=4"
+          }
+        },
+        "position": 5,
+        "playedId": null,
+        "duration": 221267
+      },
+      {
+        "id": "album-10-6",
+        "song": "Have You Ever Seen the Rain?",
+        "artist": "Spin Doctors",
+        "rank": 10,
+        "movie": "Philadelphia",
+        "media": {
+          "applemusic": {
+            "id": "272899294",
+            "url": "https://music.apple.com/us/album/have-you-ever-seen-the-rain/272899249?i=272899294&uo=4"
+          }
+        },
+        "position": 6,
+        "playedId": null,
+        "duration": 159840
+      },
+      {
+        "id": "album-10-7",
+        "song": "I Don't Wanna Talk About It",
+        "artist": "Indigo Girls",
+        "rank": 10,
+        "movie": "Philadelphia",
+        "media": {
+          "applemusic": {
+            "id": "272899295",
+            "url": "https://music.apple.com/us/album/i-dont-wanna-talk-about-it/272899249?i=272899295&uo=4"
+          }
+        },
+        "position": 7,
+        "playedId": null,
+        "duration": 217173
+      },
+      {
+        "id": "album-10-8",
+        "song": "La Mamma Morta",
+        "artist": "Maria Callas",
+        "rank": 10,
+        "movie": "Philadelphia",
+        "media": {
+          "applemusic": {
+            "id": "272899298",
+            "url": "https://music.apple.com/us/album/la-mamma-morta/272899249?i=272899298&uo=4"
+          }
+        },
+        "position": 8,
+        "playedId": null,
+        "duration": 288333
+      },
+      {
+        "id": "album-10-9",
+        "song": "Philadelphia",
+        "artist": "Neil Young",
+        "rank": 10,
+        "movie": "Philadelphia",
+        "media": {
+          "applemusic": {
+            "id": "272899299",
+            "url": "https://music.apple.com/us/album/philadelphia/272899249?i=272899299&uo=4"
+          }
+        },
+        "position": 9,
+        "playedId": "air-2b2e33636c74ed5b",
+        "duration": 243240
+      },
+      {
+        "id": "album-10-10",
+        "song": "Precedent",
+        "artist": "Howard Shore",
+        "rank": 10,
+        "movie": "Philadelphia",
+        "media": {
+          "applemusic": {
+            "id": "272899306",
+            "url": "https://music.apple.com/us/album/precedent/272899249?i=272899306&uo=4"
+          }
+        },
+        "position": 10,
+        "playedId": null,
+        "duration": 244493
+      }
+    ]
+  },
+  "12": {
+    "album_links": {
+      "applemusic": {
+        "url": "https://music.apple.com/us/album/pretty-in-pink-original-motion-picture-soundtrack/1440839065?uo=4"
+      }
+    },
+    "album_art": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/17/25/9f/17259f39-9a27-d805-83f1-88a14942d991/00602547752000.rgb.jpg/100x100bb.jpg",
+    "edition": "Pretty In Pink (Original Motion Picture Soundtrack)",
+    "listing": [
+      {
+        "id": "album-12-1",
+        "song": "If You Leave (From \"Pretty In Pink\" Soundtrack)",
+        "artist": "Orchestral Manoeuvres In the Dark",
+        "rank": 12,
+        "movie": "Pretty in Pink",
+        "media": {
+          "applemusic": {
+            "id": "1440839073",
+            "url": "https://music.apple.com/us/album/if-you-leave-from-pretty-in-pink-soundtrack/1440839065?i=1440839073&uo=4"
+          }
+        },
+        "position": 1,
+        "playedId": "air-0727fd0119e4c984",
+        "duration": 264935
+      },
+      {
+        "id": "album-12-2",
+        "song": "Left of Center (feat. Joe Jackson) [From \"Pretty In Pink\" Soundtrack]",
+        "artist": "Suzanne Vega",
+        "rank": 12,
+        "movie": "Pretty in Pink",
+        "media": {
+          "applemusic": {
+            "id": "1440839076",
+            "url": "https://music.apple.com/us/album/left-of-center-feat-joe-jackson-from-pretty-in-pink/1440839065?i=1440839076&uo=4"
+          }
+        },
+        "position": 2,
+        "playedId": null,
+        "duration": 212064
+      },
+      {
+        "id": "album-12-3",
+        "song": "Get To Know Ya (From \"Pretty In Pink\" Soundtrack)",
+        "artist": "Jesse Johnson",
+        "rank": 12,
+        "movie": "Pretty in Pink",
+        "media": {
+          "applemusic": {
+            "id": "1440839078",
+            "url": "https://music.apple.com/us/album/get-to-know-ya-from-pretty-in-pink-soundtrack/1440839065?i=1440839078&uo=4"
+          }
+        },
+        "position": 3,
+        "playedId": null,
+        "duration": 214081
+      },
+      {
+        "id": "album-12-4",
+        "song": "Do Wot You Do (From \"Pretty In Pink\" Soundtrack)",
+        "artist": "INXS",
+        "rank": 12,
+        "movie": "Pretty in Pink",
+        "media": {
+          "applemusic": {
+            "id": "1440839080",
+            "url": "https://music.apple.com/us/album/do-wot-you-do-from-pretty-in-pink-soundtrack/1440839065?i=1440839080&uo=4"
+          }
+        },
+        "position": 4,
+        "playedId": null,
+        "duration": 196206
+      },
+      {
+        "id": "album-12-5",
+        "song": "Pretty In Pink (From \"Pretty In Pink\" Soundtrack)",
+        "artist": "The Psychedelic Furs",
+        "rank": 12,
+        "movie": "Pretty in Pink",
+        "media": {
+          "applemusic": {
+            "id": "1440839232",
+            "url": "https://music.apple.com/us/album/pretty-in-pink-from-pretty-in-pink-soundtrack/1440839065?i=1440839232&uo=4"
+          }
+        },
+        "position": 5,
+        "playedId": "air-7183009701097313",
+        "duration": 279490
+      },
+      {
+        "id": "album-12-6",
+        "song": "Shellshock (From \"Pretty In Pink\" Soundtrack)",
+        "artist": "New Order",
+        "rank": 12,
+        "movie": "Pretty in Pink",
+        "media": {
+          "applemusic": {
+            "id": "1440839234",
+            "url": "https://music.apple.com/us/album/shellshock-from-pretty-in-pink-soundtrack/1440839065?i=1440839234&uo=4"
+          }
+        },
+        "position": 6,
+        "playedId": null,
+        "duration": 363698
+      },
+      {
+        "id": "album-12-7",
+        "song": "Round, Round (From \"Pretty In Pink\" Soundtrack)",
+        "artist": "Belouis Some",
+        "rank": 12,
+        "movie": "Pretty in Pink",
+        "media": {
+          "applemusic": {
+            "id": "1440839235",
+            "url": "https://music.apple.com/us/album/round-round-from-pretty-in-pink-soundtrack/1440839065?i=1440839235&uo=4"
+          }
+        },
+        "position": 7,
+        "playedId": null,
+        "duration": 245972
+      },
+      {
+        "id": "album-12-8",
+        "song": "Wouldn't It Be Good (From \"Pretty In Pink\" Soundtrack)",
+        "artist": "Danny Hutton Hitters",
+        "rank": 12,
+        "movie": "Pretty in Pink",
+        "media": {
+          "applemusic": {
+            "id": "1440839237",
+            "url": "https://music.apple.com/us/album/wouldnt-it-be-good-from-pretty-in-pink-soundtrack/1440839065?i=1440839237&uo=4"
+          }
+        },
+        "position": 8,
+        "playedId": null,
+        "duration": 222963
+      },
+      {
+        "id": "album-12-9",
+        "song": "Bring On the Dancing Horses (From \"Pretty In Pink\" Soundtrack)",
+        "artist": "Echo & The Bunnymen",
+        "rank": 12,
+        "movie": "Pretty in Pink",
+        "media": {
+          "applemusic": {
+            "id": "1440839239",
+            "url": "https://music.apple.com/us/album/bring-on-the-dancing-horses-from-pretty-in-pink-soundtrack/1440839065?i=1440839239&uo=4"
+          }
+        },
+        "position": 9,
+        "playedId": null,
+        "duration": 239154
+      },
+      {
+        "id": "album-12-10",
+        "song": "Please Please Please Let Me Get What I Want (From \"Pretty In Pink\" Soundtrack)",
+        "artist": "The Smiths",
+        "rank": 12,
+        "movie": "Pretty in Pink",
+        "media": {
+          "applemusic": {
+            "id": "1440839240",
+            "url": "https://music.apple.com/us/album/please-please-please-let-me-get-what-i-want-from-pretty/1440839065?i=1440839240&uo=4"
+          }
+        },
+        "position": 10,
+        "playedId": null,
+        "duration": 111957
+      }
+    ]
   }
 }
