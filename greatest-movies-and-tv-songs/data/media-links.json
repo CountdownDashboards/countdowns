@@ -1,14 +1,21 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-11T05:35:01Z",
+  "updated_at": "2026-12-13T03:01:14+00:00",
   "tracks": {
     "6582": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=Peter+Fernandez+Go+Speed+Racer%21+Speed+Racer",
-        "content_type": "search_fallback",
-        "upload_type": "not_applicable",
-        "production_footage": null,
-        "classification_confidence": "high"
+        "content_type": "tv_opening_credits",
+        "upload_type": "unofficial",
+        "production_footage": true,
+        "classification_confidence": "medium",
+        "video_id": "aWK1ArlW_RQ",
+        "url": "https://www.youtube.com/watch?v=aWK1ArlW_RQ",
+        "embed_src": "https://www.youtube.com/embed/aWK1ArlW_RQ",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Unofficial upload indexed as the original English-language opening.",
+        "reviewed_at": "2026-12-12T03:39:58+00:00"
       }
     },
     "6583": {
@@ -34,19 +41,33 @@
     "6584": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=The+Five+Blobs+The+Blob+The+Blob",
-        "content_type": "search_fallback",
-        "upload_type": "not_applicable",
-        "production_footage": null,
-        "classification_confidence": "high"
+        "content_type": "film_opening_credits",
+        "upload_type": "unofficial",
+        "production_footage": true,
+        "classification_confidence": "medium",
+        "video_id": "GdfhtrF5Hxg",
+        "url": "https://www.youtube.com/watch?v=GdfhtrF5Hxg",
+        "embed_src": "https://www.youtube.com/embed/GdfhtrF5Hxg",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Meathook Cinema upload identified as the opening credits and theme song.",
+        "reviewed_at": "2026-12-12T03:39:58+00:00"
       }
     },
     "6585": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=Roberta+Flack+The+First+Time+Ever+I+Saw+Your+Face+Play+Misty+for+Me",
-        "content_type": "search_fallback",
-        "upload_type": "not_applicable",
+        "content_type": "unclassified",
+        "upload_type": "unofficial",
         "production_footage": null,
-        "classification_confidence": "high"
+        "classification_confidence": "low",
+        "video_id": "ee_u1HQxh2s",
+        "url": "https://www.youtube.com/watch?v=ee_u1HQxh2s",
+        "embed_src": "https://www.youtube.com/embed/ee_u1HQxh2s",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Film-associated Roberta Flack upload. The indexed description does not establish whether it contains the actual scene.",
+        "reviewed_at": "2026-12-12T03:39:58+00:00"
       },
       "spotify": {
         "id": "0SxFyA4FqmEQqZVuAlg8lf",
@@ -62,10 +83,17 @@
     "6586": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=Seu+Jorge+Rebel+Rebel+The+Life+Aquatic+with+Steve+Zissou",
-        "content_type": "search_fallback",
-        "upload_type": "not_applicable",
-        "production_footage": null,
-        "classification_confidence": "high"
+        "content_type": "film_musical_performance",
+        "upload_type": "unofficial",
+        "production_footage": true,
+        "classification_confidence": "medium",
+        "video_id": "XwQhZ5B1F5w",
+        "url": "https://www.youtube.com/watch?v=XwQhZ5B1F5w",
+        "embed_src": "https://www.youtube.com/embed/XwQhZ5B1F5w",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Unofficial upload described as Seu Jorge performing the song in Portuguese in the film.",
+        "reviewed_at": "2026-12-12T03:39:58+00:00"
       },
       "spotify": {
         "id": "5mZYRyOPWVlTtPGWHJCbAL",
@@ -121,16 +149,17 @@
     "6590": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=The+Brady+Bunch+It%5C%27s+A+Sunshine+Day+The+Brady+Bunch",
-        "video_id": "NQVUXJkZJRo",
-        "url": "https://www.youtube.com/watch?v=NQVUXJkZJRo",
-        "embed_src": "https://www.youtube.com/embed/NQVUXJkZJRo",
+        "video_id": "-4FprR_LNSU",
+        "url": "https://www.youtube.com/watch?v=-4FprR_LNSU",
+        "embed_src": "https://www.youtube.com/embed/-4FprR_LNSU",
         "type": "video",
-        "source": "user_supplied",
-        "review_note": "User-supplied YouTube link for rank 877",
-        "content_type": "unclassified",
-        "upload_type": "unknown",
-        "production_footage": null,
-        "classification_confidence": "low"
+        "source": "manual_web_search_user_approved",
+        "review_note": "The original cast TV performance candidate includes “Keep On Dancing” as a second number.",
+        "content_type": "tv_musical_performance",
+        "upload_type": "unofficial",
+        "production_footage": true,
+        "classification_confidence": "medium",
+        "reviewed_at": "2026-12-12T03:59:02+00:00"
       },
       "spotify": {
         "id": "3QdzMMHt87dRzBKaQ9DBLG",
@@ -141,16 +170,17 @@
     "6591": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=Bruce+Channel+Hey%21+Baby+Dirty+Dancing",
-        "video_id": "knwhV_uUNb0",
-        "url": "https://www.youtube.com/watch?v=knwhV_uUNb0",
-        "embed_src": "https://www.youtube.com/embed/knwhV_uUNb0",
+        "video_id": "f2ugRkVMOuE",
+        "url": "https://www.youtube.com/watch?v=f2ugRkVMOuE",
+        "embed_src": "https://www.youtube.com/embed/f2ugRkVMOuE",
         "type": "video",
-        "source": "user_supplied",
-        "review_note": "User-supplied YouTube link for rank 876",
-        "content_type": "unclassified",
-        "upload_type": "unknown",
-        "production_footage": null,
-        "classification_confidence": "low"
+        "source": "manual_web_search_user_approved",
+        "review_note": "Movieclips log-dancing scene. The extent of Bruce Channel’s song in this cut has not been independently verified.",
+        "content_type": "film_scene",
+        "upload_type": "licensed_clip_channel",
+        "production_footage": true,
+        "classification_confidence": "medium",
+        "reviewed_at": "2026-12-12T03:59:02+00:00"
       },
       "spotify": {
         "id": "6VzDKDrhxUvoSdNfQT5l7E",
@@ -161,16 +191,17 @@
     "6592": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=John+Powell+Test+Drive+How+to+Train+Your+Dragon",
-        "video_id": "skA_ilW-gW4",
-        "url": "https://www.youtube.com/watch?v=skA_ilW-gW4",
-        "embed_src": "https://www.youtube.com/embed/skA_ilW-gW4",
+        "video_id": "5xwOb5LkyQU",
+        "url": "https://www.youtube.com/watch?v=5xwOb5LkyQU",
+        "embed_src": "https://www.youtube.com/embed/5xwOb5LkyQU",
         "type": "video",
-        "source": "manual_web_search_user_approved",
-        "review_note": "John Powell Test Drive score from How to Train Your Dragon",
-        "content_type": "soundtrack_audio",
-        "upload_type": "unknown",
-        "production_footage": null,
-        "classification_confidence": "medium"
+        "source": "user_supplied",
+        "review_note": "Hiccup and Toothless first-flight scene from the 2010 animated film.",
+        "content_type": "film_scene",
+        "upload_type": "unofficial",
+        "production_footage": true,
+        "classification_confidence": "medium",
+        "reviewed_at": "2026-12-12T04:23:10+00:00"
       },
       "applemusic": {
         "id": "1440755450",
@@ -186,10 +217,17 @@
     "6593": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=John+Tesh+Roundball+Rock+NBA+on+NBC",
-        "content_type": "search_fallback",
-        "upload_type": "not_applicable",
-        "production_footage": null,
-        "classification_confidence": "high"
+        "content_type": "tv_opening_credits",
+        "upload_type": "unofficial",
+        "production_footage": true,
+        "classification_confidence": "medium",
+        "video_id": "d5Z6p1vhs0A",
+        "url": "https://www.youtube.com/watch?v=d5Z6p1vhs0A",
+        "embed_src": "https://www.youtube.com/embed/d5Z6p1vhs0A",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Unofficial upload indexed as the 1991 NBC broadcast opening with John Tesh’s theme.",
+        "reviewed_at": "2026-12-12T03:59:02+00:00"
       }
     },
     "6594": {
@@ -220,16 +258,17 @@
     "6595": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=Talking+Heads+Wild+Wild+Life+True+Stories",
-        "video_id": "11q4P8WVXEA",
-        "url": "https://www.youtube.com/watch?v=11q4P8WVXEA",
-        "embed_src": "https://www.youtube.com/embed/11q4P8WVXEA",
+        "video_id": "616-QGQyx-I",
+        "url": "https://www.youtube.com/watch?v=616-QGQyx-I",
+        "embed_src": "https://www.youtube.com/embed/616-QGQyx-I",
         "type": "video",
-        "source": "manual_web_search_user_approved",
-        "review_note": "Talking Heads Wild Wild Life video from True Stories",
+        "source": "user_supplied",
+        "review_note": "Official Talking Heads karaoke music video drawn from True Stories.",
         "content_type": "artist_music_video",
-        "upload_type": "unknown",
-        "production_footage": null,
-        "classification_confidence": "medium"
+        "upload_type": "official_artist",
+        "production_footage": true,
+        "classification_confidence": "medium",
+        "reviewed_at": "2026-12-12T04:23:10+00:00"
       },
       "spotify": {
         "id": "4yeaLecWINnWGpO5BOd4Mn",
@@ -245,10 +284,17 @@
     "6596": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=The+5.6.7.8%5C%27s+Woo+Hoo+Kill+Bill%3A+Volume+1",
-        "content_type": "search_fallback",
-        "upload_type": "not_applicable",
-        "production_footage": null,
-        "classification_confidence": "high"
+        "content_type": "soundtrack_audio",
+        "upload_type": "unofficial",
+        "production_footage": false,
+        "classification_confidence": "medium",
+        "video_id": "J-mRtjTAigo",
+        "url": "https://www.youtube.com/watch?v=J-mRtjTAigo",
+        "embed_src": "https://www.youtube.com/embed/J-mRtjTAigo",
+        "type": "video",
+        "source": "user_supplied",
+        "review_note": "User-selected upload of track 11 from the Kill Bill: Vol. 1 soundtrack, performed by The 5.6.7.8’s.",
+        "reviewed_at": "2026-12-12T04:23:10+00:00"
       }
     },
     "6597": {
@@ -269,10 +315,17 @@
     "6598": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=Europe+The+Final+Countdown+Arrested+Development",
-        "content_type": "search_fallback",
-        "upload_type": "not_applicable",
-        "production_footage": null,
-        "classification_confidence": "high"
+        "content_type": "fan_edit",
+        "upload_type": "unofficial",
+        "production_footage": true,
+        "classification_confidence": "medium",
+        "video_id": "5Nvxv2R01po",
+        "url": "https://www.youtube.com/watch?v=5Nvxv2R01po",
+        "embed_src": "https://www.youtube.com/embed/5Nvxv2R01po",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Fan compilation of G.O.B.’s magic-show entrances from Arrested Development, with Europe’s song.",
+        "reviewed_at": "2026-12-12T04:32:39+00:00"
       },
       "spotify": {
         "id": "3pVj1Dpgf45D4yCG7w8f6M",
@@ -283,16 +336,17 @@
     "6599": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=Paul+Williams+The+Hell+of+It%0A+Phantom+of+the+Paradise",
-        "video_id": "DKZ2p5tB6y4",
-        "url": "https://www.youtube.com/watch?v=DKZ2p5tB6y4",
-        "embed_src": "https://www.youtube.com/embed/DKZ2p5tB6y4",
+        "video_id": "U6rzVVwvlLU",
+        "url": "https://www.youtube.com/watch?v=U6rzVVwvlLU",
+        "embed_src": "https://www.youtube.com/embed/U6rzVVwvlLU",
         "type": "video",
         "source": "manual_web_search_user_approved",
-        "review_note": "Paul Williams video for The Hell of It",
-        "content_type": "artist_music_video",
-        "upload_type": "unknown",
-        "production_footage": null,
-        "classification_confidence": "medium"
+        "review_note": "Official A&M soundtrack audio replaces Paul Williams’s performance on The Brady Bunch Hour.",
+        "content_type": "soundtrack_audio",
+        "upload_type": "official_record_label",
+        "production_footage": false,
+        "classification_confidence": "high",
+        "reviewed_at": "2026-12-12T04:32:39+00:00"
       },
       "spotify": {
         "id": "27XT5AKqMi2dukOXdzmsau",
@@ -308,25 +362,33 @@
     "6600": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=Prince+%26+The+Revolution+The+Beautiful+Ones+Purple+Rain",
-        "content_type": "search_fallback",
-        "upload_type": "not_applicable",
-        "production_footage": null,
-        "classification_confidence": "high"
+        "content_type": "soundtrack_audio",
+        "upload_type": "official_record_label",
+        "production_footage": false,
+        "classification_confidence": "high",
+        "video_id": "oK1Jl8tLzls",
+        "url": "https://www.youtube.com/watch?v=oK1Jl8tLzls",
+        "embed_src": "https://www.youtube.com/embed/oK1Jl8tLzls",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Official Warner release of Prince’s Purple Rain soundtrack recording.",
+        "reviewed_at": "2026-12-12T04:32:39+00:00"
       }
     },
     "6601": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=Samuel+E+Wright+Under+The+Sea+The+Little+Mermaid",
-        "video_id": "qQxWRaYdHWA",
-        "url": "https://www.youtube.com/watch?v=qQxWRaYdHWA",
-        "embed_src": "https://www.youtube.com/embed/qQxWRaYdHWA",
+        "video_id": "GC_mV1IpjWA",
+        "url": "https://www.youtube.com/watch?v=GC_mV1IpjWA",
+        "embed_src": "https://www.youtube.com/embed/GC_mV1IpjWA",
         "type": "video",
         "source": "manual_web_search_user_approved",
-        "review_note": "Under the Sea scene from The Little Mermaid",
-        "content_type": "film_scene",
-        "upload_type": "unknown",
-        "production_footage": true,
-        "classification_confidence": "high"
+        "review_note": "DisneyMusicVEVO official video credited to Samuel E. Wright and associated with the 1989 animated film.",
+        "content_type": "soundtrack_music_video",
+        "upload_type": "official_record_label",
+        "production_footage": null,
+        "classification_confidence": "medium",
+        "reviewed_at": "2026-12-12T04:32:39+00:00"
       },
       "spotify": {
         "id": "0b99364xASizeABMngCgDF",
@@ -342,10 +404,17 @@
     "6602": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=Tim+Buckley+Once+I+Was+Coming+Home",
-        "content_type": "search_fallback",
-        "upload_type": "not_applicable",
-        "production_footage": null,
-        "classification_confidence": "high"
+        "content_type": "artist_audio",
+        "upload_type": "official_record_label",
+        "production_footage": false,
+        "classification_confidence": "high",
+        "video_id": "5v2ZDc5DZLY",
+        "url": "https://www.youtube.com/watch?v=5v2ZDc5DZLY",
+        "embed_src": "https://www.youtube.com/embed/5v2ZDc5DZLY",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Official Rhino/Elektra upload of Tim Buckley’s original Goodbye and Hello recording. The song accompanies the final sequence of Coming Home.",
+        "reviewed_at": "2026-12-12T04:32:39+00:00"
       },
       "spotify": {
         "id": "6iI6NXjtI3IkjK2k1juqaX",
@@ -386,10 +455,17 @@
     "6605": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=Dan+Hartman+I+Can+Dream+About+You+Streets+of+Fire",
-        "content_type": "search_fallback",
-        "upload_type": "not_applicable",
-        "production_footage": null,
-        "classification_confidence": "high"
+        "content_type": "film_musical_performance",
+        "upload_type": "licensed_clip_channel",
+        "production_footage": true,
+        "classification_confidence": "high",
+        "video_id": "qQxWRaYdHWA",
+        "url": "https://www.youtube.com/watch?v=qQxWRaYdHWA",
+        "embed_src": "https://www.youtube.com/embed/qQxWRaYdHWA",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "TUNE upload of the Sorels’ original film performance. Winston Ford sings the lead vocal in the movie.",
+        "reviewed_at": "2026-12-12T04:43:09+00:00"
       },
       "spotify": {
         "id": "1FYGmDJbtrblTlR3wiOjD5",
@@ -400,16 +476,17 @@
     "6606": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=The+Monkees+I%5C%27m+A+Believer+The+Monkees",
-        "video_id": "AZYPlNuljHE",
-        "url": "https://www.youtube.com/watch?v=AZYPlNuljHE",
-        "embed_src": "https://www.youtube.com/embed/AZYPlNuljHE",
+        "video_id": "ZLfmwgOFWOQ",
+        "url": "https://www.youtube.com/watch?v=ZLfmwgOFWOQ",
+        "embed_src": "https://www.youtube.com/embed/ZLfmwgOFWOQ",
         "type": "video",
         "source": "manual_web_search_user_approved",
-        "review_note": "The Monkees official live video for I’m a Believer",
-        "content_type": "artist_music_video",
-        "upload_type": "official_artist",
-        "production_footage": null,
-        "classification_confidence": "medium"
+        "review_note": "MeTV clip from the 1966 episode “One Man Shy (Peter and the Debutante).”",
+        "content_type": "tv_scene",
+        "upload_type": "official_broadcaster",
+        "production_footage": true,
+        "classification_confidence": "high",
+        "reviewed_at": "2026-12-12T04:43:09+00:00"
       },
       "spotify": {
         "id": "79DmrvvaYqqL56oAZUQroo",
@@ -420,25 +497,33 @@
     "6607": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=The+Beach+Boys+Heroes+and+Villains+Fantastic+Mr.+Fox",
-        "content_type": "search_fallback",
-        "upload_type": "not_applicable",
-        "production_footage": null,
-        "classification_confidence": "high"
+        "content_type": "film_scene",
+        "upload_type": "unofficial",
+        "production_footage": true,
+        "classification_confidence": "medium",
+        "video_id": "GA8t8OHjVC8",
+        "url": "https://www.youtube.com/watch?v=GA8t8OHjVC8",
+        "embed_src": "https://www.youtube.com/embed/GA8t8OHjVC8",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Unofficial upload indexed as the Fantastic Mr. Fox scene with “Heroes and Villains.” Playback and the excerpt length are unverified.",
+        "reviewed_at": "2026-12-12T04:43:09+00:00"
       }
     },
     "6608": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=Jefferson+Starship+Jane+Wet+Hot+American+Summer",
-        "video_id": "KR1fbOHVP3Y",
-        "url": "https://www.youtube.com/watch?v=KR1fbOHVP3Y",
-        "embed_src": "https://www.youtube.com/embed/KR1fbOHVP3Y",
+        "video_id": "3sG1e9aRQEE",
+        "url": "https://www.youtube.com/watch?v=3sG1e9aRQEE",
+        "embed_src": "https://www.youtube.com/embed/3sG1e9aRQEE",
         "type": "video",
         "source": "manual_web_search_user_approved",
-        "review_note": "Jefferson Starship Jane video associated with Wet Hot American Summer",
-        "content_type": "artist_music_video",
-        "upload_type": "unknown",
-        "production_footage": null,
-        "classification_confidence": "medium"
+        "review_note": "Official Rhino audio of the original 1979 recording. Replaces a commentary video.",
+        "content_type": "artist_audio",
+        "upload_type": "official_record_label",
+        "production_footage": false,
+        "classification_confidence": "high",
+        "reviewed_at": "2026-12-13T00:31:23+00:00"
       },
       "spotify": {
         "id": "2RNd6VgxG19db0zs0M1C4Z",
@@ -454,16 +539,17 @@
     "6609": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=Trent+Reznor+and+Atticus+Ross+Hand+Covers+Bruise+The+Social+Network",
-        "video_id": "gG8S3_krTpI",
-        "url": "https://www.youtube.com/watch?v=gG8S3_krTpI",
-        "embed_src": "https://www.youtube.com/embed/gG8S3_krTpI",
+        "video_id": "90REkEl9O9Q",
+        "url": "https://www.youtube.com/watch?v=90REkEl9O9Q",
+        "embed_src": "https://www.youtube.com/embed/90REkEl9O9Q",
         "type": "video",
         "source": "manual_web_search_user_approved",
-        "review_note": "Hand Covers Bruise soundtrack track from The Social Network",
-        "content_type": "soundtrack_audio",
-        "upload_type": "unknown",
-        "production_footage": false,
-        "classification_confidence": "medium"
+        "review_note": "Unofficial upload identified as the original opening credits with the Reznor and Ross cue. Replaces an orchestral cover.",
+        "content_type": "film_opening_credits",
+        "upload_type": "unofficial",
+        "production_footage": true,
+        "classification_confidence": "medium",
+        "reviewed_at": "2026-12-13T00:31:23+00:00"
       },
       "spotify": {
         "id": "1v0uVPU6BWcbog5BiWLWVa",
@@ -479,16 +565,17 @@
     "6610": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=Dashboard+Confessional+Vindicated+Spider-Man+2",
-        "video_id": "7-4no0aMa8k",
-        "url": "https://www.youtube.com/watch?v=7-4no0aMa8k",
-        "embed_src": "https://www.youtube.com/embed/7-4no0aMa8k",
+        "video_id": "A94dmLthBHA",
+        "url": "https://www.youtube.com/watch?v=A94dmLthBHA",
+        "embed_src": "https://www.youtube.com/embed/A94dmLthBHA",
         "type": "video",
         "source": "manual_web_search_user_approved",
-        "review_note": "Vindicated Spider-Man 2 music video",
+        "review_note": "Official Dashboard Confessional upload. Whether this cut includes Spider-Man 2 footage remains unverified.",
         "content_type": "artist_music_video",
-        "upload_type": "unknown",
+        "upload_type": "official_artist",
         "production_footage": null,
-        "classification_confidence": "high"
+        "classification_confidence": "medium",
+        "reviewed_at": "2026-12-13T00:31:23+00:00"
       },
       "spotify": {
         "id": "1EotcFbWTbMCXeKFVEtX6Y",
@@ -539,31 +626,33 @@
     "6613": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=Mouse+Rat+5000+Candles+In+The+Wind+Parks+and+Recreation",
-        "video_id": "sHVY55-x1Js",
-        "url": "https://www.youtube.com/watch?v=sHVY55-x1Js",
-        "embed_src": "https://www.youtube.com/embed/sHVY55-x1Js",
+        "video_id": "ZbUf9mnm5TA",
+        "url": "https://www.youtube.com/watch?v=ZbUf9mnm5TA",
+        "embed_src": "https://www.youtube.com/embed/ZbUf9mnm5TA",
         "type": "video",
-        "source": "user_supplied",
-        "review_note": "User-supplied YouTube link for rank 855",
-        "content_type": "unclassified",
-        "upload_type": "unknown",
-        "production_footage": null,
-        "classification_confidence": "low"
+        "source": "manual_web_search_user_approved",
+        "review_note": "Official Parks and Recreation episode highlight of Andy’s musical tribute to Li’l Sebastian.",
+        "content_type": "tv_musical_performance",
+        "upload_type": "official_broadcaster",
+        "production_footage": true,
+        "classification_confidence": "medium",
+        "reviewed_at": "2026-12-13T02:03:57+00:00"
       }
     },
     "6614": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=Nick+Cave+%26+the+Bad+Seeds+O+Children+Harry+Potter+and+the+Deathly+Hallows+%3F+Part+1",
-        "video_id": "_0dq6SL8WRc",
-        "url": "https://www.youtube.com/watch?v=_0dq6SL8WRc",
-        "embed_src": "https://www.youtube.com/embed/_0dq6SL8WRc",
+        "video_id": "ejQDwjP_LVU",
+        "url": "https://www.youtube.com/watch?v=ejQDwjP_LVU",
+        "embed_src": "https://www.youtube.com/embed/ejQDwjP_LVU",
         "type": "video",
         "source": "manual_web_search_user_approved",
-        "review_note": "Nick Cave video for O Children from Harry Potter and the Deathly Hallows",
-        "content_type": "artist_music_video",
-        "upload_type": "unknown",
-        "production_footage": null,
-        "classification_confidence": "medium"
+        "review_note": "Official Harry Potter channel clip of Harry and Hermione dancing in the tent to “O Children.”",
+        "content_type": "film_scene",
+        "upload_type": "official_studio_distributor",
+        "production_footage": true,
+        "classification_confidence": "high",
+        "reviewed_at": "2026-12-13T02:03:57+00:00"
       }
     },
     "6615": {
@@ -589,10 +678,17 @@
     "6616": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=Led+Zeppelin+Tangerine+Almost+Famous",
-        "content_type": "search_fallback",
-        "upload_type": "not_applicable",
-        "production_footage": null,
-        "classification_confidence": "high"
+        "content_type": "film_scene",
+        "upload_type": "unofficial",
+        "production_footage": true,
+        "classification_confidence": "medium",
+        "video_id": "f2wOZCSvMcA",
+        "url": "https://www.youtube.com/watch?v=f2wOZCSvMcA",
+        "embed_src": "https://www.youtube.com/embed/f2wOZCSvMcA",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Unofficial upload indexed as the Almost Famous ending with “Tangerine.” The cue length remains unverified.",
+        "reviewed_at": "2026-12-13T02:03:57+00:00"
       },
       "spotify": {
         "id": "4ywWJqYKOwaVVh9xXARWUS",
@@ -633,10 +729,17 @@
     "6618": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=The+Heinz+Kiessling+Orchestra+Temptation+Sensation+%28Main+Title+Theme%29+It%27s+Always+Sunny+in+Philadelphia",
-        "content_type": "search_fallback",
-        "upload_type": "not_applicable",
-        "production_footage": null,
-        "classification_confidence": "high"
+        "content_type": "tv_opening_credits",
+        "upload_type": "unofficial",
+        "production_footage": true,
+        "classification_confidence": "medium",
+        "video_id": "A8vKoU-9AkA",
+        "url": "https://www.youtube.com/watch?v=A8vKoU-9AkA",
+        "embed_src": "https://www.youtube.com/embed/A8vKoU-9AkA",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Unofficial upload identified as the original TV opening with Heinz Kiessling’s theme.",
+        "reviewed_at": "2026-12-13T02:08:48+00:00"
       }
     },
     "6619": {
@@ -657,10 +760,17 @@
     "6620": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=Keala+Settle+%26+The+Greatest+Showman+This+Is+Me+The+Greatest+Showman",
-        "content_type": "search_fallback",
-        "upload_type": "not_applicable",
-        "production_footage": null,
-        "classification_confidence": "high"
+        "content_type": "film_musical_performance",
+        "upload_type": "unknown",
+        "production_footage": true,
+        "classification_confidence": "medium",
+        "video_id": "or63mRh2PQI",
+        "url": "https://www.youtube.com/watch?v=or63mRh2PQI",
+        "embed_src": "https://www.youtube.com/embed/or63mRh2PQI",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Upload indexed as the film performance of “This Is Me.” The cut and excerpt length remain unverified.",
+        "reviewed_at": "2026-12-13T02:08:48+00:00"
       },
       "spotify": {
         "id": "45aBsnKRWUzhwbcqOJLwfe",
@@ -671,31 +781,33 @@
     "6621": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=Kelsey+Grammer+Tossed+Salads+and+Scrambled+Eggs+Frasier",
-        "video_id": "Rj4Yu9Utdw0",
-        "url": "https://www.youtube.com/watch?v=Rj4Yu9Utdw0",
-        "embed_src": "https://www.youtube.com/embed/Rj4Yu9Utdw0",
+        "video_id": "RQJWs1vumrE",
+        "url": "https://www.youtube.com/watch?v=RQJWs1vumrE",
+        "embed_src": "https://www.youtube.com/embed/RQJWs1vumrE",
         "type": "video",
         "source": "manual_web_search_user_approved",
-        "review_note": "This Is Me production scene from The Greatest Showman",
-        "content_type": "tv_scene",
-        "upload_type": "unknown",
+        "review_note": "Compilation of original Frasier openings and closings, including Kelsey Grammer’s sung closing theme. Replaces an unrelated Greatest Showman lyric video.",
+        "content_type": "tv_opening_and_closing_credits",
+        "upload_type": "unofficial",
         "production_footage": true,
-        "classification_confidence": "high"
+        "classification_confidence": "medium",
+        "reviewed_at": "2026-12-13T02:08:48+00:00"
       }
     },
     "6622": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=Barry+Louis+Polisar+All+I+Want+is+You+Juno",
-        "video_id": "mjQ0b2d7IIE",
-        "url": "https://www.youtube.com/watch?v=mjQ0b2d7IIE",
-        "embed_src": "https://www.youtube.com/embed/mjQ0b2d7IIE",
+        "video_id": "2pBXO6mK7WA",
+        "url": "https://www.youtube.com/watch?v=2pBXO6mK7WA",
+        "embed_src": "https://www.youtube.com/embed/2pBXO6mK7WA",
         "type": "video",
         "source": "manual_web_search_user_approved",
-        "review_note": "Barry Louis Polisar performing All I Want Is You, used in Juno’s opening credits",
-        "content_type": "live_performance",
+        "review_note": "Upload identified as the Juno opening title sequence. Replaces the 2023 school concert performance.",
+        "content_type": "film_opening_credits",
         "upload_type": "unknown",
-        "production_footage": null,
-        "classification_confidence": "medium"
+        "production_footage": true,
+        "classification_confidence": "medium",
+        "reviewed_at": "2026-12-13T02:08:48+00:00"
       },
       "spotify": {
         "id": "5sIBOrRLBI6ypREdEPj2wQ",
@@ -756,16 +868,17 @@
     "6626": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=Joshua+Radin+Winter+Scrubs",
-        "video_id": "cHlf08yTPiU",
-        "url": "https://www.youtube.com/watch?v=cHlf08yTPiU",
-        "embed_src": "https://www.youtube.com/embed/cHlf08yTPiU",
+        "video_id": "GRZtBfujRR8",
+        "url": "https://www.youtube.com/watch?v=GRZtBfujRR8",
+        "embed_src": "https://www.youtube.com/embed/GRZtBfujRR8",
         "type": "video",
         "source": "manual_web_search_user_approved",
-        "review_note": "Joshua Radin video for Winter",
-        "content_type": "artist_music_video",
-        "upload_type": "unknown",
-        "production_footage": null,
-        "classification_confidence": "medium"
+        "review_note": "Unofficial upload of the final scene of “My Screw Up” with Joshua Radin’s “Winter.” Major episode spoiler.",
+        "content_type": "tv_scene",
+        "upload_type": "unofficial",
+        "production_footage": true,
+        "classification_confidence": "medium",
+        "reviewed_at": "2026-12-13T02:15:44+00:00"
       },
       "applemusic": {
         "id": "220114113",
@@ -776,10 +889,17 @@
     "6627": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=Sam+Phillips+Reflecting+Light+Gilmore+Girls",
-        "content_type": "search_fallback",
-        "upload_type": "not_applicable",
-        "production_footage": null,
-        "classification_confidence": "high"
+        "content_type": "tv_scene",
+        "upload_type": "unofficial",
+        "production_footage": true,
+        "classification_confidence": "medium",
+        "video_id": "6AWS6e-d2e8",
+        "url": "https://www.youtube.com/watch?v=6AWS6e-d2e8",
+        "embed_src": "https://www.youtube.com/embed/6AWS6e-d2e8",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Unofficial upload of Luke and Lorelai’s waltz at Liz’s wedding in season four, episode 21, set to Sam Phillips’s “Reflecting Light.”",
+        "reviewed_at": "2026-12-13T02:15:44+00:00"
       },
       "spotify": {
         "id": "7DDcNAaRQm1cyDeJ4yLafO",
@@ -795,25 +915,33 @@
     "6628": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=College+A+Real+Hero+%28feat.+Electric+Youth%29+Drive",
-        "content_type": "search_fallback",
-        "upload_type": "not_applicable",
-        "production_footage": null,
-        "classification_confidence": "high"
-      }
-    },
-    "6629": {
-      "youtube": {
-        "search_url": "https://www.youtube.com/results?search_query=Sing+Street+Drive+It+Like+You+Stole+It+Sing+Street",
+        "content_type": "film_scene",
+        "upload_type": "unofficial",
+        "production_footage": true,
+        "classification_confidence": "medium",
         "video_id": "wcV1UpZAWAc",
         "url": "https://www.youtube.com/watch?v=wcV1UpZAWAc",
         "embed_src": "https://www.youtube.com/embed/wcV1UpZAWAc",
         "type": "video",
         "source": "manual_web_search_user_approved",
-        "review_note": "A Real Hero movie clip from Drive",
-        "content_type": "film_scene",
-        "upload_type": "unknown",
+        "review_note": "Unofficial upload indexed as the Drive clip with College and Electric Youth. Moved from #839.",
+        "reviewed_at": "2026-12-13T02:30:36+00:00"
+      }
+    },
+    "6629": {
+      "youtube": {
+        "search_url": "https://www.youtube.com/results?search_query=Sing+Street+Drive+It+Like+You+Stole+It+Sing+Street",
+        "video_id": "vImGq7jj4nM",
+        "url": "https://www.youtube.com/watch?v=vImGq7jj4nM",
+        "embed_src": "https://www.youtube.com/embed/vImGq7jj4nM",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "The Dollar Theater film clip of Conor’s imagined production number. Moved from #838.",
+        "content_type": "film_musical_performance",
+        "upload_type": "licensed_clip_channel",
         "production_footage": true,
-        "classification_confidence": "high"
+        "classification_confidence": "high",
+        "reviewed_at": "2026-12-13T02:30:36+00:00"
       },
       "spotify": {
         "id": "2ZBiHAwdeCnrKvXap6Yzef",
@@ -829,16 +957,17 @@
     "6630": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=The+Ramones+Pet+Sematary+Pet+Sematary",
-        "video_id": "vImGq7jj4nM",
-        "url": "https://www.youtube.com/watch?v=vImGq7jj4nM",
-        "embed_src": "https://www.youtube.com/embed/vImGq7jj4nM",
+        "video_id": "AFiHIYHOlfE",
+        "url": "https://www.youtube.com/watch?v=AFiHIYHOlfE",
+        "embed_src": "https://www.youtube.com/embed/AFiHIYHOlfE",
         "type": "video",
         "source": "manual_web_search_user_approved",
-        "review_note": "Drive It Like You Stole It song scene from Sing Street",
-        "content_type": "film_scene",
-        "upload_type": "unknown",
-        "production_footage": true,
-        "classification_confidence": "high"
+        "review_note": "Official Ramones 4K music video. Moved from #837.",
+        "content_type": "artist_music_video",
+        "upload_type": "official_artist",
+        "production_footage": null,
+        "classification_confidence": "high",
+        "reviewed_at": "2026-12-13T02:30:36+00:00"
       },
       "spotify": {
         "id": "2PN0JeaGtkHrlcmwZFWzBM",
@@ -854,16 +983,17 @@
     "6631": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=Steppenwolf+The+Pusher+Easy+Rider",
-        "video_id": "AFiHIYHOlfE",
-        "url": "https://www.youtube.com/watch?v=AFiHIYHOlfE",
-        "embed_src": "https://www.youtube.com/embed/AFiHIYHOlfE",
+        "video_id": "RXBAgAxn1x4",
+        "url": "https://www.youtube.com/watch?v=RXBAgAxn1x4",
+        "embed_src": "https://www.youtube.com/embed/RXBAgAxn1x4",
         "type": "video",
         "source": "manual_web_search_user_approved",
-        "review_note": "Ramones official 4K video for Pet Sematary",
-        "content_type": "artist_music_video",
-        "upload_type": "official_unspecified",
-        "production_footage": null,
-        "classification_confidence": "medium"
+        "review_note": "Unofficial upload of the Easy Rider opening with Steppenwolf’s recording. Moved from #836.",
+        "content_type": "film_scene",
+        "upload_type": "unofficial",
+        "production_footage": true,
+        "classification_confidence": "medium",
+        "reviewed_at": "2026-12-13T02:30:36+00:00"
       },
       "spotify": {
         "id": "29HbMTL672MugzhklYvStz",
@@ -879,16 +1009,17 @@
     "6632": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=The+Beach+Boys+Feel+Flows+Almost+Famous",
-        "video_id": "RXBAgAxn1x4",
-        "url": "https://www.youtube.com/watch?v=RXBAgAxn1x4",
-        "embed_src": "https://www.youtube.com/embed/RXBAgAxn1x4",
+        "video_id": "PwVhUaxaFyU",
+        "url": "https://www.youtube.com/watch?v=PwVhUaxaFyU",
+        "embed_src": "https://www.youtube.com/embed/PwVhUaxaFyU",
         "type": "video",
         "source": "manual_web_search_user_approved",
-        "review_note": "The Pusher in the Easy Rider opening scene",
-        "content_type": "film_scene",
-        "upload_type": "unknown",
+        "review_note": "Unofficial upload of the Almost Famous Polaroid end credits, where “Feel Flows” plays.",
+        "content_type": "film_closing_credits",
+        "upload_type": "unofficial",
         "production_footage": true,
-        "classification_confidence": "high"
+        "classification_confidence": "medium",
+        "reviewed_at": "2026-12-13T02:30:36+00:00"
       },
       "spotify": {
         "id": "7lNATn8yN0Yjr4KOKDBdW6",
@@ -904,10 +1035,17 @@
     "6633": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=The+Monkees+Daydream+Believer+The+Monkees",
-        "content_type": "search_fallback",
-        "upload_type": "not_applicable",
+        "content_type": "artist_music_video",
+        "upload_type": "official_artist",
         "production_footage": null,
-        "classification_confidence": "high"
+        "classification_confidence": "high",
+        "video_id": "xvqeSJlgaNk",
+        "url": "https://www.youtube.com/watch?v=xvqeSJlgaNk",
+        "embed_src": "https://www.youtube.com/embed/xvqeSJlgaNk",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Official Monkees music video. The specific episode source remains unverified.",
+        "reviewed_at": "2026-12-13T02:30:36+00:00"
       },
       "spotify": {
         "id": "7uEcCGtM1FBBGIhPozhJjv",
@@ -1032,10 +1170,17 @@
     "6640": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=Bobby+Vinton+Blue+Velvet+Blue+Velvet",
-        "content_type": "search_fallback",
-        "upload_type": "not_applicable",
-        "production_footage": null,
-        "classification_confidence": "high"
+        "content_type": "film_scene",
+        "upload_type": "unofficial",
+        "production_footage": true,
+        "classification_confidence": "medium",
+        "video_id": "uTMq5yjtnjw",
+        "url": "https://www.youtube.com/watch?v=uTMq5yjtnjw",
+        "embed_src": "https://www.youtube.com/embed/uTMq5yjtnjw",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Unofficial upload indexed as the Blue Velvet opening sequence, where Bobby Vinton’s recording accompanies the suburban montage.",
+        "reviewed_at": "2026-12-13T02:36:51+00:00"
       }
     },
     "6641": {
@@ -1066,10 +1211,17 @@
     "6642": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=Van+Morrison+Everyone+The+Royal+Tenenbaums",
-        "content_type": "search_fallback",
-        "upload_type": "not_applicable",
-        "production_footage": null,
-        "classification_confidence": "high"
+        "content_type": "film_scene",
+        "upload_type": "unofficial",
+        "production_footage": true,
+        "classification_confidence": "medium",
+        "video_id": "kqGjVJka7xQ",
+        "url": "https://www.youtube.com/watch?v=kqGjVJka7xQ",
+        "embed_src": "https://www.youtube.com/embed/kqGjVJka7xQ",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Unofficial upload of the final cemetery scene. The uploader identifies Van Morrison’s “Everyone.” Ending spoiler.",
+        "reviewed_at": "2026-12-13T02:36:51+00:00"
       },
       "spotify": {
         "id": "1NdpYN5GCJSnj3S3mrxOcS",
@@ -1145,16 +1297,17 @@
     "6646": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=Stu+Phillips+Knight+Rider+Theme+Knight+Rider",
-        "video_id": "KH24SrIMdgo",
-        "url": "https://www.youtube.com/watch?v=KH24SrIMdgo",
-        "embed_src": "https://www.youtube.com/embed/KH24SrIMdgo",
+        "video_id": "oNyXYPhnUIs",
+        "url": "https://www.youtube.com/watch?v=oNyXYPhnUIs",
+        "embed_src": "https://www.youtube.com/embed/oNyXYPhnUIs",
         "type": "video",
         "source": "manual_web_search_user_approved",
-        "review_note": "Knight Rider original series opening",
+        "review_note": "Original Knight Rider opening uploaded by NBC Classics.",
         "content_type": "tv_opening_credits",
-        "upload_type": "unknown",
+        "upload_type": "official_broadcaster",
         "production_footage": true,
-        "classification_confidence": "high"
+        "classification_confidence": "high",
+        "reviewed_at": "2026-12-13T02:36:51+00:00"
       },
       "spotify": {
         "id": "2bDwHNAKGjtEmOf3wtaaxn",
@@ -1165,10 +1318,17 @@
     "6647": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=The+Mamas+%26+The+Papas+California+Dreamin%5C%27+Chungking+Express",
-        "content_type": "search_fallback",
-        "upload_type": "not_applicable",
-        "production_footage": null,
-        "classification_confidence": "high"
+        "content_type": "artist_audio",
+        "upload_type": "official_record_label",
+        "production_footage": false,
+        "classification_confidence": "high",
+        "video_id": "hGj-Yq96MV4",
+        "url": "https://www.youtube.com/watch?v=hGj-Yq96MV4",
+        "embed_src": "https://www.youtube.com/embed/hGj-Yq96MV4",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Universal Music Group upload of the Mamas & the Papas’ single version. The recording is associated with Chungking Express.",
+        "reviewed_at": "2026-12-13T02:36:51+00:00"
       }
     },
     "6648": {
@@ -1224,16 +1384,17 @@
     "6651": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=Solomon+Burke+Cry+To+Me+Dirty+Dancing",
-        "video_id": "-3IQauvDEdE",
-        "url": "https://www.youtube.com/watch?v=-3IQauvDEdE",
-        "embed_src": "https://www.youtube.com/embed/-3IQauvDEdE",
+        "video_id": "neCVBpOvwyI",
+        "url": "https://www.youtube.com/watch?v=neCVBpOvwyI",
+        "embed_src": "https://www.youtube.com/embed/neCVBpOvwyI",
         "type": "video",
         "source": "manual_web_search_user_approved",
-        "review_note": "Solomon Burke Cry to Me scene from Dirty Dancing",
+        "review_note": "Unofficial upload indexed as Baby and Johnny’s “Cry to Me” dance scene. Replaces the Banquets cover.",
         "content_type": "film_scene",
-        "upload_type": "unknown",
+        "upload_type": "unofficial",
         "production_footage": true,
-        "classification_confidence": "high"
+        "classification_confidence": "medium",
+        "reviewed_at": "2026-12-13T02:52:17+00:00"
       },
       "spotify": {
         "id": "0sDeU2murnLh4yVHQ5IV70",
@@ -1244,25 +1405,33 @@
     "6652": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=Cast+Recording+La+Marseillaise+Casablanca",
-        "video_id": "Tmey95lE-98",
-        "url": "https://www.youtube.com/watch?v=Tmey95lE-98",
-        "embed_src": "https://www.youtube.com/embed/Tmey95lE-98",
+        "video_id": "yOliU7X1fEg",
+        "url": "https://www.youtube.com/watch?v=yOliU7X1fEg",
+        "embed_src": "https://www.youtube.com/embed/yOliU7X1fEg",
         "type": "video",
         "source": "manual_web_search_user_approved",
-        "review_note": "La Marseillaise scene from Casablanca",
-        "content_type": "film_scene",
-        "upload_type": "unknown",
+        "review_note": "TCM’s clip of Victor Laszlo and the crowd singing “La Marseillaise” at Rick’s Café.",
+        "content_type": "film_musical_performance",
+        "upload_type": "official_broadcaster",
         "production_footage": true,
-        "classification_confidence": "high"
+        "classification_confidence": "high",
+        "reviewed_at": "2026-12-13T02:52:17+00:00"
       }
     },
     "6653": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=Harry+McClintock+Big+Rock+Candy+Mountain+O+Brother%2C+Where+Art+Thou%3F",
-        "content_type": "search_fallback",
-        "upload_type": "not_applicable",
-        "production_footage": null,
-        "classification_confidence": "high"
+        "content_type": "film_scene",
+        "upload_type": "unofficial",
+        "production_footage": true,
+        "classification_confidence": "medium",
+        "video_id": "2vTomEuuIZA",
+        "url": "https://www.youtube.com/watch?v=2vTomEuuIZA",
+        "embed_src": "https://www.youtube.com/embed/2vTomEuuIZA",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Unofficial film-opening candidate associated with Harry McClintock’s recording. The exact excerpt remains unverified.",
+        "reviewed_at": "2026-12-13T02:52:17+00:00"
       },
       "spotify": {
         "id": "6PIEE443qM0IS279RdW24q",
@@ -1313,31 +1482,33 @@
     "6656": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=Elmer+Bernstein+The+Great+Escape+The+Great+Escape",
-        "video_id": "J4MPdVMe_Qw",
-        "url": "https://www.youtube.com/watch?v=J4MPdVMe_Qw",
-        "embed_src": "https://www.youtube.com/embed/J4MPdVMe_Qw",
+        "video_id": "8ieaYqW9FcA",
+        "url": "https://www.youtube.com/watch?v=8ieaYqW9FcA",
+        "embed_src": "https://www.youtube.com/embed/8ieaYqW9FcA",
         "type": "video",
         "source": "manual_web_search_user_approved",
-        "review_note": "Soundtrack main title from The Great Escape",
-        "content_type": "soundtrack_audio",
-        "upload_type": "unknown",
-        "production_footage": null,
-        "classification_confidence": "medium"
+        "review_note": "Unofficial upload identified as the original film opening with Bernstein’s main title. Replaces the 1999 McNeely recording.",
+        "content_type": "film_opening_credits",
+        "upload_type": "unofficial",
+        "production_footage": true,
+        "classification_confidence": "medium",
+        "reviewed_at": "2026-12-13T02:52:17+00:00"
       }
     },
     "6657": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=Creedence+Clearwater+Revival+Lookin%5C%27+Out+My+Back+Door+The+Big+Lebowski",
-        "video_id": "koPpC7JJPhU",
-        "url": "https://www.youtube.com/watch?v=koPpC7JJPhU",
-        "embed_src": "https://www.youtube.com/embed/koPpC7JJPhU",
+        "video_id": "jo11SqLmuGc",
+        "url": "https://www.youtube.com/watch?v=jo11SqLmuGc",
+        "embed_src": "https://www.youtube.com/embed/jo11SqLmuGc",
         "type": "video",
         "source": "manual_web_search_user_approved",
-        "review_note": "Video candidate tied to Lookin’ Out My Back Door and The Big Lebowski",
-        "content_type": "unclassified",
-        "upload_type": "unknown",
-        "production_footage": null,
-        "classification_confidence": "low"
+        "review_note": "Unofficial upload of the Dude’s car-crash scene. The description credits Creedence Clearwater Revival’s recording.",
+        "content_type": "film_scene",
+        "upload_type": "unofficial",
+        "production_footage": true,
+        "classification_confidence": "medium",
+        "reviewed_at": "2026-12-13T02:52:17+00:00"
       },
       "spotify": {
         "id": "1YqJSpIxdavjQ8BxAttU0r",
@@ -1353,16 +1524,17 @@
     "6658": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=Louis+Prima+Pennies+From+Heaven+Elf",
-        "video_id": "zAkj4Ewuw-c",
-        "url": "https://www.youtube.com/watch?v=zAkj4Ewuw-c",
-        "embed_src": "https://www.youtube.com/embed/zAkj4Ewuw-c",
+        "video_id": "b6yYd6Pq7Ic",
+        "url": "https://www.youtube.com/watch?v=b6yYd6Pq7Ic",
+        "embed_src": "https://www.youtube.com/embed/b6yYd6Pq7Ic",
         "type": "video",
         "source": "manual_web_search_user_approved",
-        "review_note": "Louis Prima official audio for Pennies from Heaven",
-        "content_type": "artist_audio",
-        "upload_type": "official_unspecified",
-        "production_footage": false,
-        "classification_confidence": "high"
+        "review_note": "Unofficial upload indexed as Buddy discovering New York. The uploader identifies “Pennies From Heaven.”",
+        "content_type": "film_montage",
+        "upload_type": "unofficial",
+        "production_footage": true,
+        "classification_confidence": "medium",
+        "reviewed_at": "2026-12-13T03:01:14+00:00"
       }
     },
     "6659": {
@@ -1398,10 +1570,17 @@
     "6661": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=Elliott+Smith+Say+Yes+Good+Will+Hunting",
-        "content_type": "search_fallback",
-        "upload_type": "not_applicable",
-        "production_footage": null,
-        "classification_confidence": "high"
+        "content_type": "artist_audio",
+        "upload_type": "official_record_label",
+        "production_footage": false,
+        "classification_confidence": "high",
+        "video_id": "8bxmk09lCzk",
+        "url": "https://www.youtube.com/watch?v=8bxmk09lCzk",
+        "embed_src": "https://www.youtube.com/embed/8bxmk09lCzk",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Kill Rock Stars upload of Elliott Smith’s original Either/Or recording.",
+        "reviewed_at": "2026-12-13T03:01:14+00:00"
       },
       "applemusic": {
         "id": "313302080",
@@ -1417,10 +1596,17 @@
     "6662": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=Roger+Miller+Oo-De-Lally+Robin+Hood+%281973%29",
-        "content_type": "search_fallback",
-        "upload_type": "not_applicable",
-        "production_footage": null,
-        "classification_confidence": "high"
+        "content_type": "film_musical_performance",
+        "upload_type": "unofficial",
+        "production_footage": true,
+        "classification_confidence": "medium",
+        "video_id": "QLhYSw67pdg",
+        "url": "https://www.youtube.com/watch?v=QLhYSw67pdg",
+        "embed_src": "https://www.youtube.com/embed/QLhYSw67pdg",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Unofficial sing-along upload identified as the opening Robin and Little John scene from the 1973 animated film.",
+        "reviewed_at": "2026-12-13T03:01:14+00:00"
       },
       "applemusic": {
         "id": "1440788777",
@@ -1481,16 +1667,17 @@
     "6666": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=Counting+Crows+Colorblind+Cruel+Intentions",
-        "video_id": "o4TK2w8ZpYk",
-        "url": "https://www.youtube.com/watch?v=o4TK2w8ZpYk",
-        "embed_src": "https://www.youtube.com/embed/o4TK2w8ZpYk",
+        "video_id": "fy_kcHW7bec",
+        "url": "https://www.youtube.com/watch?v=fy_kcHW7bec",
+        "embed_src": "https://www.youtube.com/embed/fy_kcHW7bec",
         "type": "video",
         "source": "manual_web_search_user_approved",
-        "review_note": "Counting Crows Colorblind video associated with Cruel Intentions",
-        "content_type": "artist_music_video",
-        "upload_type": "unknown",
-        "production_footage": null,
-        "classification_confidence": "medium"
+        "review_note": "Unofficial upload indexed as the original Cruel Intentions escalator scene with “Colorblind.”",
+        "content_type": "film_scene",
+        "upload_type": "unofficial",
+        "production_footage": true,
+        "classification_confidence": "medium",
+        "reviewed_at": "2026-12-13T03:01:14+00:00"
       },
       "spotify": {
         "id": "5ssj9xyYxA2TDlFu13fAkY",
@@ -1501,17 +1688,18 @@
     "6667": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=Norman+Greenbaum+Spirit+In+The+Sky+Remember+the+Titans",
-        "video_id": "YqYN-1vMM9k",
-        "url": "https://www.youtube.com/watch?v=YqYN-1vMM9k",
-        "embed_src": "https://www.youtube.com/embed/YqYN-1vMM9k",
+        "video_id": "wgW59qoRoqI",
+        "url": "https://www.youtube.com/watch?v=wgW59qoRoqI",
+        "embed_src": "https://www.youtube.com/embed/wgW59qoRoqI",
         "type": "video",
         "source": "manual_web_search_user_approved",
         "recording_mbid": "b2823384-7ee0-4cb3-942a-f93b52cb5389",
-        "review_note": "Norman Greenbaum official video for Spirit in the Sky",
-        "content_type": "artist_music_video",
-        "upload_type": "official_unspecified",
-        "production_footage": null,
-        "classification_confidence": "medium"
+        "review_note": "Unofficial upload identified as a Remember the Titans scene with Norman Greenbaum’s recording.",
+        "content_type": "film_scene",
+        "upload_type": "unofficial",
+        "production_footage": true,
+        "classification_confidence": "medium",
+        "reviewed_at": "2026-12-13T03:01:14+00:00"
       },
       "spotify": {
         "id": "2McFWe7VA8jgmSziDR1Eui",
@@ -10638,13 +10826,13 @@
     "7936": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=Vera+Lynn+We%5C%27ll+Meet+Again+Dr.+Strangelove",
-        "video_id": "E0arRwKqRbY",
-        "url": "https://www.youtube.com/watch?v=E0arRwKqRbY",
-        "embed_src": "https://www.youtube.com/embed/E0arRwKqRbY",
+        "video_id": "s4VlruVG81w",
+        "url": "https://www.youtube.com/watch?v=s4VlruVG81w",
+        "embed_src": "https://www.youtube.com/embed/s4VlruVG81w",
         "type": "video",
         "source": "manual_web_search_user_approved",
-        "review_note": "Unofficial film ending",
-        "reviewed_at": "2026-12-08T18:31:24.227259+00:00",
+        "review_note": "Unofficial upload indexed as the original Dr. Strangelove ending with Vera Lynn’s “We’ll Meet Again.” Replaces the link reported unplayable by the reviewer.",
+        "reviewed_at": "2026-12-12T04:01:31+00:00",
         "content_type": "film_scene",
         "upload_type": "unofficial",
         "production_footage": true,

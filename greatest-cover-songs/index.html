@@ -3,10 +3,32 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <title>Countdown Dashboard</title>
+  <title>WXPN 885 Greatest Cover Songs</title>
+  <!-- Compact-preview configuration -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Countdown Dashboards">
+  <meta property="og:title" content="WXPN 885 Greatest Cover Songs">
+  <meta property="og:description" content="Explore WXPN’s 885 Greatest Cover Songs through charts, song search, and playlists.">
+  <link rel="apple-touch-icon" sizes="180x180" href="https://countdowndashboards.github.io/countdowns/assets/branding/apple-touch-icon.png">
+  <link rel="icon" type="image/svg+xml" href="https://countdowndashboards.github.io/countdowns/assets/branding/favicon.svg">
+  <link rel="icon" type="image/png" sizes="512x512" href="https://countdowndashboards.github.io/countdowns/assets/branding/icon-512.png">
   <script src="https://d3js.org/d3.v7.min.js"></script>
   <style>
     * { box-sizing: border-box; }
+    .remove-result {
+      display: block;
+      min-width: 32px;
+      min-height: 32px;
+      padding: 0;
+      margin-inline: auto;
+      border: 0;
+      border-radius: 4px;
+      background: transparent;
+      color: inherit;
+      font-size: 18px;
+      cursor: pointer;
+    }
+    .remove-result:hover, .remove-result:focus-visible { background: #444; }
 
     body {
       margin: 0;
@@ -62,6 +84,41 @@
       text-align: right;
       font-variant-numeric: tabular-nums;
       font-size: 13px;
+    }
+
+    #panel-picker-wrap { display: none; }
+
+    @media (max-width: 650px) {
+      #controls {
+        flex-direction: column;
+        align-items: center;
+        padding: 4px 10px 8px;
+      }
+      #controls-inner { border-radius: 999px; }
+      #panel-picker-wrap {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        max-width: 720px;
+        width: 100%;
+        padding: 4px 8px 0;
+      }
+      #panel-picker-wrap label {
+        white-space: nowrap;
+        font-size: 13px;
+        color: #eee;
+      }
+      #panel-picker {
+        flex: 1;
+        min-width: 0;
+        min-height: 36px;
+        padding: 5px 12px;
+        border: 1px solid #444;
+        border-radius: 999px;
+        background: #222;
+        color: #eee;
+        font: inherit;
+      }
     }
 
     /* Finger-friendly slider */
@@ -130,6 +187,13 @@
     .cell.is-expanded { grid-row: span 8; }
     .cell.is-collapsed { grid-row: span 1; padding-bottom: 0; }
     .cell.is-collapsed .cell-header { margin-bottom: 0; }
+    /* Collapsed panels must not retain any SVG paint or flex layout space. */
+    .cell.is-collapsed > .cell-body { display: none !important; }
+    .cell.is-collapsed svg.chart { display: none !important; }
+    .cell.hash-highlight {
+      border-color: #ffd54a;
+      box-shadow: 0 0 0 2px rgba(255, 213, 74, 0.45), 0 0 18px rgba(255, 213, 74, 0.2);
+    }
 
     .cell-header {
       display: flex;
@@ -184,6 +248,8 @@
       width: 100%;
       height: 100%;
       display: block;
+      overflow: hidden;
+      min-height: 0;
     }
 
     #current-song {
@@ -193,10 +259,16 @@
       align-items: center;
       justify-content: flex-start;
       text-align: center;
-      gap: 8px;
+      gap: 4px;
       padding-top: 4px;
+      padding-bottom: 10px;
       min-height: 0;
+      overflow-y: auto;
     }
+    #current-song > * { flex-shrink: 0; }
+    #current-player-embed:empty, #current-player-links:empty { display: none; }
+    #current-song #current-player-actions { margin-top: 2px; }
+    #current-song #current-player-links { margin-top: 2px; gap: 5px 8px; }
 
     /* fixed art box to prevent jumpiness */
     #current-song img {
@@ -215,7 +287,30 @@
 
     #current-song .song-title { font-size: 15px; font-weight: 600; }
     #current-song .song-artist { font-size: 14px; color: #ccc; }
-    #current-song .song-meta { font-size: 13px; color: #aaa; }
+    #current-song .song-meta { font-size: 13px; color: #aaa; line-height: 1.25; min-height: 2.5em; width: 100%; overflow-wrap: anywhere; }
+
+    #live-update-notice {
+      flex: 0 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      padding: 8px 12px;
+      background: #26351e;
+      border-bottom: 1px solid #4c6939;
+      color: #e7f4dd;
+      font-size: 13px;
+    }
+    #live-update-notice.hidden { display: none !important; }
+    #live-update-reload {
+      border: 1px solid #91b779;
+      border-radius: 6px;
+      background: #364d29;
+      color: #fff;
+      padding: 5px 10px;
+      cursor: pointer;
+      white-space: nowrap;
+    }
 
     .dragging { opacity: 0.6; outline: 2px dashed #888; }
 
@@ -238,7 +333,7 @@
     .spacer.is-expanded { grid-row: span 8; }
 
     /* ===== Current Song Player ===== */
-    .player-actions { margin-top: 8px; display:flex; gap:8px; justify-content:center; }
+    .player-actions { margin-top: 8px; display:flex; gap:8px; justify-content:center; align-items:center; flex-wrap:wrap; }
     .player-actions button {
       font-size: 11px;
       padding: 4px 10px;
@@ -249,9 +344,13 @@
       cursor: pointer;
     }
     .player-actions button:hover { background:#333; }
+    #share-song-btn { display:inline-flex; align-items:center; gap:5px; min-height:30px; }
+    #share-song-btn:disabled { opacity:.5; cursor:default; }
+    #share-song-status { font-size:11px; color:#ccc; text-align:center; margin-top:4px; }
 
     .player-links { margin-top: 8px; display:flex; gap:10px; flex-wrap:wrap; justify-content:center; }
-    .player-links a {
+    .player-links a, .player-links button.provider-play-link {
+      font: inherit;
       text-decoration:none;
       border:1px solid rgba(255,255,255,.16);
       padding:4px 8px;
@@ -259,7 +358,8 @@
       color:#eee;
       font-size: 11px;
     }
-    .player-links a:hover { border-color: rgba(255,255,255,.28); }
+    .player-links a:hover, .player-links button.provider-play-link:hover { border-color: rgba(255,255,255,.28); }
+    .player-links button.provider-play-link { background:transparent; cursor:pointer; }
 
     .player-embed audio {
       width: 100%;
@@ -318,6 +418,8 @@
       gap: 8px;
     }
     .floating-title {
+      flex: 1 1 auto;
+      min-width: 0;
       font-size: 12px;
       font-weight: 600;
       color: #eee;
@@ -335,6 +437,48 @@
       cursor: pointer;
     }
     .floating-bar button:hover { background:#333; }
+    .floating-bar button:disabled { opacity:.65; cursor:wait; }
+    .youtube-player-message {
+      margin-top: 7px;
+      color: #ccc;
+      font-size: 11px;
+      text-align: center;
+    }
+    .youtube-player-shell {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      min-height: 200px;
+      margin-top: 10px;
+      overflow: hidden;
+      border-radius: 10px;
+      background: #080808;
+    }
+    .player-embed .youtube-player-shell iframe,
+    .youtube-player-shell #youtube-player-target {
+      display: block;
+      width: 100%;
+      height: 100%;
+      margin: 0;
+      border: 0;
+      border-radius: 0;
+    }
+    .youtube-player-shell img.youtube-loading-poster {
+      position: absolute;
+      inset: 0;
+      z-index: 2;
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      pointer-events: none;
+    }
+    .youtube-ad-note {
+      margin-top: 6px;
+      color: #aaa;
+      font-size: 10px;
+      text-align: center;
+    }
 
     /* ===== Recent songs list ===== */
     .recent-songs { width:100%; overflow:auto; max-height:100%; padding: 6px 10px 10px; box-sizing: border-box; }
@@ -408,7 +552,16 @@
     #panel-results .results-actions { display: flex; align-items: center; gap: 8px; }
     #panel-results .results-export-row { margin-top: 2px; }
     #panel-results .results-export-spacer { flex: 1; }
-    #panel-results .results-export-actions { display: flex; align-items: center; justify-content: flex-end; gap: 8px; width: 100%; }
+    #panel-results .results-export-actions { display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: 4px 8px; width: 100%; }
+    #panel-results.is-collapsed .results-export-row,
+    #panel-results.is-collapsed .results-search-row { display: none; }
+    #panel-results .results-search-row { width: 100%; min-width: 0; }
+    #results-search { width: 100%; min-width: 0; padding: 6px 10px; border: 1px solid #444; border-radius: 999px; background: #222; color: #eee; font: inherit; font-size: 16px; }
+    #results-search:focus { outline: 1px solid #aaa; outline-offset: 1px; }
+    #results-search::placeholder { color: #aaa; }
+    #results-search.search-active { border-color: #d4a72c; }
+    #panel-results .search-match-note { display: block; color: #c8c8c8; font-size: 0.85em; margin-top: 4px; overflow-wrap: anywhere; }
+    #panel-results .search-empty { text-align: center; color: #aaa; padding: 12px 4px; }
 
     /* Make export buttons compact */
     #panel-results .playlist-btn {
@@ -519,6 +672,17 @@
       <input type="range" id="frameSlider" min="0" max="0" value="0" step="1" />
       <div id="frameLabel">0</div>
     </div>
+    <div id="panel-picker-wrap">
+      <label for="panel-picker">Panel:</label>
+      <select id="panel-picker" aria-label="Choose a dashboard panel">
+        <option value="panel-current-song">Current Song</option>
+      </select>
+    </div>
+  </div>
+
+  <div id="live-update-notice" class="hidden" role="status" aria-live="polite">
+    <span id="live-update-message"></span>
+    <button id="live-update-reload" type="button">Reload dashboard</button>
   </div>
 
   <div id="dashboard">
@@ -538,7 +702,9 @@
           <div id="current-player-actions" class="player-actions">
   <button id="player-play-btn" type="button">Play</button>
   <span id="player-unavailable-msg" class="player-unavailable hidden"></span>
+  <button id="share-song-btn" type="button" disabled><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16V3m-5 5 5-5 5 5M5 13v7a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-7"/></svg>Share Song</button>
 </div>
+          <div id="share-song-status" role="status" aria-live="polite" class="hidden"></div>
           <div id="current-player-embed" class="player-embed"></div>
           <div id="current-player-links" class="player-links"></div>
         </div>
@@ -547,17 +713,22 @@
 <div class="cell draggable-cell is-expanded" id="panel-results">
       <div class="cell-header results-header">
         <div class="cell-header-row">
-          <span class="cell-title" id="results-title">Last 10 Songs</span>
+          <span class="cell-title" id="results-title" aria-live="polite" aria-atomic="true">Last 10 Songs</span>
           <div class="results-actions">
             <button id="filter-clear-btn" class="filter-clear-btn hidden" type="button">Clear</button>
             <button class="cell-toggle" type="button">Hide</button>
           </div>
+        </div>
+        <div class="cell-header-row results-search-row">
+          <input id="results-search" type="search" aria-label="Search entire countdown" placeholder="Search songs, artists, movies…" autocomplete="off" disabled>
         </div>
         <div class="cell-header-row results-export-row">
           <div class="results-export-spacer"></div>
           <div class="results-export-actions">
             <button id="playlist-spotify-btn" class="playlist-btn hidden" type="button" title="Download an .m3u file with Spotify track links">Spotify links (M3U)</button>
             <button id="playlist-apple-btn" class="playlist-btn hidden" type="button" title="Download a .txt file of Apple Music links (not an auto-import playlist)">Apple links (text)</button>
+            <button id="search-undo-remove" class="playlist-btn hidden" type="button">Undo removal</button>
+            <button id="playlist-youtube-btn" class="playlist-btn hidden" type="button" title="Play the filtered videos in YouTube's embedded playlist">Play YouTube Playlist</button>
           </div>
         </div>
       </div>
@@ -578,12 +749,33 @@
       </div>
       <div class="cell-body"><svg class="chart" id="chart-orig-artists"></svg></div>
     </div>
-<div class="cell draggable-cell is-expanded" id="panel-genres">
+    <div class="cell draggable-cell is-expanded" id="panel-movies">
       <div class="cell-header">
-        <span class="cell-title">Most Represented Genres</span>
+        <span class="cell-title">Popular Movies and TV</span>
         <button class="cell-toggle" type="button">Hide</button>
       </div>
-      <div class="cell-body"><svg class="chart" id="chart-genres"></svg></div>
+      <div class="cell-body"><svg class="chart" id="chart-movies"></svg></div>
+    </div>
+    <div class="cell draggable-cell is-expanded" id="panel-directors">
+      <div class="cell-header">
+        <span class="cell-title">Popular Directors &amp; Creators</span>
+        <button class="cell-toggle" type="button">Hide</button>
+      </div>
+      <div class="cell-body"><div id="directors-status" class="song-meta hidden" role="status"></div><svg class="chart" id="chart-directors"></svg></div>
+    </div>
+    <div class="cell draggable-cell is-expanded" id="panel-franchises">
+      <div class="cell-header">
+        <span class="cell-title">Popular Franchises &amp; Universes</span>
+        <button class="cell-toggle" type="button">Hide</button>
+      </div>
+      <div class="cell-body"><div id="franchises-status" class="song-meta hidden" role="status"></div><svg class="chart" id="chart-franchises"></svg></div>
+    </div>
+<div class="cell draggable-cell is-expanded" id="panel-years">
+      <div class="cell-header">
+        <span class="cell-title">Most Covered Original Years</span>
+        <button class="cell-toggle" type="button">Hide</button>
+      </div>
+      <div class="cell-body"><svg class="chart" id="chart-orig-years"></svg></div>
     </div>
 <div class="cell draggable-cell is-expanded" id="panel-albums">
       <div class="cell-header">
@@ -599,19 +791,26 @@
       </div>
       <div class="cell-body"><svg class="chart" id="chart-orig-decades"></svg></div>
     </div>
+    <div class="cell draggable-cell is-expanded" id="panel-movie-years">
+      <div class="cell-header">
+        <span class="cell-title">Popular Movie and TV Years</span>
+        <button class="cell-toggle" type="button">Hide</button>
+      </div>
+      <div class="cell-body"><svg class="chart" id="chart-movie-years"></svg></div>
+    </div>
+<div class="cell draggable-cell is-expanded" id="panel-genres">
+      <div class="cell-header">
+        <span class="cell-title">Popular Genres</span>
+        <button class="cell-toggle" type="button">Hide</button>
+      </div>
+      <div class="cell-body"><svg class="chart" id="chart-genres"></svg></div>
+    </div>
 <div class="cell draggable-cell is-expanded" id="panel-cover-artists">
       <div class="cell-header">
         <span class="cell-title">Most Frequent Cover Artists</span>
         <button class="cell-toggle" type="button">Hide</button>
       </div>
       <div class="cell-body"><svg class="chart" id="chart-cover-artists"></svg></div>
-    </div>
-<div class="cell draggable-cell is-expanded" id="panel-years">
-      <div class="cell-header">
-        <span class="cell-title">Most Covered Original Years</span>
-        <button class="cell-toggle" type="button">Hide</button>
-      </div>
-      <div class="cell-body"><svg class="chart" id="chart-orig-years"></svg></div>
     </div>
 <div class="cell draggable-cell is-expanded" id="panel-cover-years">
       <div class="cell-header">
@@ -627,6 +826,7 @@
   <div id="floating-player" class="floating-player hidden" aria-live="polite">
     <div class="floating-bar">
       <div class="floating-title" id="floating-title">Now Playing</div>
+      <button id="player-sound-btn" class="hidden" type="button" aria-pressed="false">Turn sound on</button>
       <button id="player-close-btn" type="button">Close</button>
     </div>
     <div style="padding:10px;">
@@ -640,26 +840,211 @@
 const APP_CONFIG = {
   countdownName: "WXPN 885 Greatest Cover Songs",
   dataFile: "data/2025_885_runtime.json",
+  mediaLinksFile: null,
+  storagePrefix: "greatest-cover-songs",
   rankMax: 885,
-  mode: "cover", // "cover" or "standard"
-  metrics: [
-    // Cover mode defaults
-    "orig_artists",
-    "cover_artists",
-    "orig_years",
-    "orig_decades",
-    "cover_years",
-    "orig_songs",
-    "genres"
-  ],
-  // Optional interactive chart-click filtering. If missing, defaults per mode.
-  interactiveFilters: null
+  mode: "cover",
+  metrics: ["orig_artists", "cover_artists", "orig_years", "orig_decades", "cover_years", "orig_songs", "genres"],
+  interactiveFilters: null,
+  pollIntervalMs: 0
 };
 
 const urlParams = new URLSearchParams(window.location.search);
 const DATA_ENDPOINT =
   urlParams.get("data_endpoint") ||
   (typeof APP_CONFIG !== "undefined" && APP_CONFIG && APP_CONFIG.dataFile);
+const MEDIA_LINKS_ENDPOINT =
+  urlParams.get("media_links_endpoint") ||
+  (typeof APP_CONFIG !== "undefined" && APP_CONFIG && APP_CONFIG.mediaLinksFile);
+
+const storagePrefix = APP_CONFIG.storagePrefix || "greatest-movie-songs";
+const CURRENT_RANK_STORAGE_KEY = storagePrefix + "-current-rank";
+const PENDING_UPDATE_STORAGE_KEY = storagePrefix + "-pending-update";
+const YOUTUBE_MUTED_STORAGE_KEY = storagePrefix + "-youtube-muted";
+
+async function fetchJson(url) {
+  const response = await fetch(url, { cache: "no-cache" });
+  if (!response.ok) throw new Error("HTTP " + response.status + " loading " + url);
+  return response.json();
+}
+
+async function fetchDashboardSources() {
+  const results = await Promise.all([
+    fetchJson(DATA_ENDPOINT),
+    MEDIA_LINKS_ENDPOINT ? fetchJson(MEDIA_LINKS_ENDPOINT) : Promise.resolve({})
+  ]);
+  if (!Array.isArray(results[0])) throw new Error("Countdown data must be a JSON array");
+  if (!results[1] || typeof results[1] !== "object" || Array.isArray(results[1])) {
+    throw new Error("media-links.json must be a JSON object");
+  }
+  return { rows: results[0], mediaLinks: results[1] };
+}
+
+// Load this independent sidecar once at startup; never from the live poller.
+async function loadProductionCredits() {
+  const bySong = new Map();
+  const franchisesBySong = new Map();
+  try {
+    const metadata = await fetchJson(APP_CONFIG.productionMetadataFile);
+    if (!metadata || !metadata.productions || typeof metadata.productions !== "object" || Array.isArray(metadata.productions)) throw new Error("Invalid production metadata");
+    for (const [productionKey, production] of Object.entries(metadata.productions)) {
+      if (!production || !Array.isArray(production.song_ids)) continue;
+      const names = values => Array.isArray(values) ? values.filter(v => typeof v === "string").map(v => cleanLabelText(v).trim()).filter(Boolean) : [];
+      const directors = names(production.directors);
+      const credits = directors.length ? directors : names(production.creators);
+      const groups = new Set([...names(production.franchises), ...names(production.universes)]);
+      for (const id of production.song_ids) {
+        if (id == null) continue;
+        const key = String(id);
+        if (!bySong.has(key)) bySong.set(key, new Set());
+        credits.forEach(name => bySong.get(key).add(name));
+        if (!franchisesBySong.has(key)) franchisesBySong.set(key, new Map());
+        const memberships = franchisesBySong.get(key);
+        for (const group of groups) {
+          if (!memberships.has(group)) memberships.set(group, new Set());
+          memberships.get(group).add(productionKey);
+        }
+      }
+    }
+  } catch (err) {
+    console.warn("Production metadata unavailable", err);
+    const status = document.getElementById("directors-status");
+    status.textContent = "Production metadata not available yet";
+    status.classList.remove("hidden");
+    document.getElementById("chart-directors").classList.add("hidden");
+  }
+  return { credits: bySong, franchises: franchisesBySong };
+}
+
+async function loadArtistAttribution() {
+  try {
+    const data = await fetchJson(APP_CONFIG.artistAttributionFile);
+    return data && typeof data === "object" ? data : {};
+  } catch (err) {
+    return {}; // Optional sidecar: retain original credits if unavailable.
+  }
+}
+
+function resolveArtistAttribution(row, attribution) {
+  function lookup(table, key) {
+    if (!table || !Object.prototype.hasOwnProperty.call(table, key)) return [];
+    const values = table[key];
+    return Array.isArray(values) ? Array.from(new Set(values.filter(v => typeof v === "string").map(v => cleanLabelText(v).trim()).filter(Boolean))) : [];
+  }
+  const override = lookup(attribution.song_overrides, String(row.id));
+  if (override.length) return override;
+  const mapped = lookup(attribution.artist_mappings, row.artist);
+  return mapped.length ? mapped : (row.artist ? [row.artist] : []);
+}
+
+function artistCategories(row) {
+  return row.artistAttribution || (row.artist ? [row.artist] : []);
+}
+
+function addMediaLinks(row, mediaLinks) {
+  const id = row && row.id != null ? String(row.id) : "";
+  const sidecar = mediaLinks && mediaLinks.tracks ? mediaLinks.tracks[id] : null;
+  if (!sidecar || typeof sidecar !== "object") return row;
+
+  const merged = Object.assign({}, row.media || {});
+  ["youtube", "spotify", "applemusic", "bandcamp"].forEach(function(provider) {
+    const additions = sidecar[provider];
+    if (!additions || typeof additions !== "object") return;
+    const current = Object.assign({}, merged[provider] || {});
+    Object.keys(additions).forEach(function(key) {
+      const value = additions[key];
+      if (value !== null && value !== undefined && value !== "") current[key] = value;
+    });
+    merged[provider] = current;
+  });
+  return Object.assign({}, row, { media: merged });
+}
+
+function snapshotFingerprint(rows, mediaLinks) {
+  const songs = rows.map(function(row) {
+    const extra = row.additional_data || {};
+    return [
+      String(row.id == null ? "" : row.id), Number(row.rank || 0), row.song || "", row.artist || "",
+      row.movie || extra.movie || "", row.movie_year || extra.movie_year || ""
+    ];
+  });
+  return JSON.stringify({ songs: songs, links: mediaLinks.tracks || {} });
+}
+
+function isWithinSurveyHours() {
+  const parts = new Intl.DateTimeFormat("en-US", {
+    timeZone: APP_CONFIG.surveyTimeZone,
+    hour: "numeric",
+    hourCycle: "h23"
+  }).formatToParts(new Date());
+  const hourPart = parts.find(part => part.type === "hour");
+  const hour = hourPart ? Number(hourPart.value) : -1;
+  return hour >= APP_CONFIG.surveyStartHour && hour < APP_CONFIG.surveyEndHour;
+}
+
+function showLiveUpdateNotice(message, offerReload) {
+  const notice = document.getElementById("live-update-notice");
+  const text = document.getElementById("live-update-message");
+  const button = document.getElementById("live-update-reload");
+  if (!notice || !text || !button) return;
+  text.textContent = message;
+  button.classList.toggle("hidden", !offerReload);
+  notice.classList.remove("hidden");
+  if (!offerReload) setTimeout(() => notice.classList.add("hidden"), 9000);
+}
+
+function findNewRows(previousRows, currentRows) {
+  const previousKeys = new Set(previousRows.map(row =>
+    row && row.id != null ? "id:" + String(row.id) : "rank:" + String(row && row.rank)
+  ));
+  return currentRows.filter(row => {
+    const key = row && row.id != null ? "id:" + String(row.id) : "rank:" + String(row && row.rank);
+    return !previousKeys.has(key);
+  }).sort((a, b) => Number(a.rank || 0) - Number(b.rank || 0));
+}
+
+function startLiveUpdatePolling(initialRows, initialLinks) {
+  if (!(APP_CONFIG.pollIntervalMs > 0)) return;
+  let previousRows = initialRows;
+  let previousLinks = initialLinks;
+  let previousFingerprint = snapshotFingerprint(previousRows, previousLinks);
+  const reloadButton = document.getElementById("live-update-reload");
+  if (reloadButton) reloadButton.addEventListener("click", function() {
+    const rank = frameRanks[currentFrameIndex];
+    try {
+      if (rank != null) sessionStorage.setItem(CURRENT_RANK_STORAGE_KEY, String(rank));
+      sessionStorage.setItem(PENDING_UPDATE_STORAGE_KEY, "Dashboard refreshed with the latest countdown data and media links.");
+    } catch (e) { /* session storage may be unavailable */ }
+    window.location.reload();
+  });
+
+  setInterval(async function() {
+    if (!isWithinSurveyHours()) return;
+    try {
+      const latest = await fetchDashboardSources();
+      const nextFingerprint = snapshotFingerprint(latest.rows, latest.mediaLinks);
+      if (nextFingerprint === previousFingerprint) return;
+
+      const newRows = findNewRows(previousRows, latest.rows);
+      const linksChanged = JSON.stringify(previousLinks.tracks || {}) !== JSON.stringify(latest.mediaLinks.tracks || {});
+      if (newRows.length) {
+        const shown = newRows.slice(0, 3).map(row => "#" + row.rank + " " + (row.song || "") + " — " + (row.artist || ""));
+        const extraCount = newRows.length > shown.length ? " (and " + (newRows.length - shown.length) + " more)" : "";
+        showLiveUpdateNotice("New countdown song(s): " + shown.join("; ") + extraCount, true);
+      } else if (linksChanged) {
+        showLiveUpdateNotice("Updated media links are available.", true);
+      } else {
+        showLiveUpdateNotice("Countdown details have changed.", true);
+      }
+
+      previousRows = latest.rows;
+      previousLinks = latest.mediaLinks;
+      previousFingerprint = nextFingerprint;
+    } catch (error) {
+      console.warn("Live update check failed:", error);
+    }
+  }, APP_CONFIG.pollIntervalMs);
+}
 
 /* ===================== Constants ===================== */
 /* Option D thresholds */
@@ -758,7 +1143,11 @@ const PANEL = {
   decades: document.getElementById("panel-decades"),
   coverArtists: document.getElementById("panel-cover-artists"),
   years: document.getElementById("panel-years"),
-  coverYears: document.getElementById("panel-cover-years")
+  coverYears: document.getElementById("panel-cover-years"),
+  movies: document.getElementById("panel-movies"),
+  movieYears: document.getElementById("panel-movie-years"),
+  directors: document.getElementById("panel-directors"),
+  franchises: document.getElementById("panel-franchises")
 };
 
 /* ===================== Helpers ===================== */
@@ -803,6 +1192,11 @@ function cleanLabelText(s) {
 
 function labelDefault(cat) { return cleanLabelText(cat); }
 
+function formatProductionTitle(title, year) {
+  const suffix = year ? " (" + year + ")" : "";
+  return suffix && !title.trimEnd().endsWith(suffix) ? title + suffix : title;
+}
+
 /* ===================== ModeSpec ===================== */
 function getModeSpec(cfg) {
   const mode = (cfg && cfg.mode) ? cfg.mode : "cover";
@@ -812,7 +1206,9 @@ function getModeSpec(cfg) {
   if (!interactiveFilters) {
     interactiveFilters = (mode === "standard")
       ? { enabled: true, filterableCharts: ["genres","artists","years"] }
-      : { enabled: true, filterableCharts: ["genres","origArtists","coverArtists","origYears"] };
+      : (mode === "screen"
+        ? { enabled: true, filterableCharts: ["genres","artists","movies","movieYears","directors","franchises"] }
+        : { enabled: true, filterableCharts: ["genres","origArtists","coverArtists","origYears"] });
   }
 
   const filterTitleTemplates = {
@@ -821,7 +1217,11 @@ function getModeSpec(cfg) {
     coverArtist: (v) => 'Songs by "' + v + '"',
     origYear: (v) => "Songs with original year " + v,
     artist: (v) => 'Songs of "' + v + '"',
-    year: (v) => "Songs with original year " + v
+    year: (v) => "Songs with original year " + v,
+    movie: (v) => 'Songs featured in "' + v + '"',
+    movieYear: (v) => "Songs featured in screen year " + v,
+    director: (v) => "Songs from productions by " + v,
+    franchise: (v) => "Songs from " + v
   };
 
   const panelMapCover = {
@@ -833,7 +1233,11 @@ function getModeSpec(cfg) {
     decades: { show: true, title: "Most Covered Original Decades" },
     coverArtists: { show: true, title: "Most Frequent Cover Artists" },
     years: { show: true, title: "Most Covered Original Years" },
-    coverYears: { show: true, title: "Most Frequent Cover Years" }
+    coverYears: { show: true, title: "Most Frequent Cover Years" },
+    movies: { show: false, title: "" },
+    movieYears: { show: false, title: "" },
+    directors: { show: false, title: "" },
+    franchises: { show: false, title: "" }
   };
 
   const panelMapStandard = {
@@ -845,10 +1249,32 @@ function getModeSpec(cfg) {
     decades: { show: true, title: "Most Frequent Decades" },
     years: { show: true, title: "Most Frequent Years" },
     coverArtists: { show: false, title: "" },
-    coverYears: { show: false, title: "" }
+    coverYears: { show: false, title: "" },
+    movies: { show: false, title: "" },
+    movieYears: { show: false, title: "" },
+    directors: { show: false, title: "" },
+    franchises: { show: false, title: "" }
   };
 
-  const panelMap = (mode === "standard") ? panelMapStandard : panelMapCover;
+  const panelMapScreen = {
+    current: { show: true, title: "Current Song" },
+    results: { show: true, title: "Last 10 Songs" },
+    artists: { show: true, title: "Popular Artists" },
+    genres: { show: true, title: "Popular Genres" },
+    albums: { show: false, title: "" },
+    decades: { show: true, title: "Song Release Decades" },
+    coverArtists: { show: false, title: "" },
+    years: { show: false, title: "Song Release Years" },
+    coverYears: { show: false, title: "" },
+    movies: { show: true, title: "Popular Movies and TV" },
+    movieYears: { show: true, title: "Popular Movie and TV Years" },
+    directors: { show: true, title: "Popular Directors & Creators" },
+    franchises: { show: true, title: "Popular Franchises & Universes" }
+  };
+
+  const panelMap = mode === "screen"
+    ? panelMapScreen
+    : (mode === "standard" ? panelMapStandard : panelMapCover);
 
 
   // If cfg.metrics is provided, hide standard-mode panels that are not enabled.
@@ -867,9 +1293,9 @@ function getModeSpec(cfg) {
     });
   }
 
-  const songListColumns = (mode === "standard")
-    ? ["Rank","Song","Artist"]
-    : ["Rank","Song","Artist","Original"];
+  const songListColumns = mode === "screen"
+    ? ["Rank","Song","Artist","Movie / TV"]
+    : (mode === "standard" ? ["Rank","Song","Artist"] : ["Rank","Song","Artist","Original"]);
 
   const metricsCover = [
     {
@@ -941,7 +1367,7 @@ function getModeSpec(cfg) {
     {
       id: "artists",
       svgId: "chart-orig-artists",
-      categoryFn: (row) => (row.artist ? [row.artist] : []),
+      categoryFn: artistCategories,
       minFinal: MIN_COUNT_ORIG_ARTIST,
       topN: TOP_N_ARTISTS,
       labelFn: labelDefault,
@@ -985,6 +1411,45 @@ function getModeSpec(cfg) {
     }
   ];
 
+  const metricsScreen = metricsStandard.filter(m => m.id !== "albums").concat([
+    {
+      id: "movies",
+      svgId: "chart-movies",
+      categoryFn: (row) => (row.movie ? [row.movie] : []),
+      minFinal: MIN_COUNT_ALBUM,
+      topN: TOP_N_ARTISTS,
+      labelFn: labelDefault,
+      fullLabelFn: null
+    },
+    {
+      id: "directors",
+      svgId: "chart-directors",
+      categoryFn: (row) => row.productionCredits || [],
+      minFinal: MIN_COUNT_ORIG_ARTIST,
+      topN: TOP_N_ARTISTS,
+      labelFn: labelDefault,
+      fullLabelFn: null
+    },
+    {
+      id: "franchises",
+      svgId: "chart-franchises",
+      categoryFn: (row) => Array.from((row.franchiseMemberships || new Map()).keys()),
+      minFinal: 2,
+      topN: TOP_N_ARTISTS,
+      labelFn: labelDefault,
+      fullLabelFn: null
+    },
+    {
+      id: "movieYears",
+      svgId: "chart-movie-years",
+      categoryFn: (row) => (row.movieYear_parsed ? [String(row.movieYear_parsed)] : []),
+      minFinal: MIN_COUNT_ORIG_YEAR,
+      topN: TOP_N_YEARS,
+      labelFn: labelDefault,
+      fullLabelFn: null
+    }
+  ]);
+
   const want = (cfg && Array.isArray(cfg.metrics) && cfg.metrics.length) ? new Set(cfg.metrics) : null;
   function allowedByConfig(id) {
     if (!want) return true;
@@ -993,7 +1458,9 @@ function getModeSpec(cfg) {
   }
   function filterMetrics(list) { return list.filter(m => allowedByConfig(m.id)); }
 
-  const metrics = (mode === "standard") ? filterMetrics(metricsStandard) : filterMetrics(metricsCover);
+  const metrics = mode === "screen"
+    ? filterMetrics(metricsScreen)
+    : (mode === "standard" ? filterMetrics(metricsStandard) : filterMetrics(metricsCover));
 
   return {
     mode,
@@ -1010,8 +1477,8 @@ function setDashboardTitle() {
   const h = document.getElementById("dashboard-title");
   if (!h) return;
   const name = (APP_CONFIG && APP_CONFIG.countdownName) ? APP_CONFIG.countdownName : "Countdown";
-  h.textContent = name + " – Countdown Dashboard";
-  document.title = name + " – Countdown Dashboard";
+  h.textContent = name;
+  document.title = name;
 }
 
 function setPanelTitle(panelEl, title) {
@@ -1057,6 +1524,13 @@ function applyModeSpec(spec) {
   showPanel("coverArtists", PANEL.coverArtists);
   showPanel("years", PANEL.years);
   showPanel("coverYears", PANEL.coverYears);
+  showPanel("movies", PANEL.movies);
+  showPanel("movieYears", PANEL.movieYears);
+  showPanel("directors", PANEL.directors);
+  showPanel("franchises", PANEL.franchises);
+
+  if (typeof refreshPanelPicker === "function") refreshPanelPicker();
+  if (typeof applyPanelHash === "function") applyPanelHash();
 
   renderSongListTableHeader(spec.songListColumns || ["Rank","Song","Artist","Original"]);
 }
@@ -1100,6 +1574,11 @@ function normalizeRow(row) {
   r.coverYear = normalizeTextField(r.coverYear);
   r.genre = normalizeTextField(r.genre);
 
+  const extra = (r.additional_data && typeof r.additional_data === "object") ? r.additional_data : {};
+  r.movie = normalizeTextField(r.movie || extra.movie || "");
+  r.movie_year = normalizeTextField(r.movie_year || extra.movie_year || "");
+  r.other = normalizeTextField(r.other || extra.other || "");
+
   r.rank = (r.rank != null) ? Number(r.rank) : null;
 
   if (!r.albumArt) r.albumArt = r.albumArtUrl || r.album_art || r.album_image || "";
@@ -1115,6 +1594,7 @@ function normalizeRow(row) {
 
   r.coverYear_parsed = parseYearFromString(r.coverYear != null ? r.coverYear : (r.releaseDate != null ? r.releaseDate : r.year));
   r.originalDecade = computeDecade(r.originalYear_parsed);
+  r.movieYear_parsed = parseYearFromString(r.movie_year);
 
   const song = r.song || null;
   const oa = r.originalArtist || null;
@@ -1123,9 +1603,54 @@ function normalizeRow(row) {
   return r;
 }
 
+/* ===================== Universal countdown search ===================== */
+function normalizeSearchText(value) {
+  return cleanLabelText(value == null ? "" : String(value)).normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[’‘]/g, "'").replace(/[^\p{L}\p{N}]+/gu, " ").trim();
+}
+
+function songSearchFields(row) {
+  return [
+    row.song, row.artist, row.originalArtist, row.album,
+    row.movie, row.other, row.movie_year, row.movieYear_parsed,
+    row.releaseDate, row.year_parsed, row.originalYear_parsed, row.coverYear_parsed,
+    row.decade_parsed, row.originalDecade, row.rank,
+    ...artistCategories(row), ...(row.genre_list || []), ...(row.productionCredits || []),
+    ...Array.from((row.franchiseMemberships || new Map()).keys())
+  ].filter(v => v != null).map(normalizeSearchText).filter(Boolean);
+}
+
+function parseSongSearch(query) {
+  const terms = [];
+  // An unfinished quote is treated as a phrase while the user types.
+  for (const match of String(query || "").replace(/[“”]/g, '"').matchAll(/"([^"]*)"?|[^"\s]+/g)) {
+    if (match[1] !== undefined) {
+      const phrase = normalizeSearchText(match[1]);
+      if (phrase) terms.push({ text: phrase, phrase: true });
+    } else {
+      for (const word of normalizeSearchText(match[0]).split(/\s+/).filter(Boolean)) {
+        terms.push({ text: word, phrase: false });
+      }
+    }
+  }
+  return terms;
+}
+
+function searchTermMatches(fields, term) {
+  return fields.some(field => term.phrase
+    ? (" " + field + " ").includes(" " + term.text + " ")
+    : field.includes(term.text));
+}
+
+function matchesSongSearch(row, query) {
+  const terms = parseSongSearch(query);
+  const fields = row.searchFields || songSearchFields(row);
+  return terms.length > 0 && terms.every(term => searchTermMatches(fields, term));
+}
+
 /* ===================== FilterState module ===================== */
 const filterState = (function(){
   let activeFilter = null;
+  const removedRanks = [];
   let initialTitle = null;
   let currentRankForList = null;
 
@@ -1153,7 +1678,7 @@ const filterState = (function(){
   }
 
   function allowedNow() {
-    return effectiveColumns() >= 3;
+    return effectiveColumns() >= 2;
   }
 
   function enabled(spec) {
@@ -1174,12 +1699,17 @@ const filterState = (function(){
     if (metricId === "origYears") return "origYear";
     if (metricId === "artists") return "artist";
     if (metricId === "years") return "year";
+    if (metricId === "movies") return "movie";
+    if (metricId === "movieYears") return "movieYear";
+    if (metricId === "directors") return "director";
+    if (metricId === "franchises") return "franchise";
     return null;
   }
 
   function titleFor(spec, filter) {
     ensureInitialTitle();
     if (!filter) return initialTitle;
+    if (filter.type === "search") return "Search Results (" + getFilteredRows(sortedSongs).length + ")";
     const fn = spec && spec.filterTitleTemplates ? spec.filterTitleTemplates[filter.type] : null;
     const v = String(filter.value || "");
     return fn ? fn(v) : initialTitle;
@@ -1214,6 +1744,7 @@ const filterState = (function(){
   function matches(row, filter) {
     if (!row || !filter) return false;
     const v = String(filter.value || "");
+    if (filter.type === "search") return matchesSongSearch(row, v);
     if (filter.type === "genre") {
       const gl = row.genre_list || [];
       for (let i=0; i<gl.length; i++) if (String(gl[i]) === v) return true;
@@ -1225,16 +1756,26 @@ const filterState = (function(){
       const y = row.originalYear_parsed != null ? String(row.originalYear_parsed) : "";
       return y === v;
     }
-    if (filter.type === "artist") return String(row.artist || "") === v;
+    if (filter.type === "artist") return artistCategories(row).includes(v);
     if (filter.type === "year") {
       const y2 = row.year_parsed != null ? String(row.year_parsed) : "";
       return y2 === v;
+    }
+    if (filter.type === "movie") return String(row.movie || "") === v;
+    if (filter.type === "director") return (row.productionCredits || []).includes(v);
+    if (filter.type === "franchise") return !!row.franchiseMemberships && row.franchiseMemberships.has(v);
+    if (filter.type === "movieYear") {
+      const y3 = row.movieYear_parsed != null ? String(row.movieYear_parsed) : "";
+      return y3 === v;
     }
     return false;
   }
 
   function clear(spec, renderFn) {
+    removedRanks.length = 0;
     activeFilter = null;
+    const search = document.getElementById("results-search");
+    if (search) { search.value = ""; search.classList.remove("search-active"); }
     dispatchChange();
     setTitle(titleFor(spec, null));
     showClear(false);
@@ -1246,10 +1787,20 @@ const filterState = (function(){
   function apply(spec, type, value, renderFn) {
     if (!type) return;
     if (!enabled(spec)) return;
-    if (!allowedNow()) return;
+    if (type !== "search" && !allowedNow()) return;
+    const search = document.getElementById("results-search");
+    if (search) {
+      if (type !== "search") search.value = "";
+      search.classList.toggle("search-active", type === "search");
+    }
+    if (type === "search") {
+      const list = document.querySelector("#panel-results .recent-songs");
+      if (list) list.scrollTop = 0;
+    }
+    if (activeFilter?.type !== type || activeFilter.value !== value) removedRanks.length = 0;
     activeFilter = { type, value };
-    dispatchChange();
     setTitle(titleFor(spec, activeFilter));
+    dispatchChange();
     showClear(true);
     updateHint(spec);
     if (typeof renderFn === "function") renderFn(currentRankForList);
@@ -1261,10 +1812,13 @@ const filterState = (function(){
 
   function getFilteredRows(rows) {
     if (!activeFilter || !Array.isArray(rows)) return [];
+    if (activeFilter.type === "franchise") {
+      return franchiseResults(rows, activeFilter.value, currentRankForList);
+    }
     const out = [];
     for (let i=0; i<rows.length; i++) {
       const row = rows[i];
-      if (matches(row, activeFilter)) out.push(row);
+      if (matches(row, activeFilter) && !removedRanks.includes(Number(row.rank))) out.push(row);
     }
     return out;
   }
@@ -1272,6 +1826,37 @@ const filterState = (function(){
   function init(spec, renderFn) {
     ensureInitialTitle();
     updateHint(spec);
+
+    const search = document.getElementById("results-search");
+    if (search) {
+      search.addEventListener("input", function() {
+        const query = search.value.trim();
+        if (query) apply(spec, "search", query, renderFn);
+        else if (activeFilter && activeFilter.type === "search") clear(spec, renderFn);
+      });
+    }
+    function refreshEditedResults() {
+      setTitle(titleFor(spec, activeFilter));
+      renderFn(currentRankForList);
+      dispatchChange();
+    }
+
+    const undo = document.getElementById("search-undo-remove");
+    undo.addEventListener("click", function() {
+      const rank = removedRanks.pop();
+      refreshEditedResults();
+      const restored = resultsBody.querySelector('[data-remove-result="' + rank + '"]');
+      restored?.focus();
+    });
+    resultsBody.addEventListener("click", function(event) {
+      const remove = event.target.closest("[data-remove-result]");
+      if (!remove || activeFilter?.type !== "search") return;
+      event.stopImmediatePropagation();
+      const rank = Number(remove.dataset.removeResult);
+      removedRanks.push(rank);
+      refreshEditedResults();
+      undo.focus();
+    });
 
     const clearBtn = document.getElementById("filter-clear-btn");
     if (clearBtn) {
@@ -1288,7 +1873,7 @@ const filterState = (function(){
     window.addEventListener("resize", function(){ updateHint(spec); });
   }
 
-  return { enabled, allowedNow, isChartFilterable, metricIdToType, matches, apply, clear, init, setCurrentRank, getActive, getFilteredRows, updateHint };
+  return { enabled, allowedNow, isChartFilterable, metricIdToType, matches, apply, clear, init, setCurrentRank, getActive, getFilteredRows, updateHint, hasRemovals: () => removedRanks.length > 0 };
 })()
 
 /* ===================== Playlist Export (filtered results) ===================== */
@@ -1361,6 +1946,8 @@ const playlistExport = (function(){
     const b2 = document.getElementById("playlist-apple-btn");
     if (b1) b1.classList.toggle("hidden", !visible);
     if (b2) b2.classList.toggle("hidden", !visible);
+    const b3 = document.getElementById("playlist-youtube-btn");
+    if (b3) b3.classList.toggle("hidden", !visible);
   }
 
   function updateButtons() {
@@ -1373,16 +1960,30 @@ const playlistExport = (function(){
     const rows = visible ? activeRows() : [];
     const hasSpotify = rows.some(r => r && r.media && r.media.spotify && (r.media.spotify.url || r.media.spotify.id));
     const hasApple = rows.some(r => r && r.media && r.media.applemusic && r.media.applemusic.url);
+    const hasYouTube = rows.some(r => getYouTubeVideoId(r && r.media && r.media.youtube));
 
     const b1 = document.getElementById("playlist-spotify-btn");
     const b2 = document.getElementById("playlist-apple-btn");
     if (b1) { b1.disabled = !hasSpotify; b1.title = hasSpotify ? "Download an M3U playlist using Spotify track links" : "Spotify links not available for these songs"; }
     if (b2) { b2.disabled = !hasApple; b2.title = hasApple ? "Download a text file of Apple Music links (not an auto-import playlist)" : "Apple Music links not available for these songs"; }
+    const b3 = document.getElementById("playlist-youtube-btn");
+    if (b3) { b3.disabled = !hasYouTube; b3.title = hasYouTube ? "Play the filtered videos in YouTube's embedded playlist" : "No YouTube videos available for these songs"; }
   }
 
   function init() {
     const spotifyBtn = document.getElementById("playlist-spotify-btn");
     const appleBtn = document.getElementById("playlist-apple-btn");
+    const youtubeBtn = document.getElementById("playlist-youtube-btn");
+
+    if (youtubeBtn) {
+      youtubeBtn.addEventListener("click", function(ev) {
+        ev.stopPropagation();
+        if (youtubeBtn.disabled || !window.Race2Player) return;
+        const rows = activeRows().slice().sort((a, b) => Number(a.rank) - Number(b.rank));
+        const ids = Array.from(new Set(rows.map(row => getYouTubeVideoId(row && row.media && row.media.youtube)).filter(Boolean)));
+        if (ids.length) window.Race2Player.playYouTubePlaylist(ids, document.getElementById("results-title").textContent);
+      });
+    }
 
     if (spotifyBtn) {
       spotifyBtn.addEventListener("click", function(ev){
@@ -1420,32 +2021,306 @@ const playlistExport = (function(){
 ;
 
 /* ===================== Player (on-demand, floating) ===================== */
+function parseYouTubeUrl(candidate) {
+  try {
+    var url = new URL(candidate);
+    var host = url.hostname.toLowerCase();
+    var id = "";
+    if (host === "youtu.be") id = url.pathname.split("/").filter(Boolean)[0] || "";
+    else if (host === "youtube.com" || host.endsWith(".youtube.com")) {
+      id = url.pathname.indexOf("/embed/") === 0
+        ? url.pathname.split("/")[2] || ""
+        : url.searchParams.get("v") || "";
+    }
+    return /^[A-Za-z0-9_-]{11}$/.test(id) ? { id: id, url: url } : null;
+  } catch (err) { return null; }
+}
+
+function getYouTubeVideoId(youtube) {
+  if (!youtube || typeof youtube !== "object") return "";
+  var id = String(youtube.video_id || "").trim();
+  if (/^[A-Za-z0-9_-]{11}$/.test(id)) return id;
+  var parsed = parseYouTubeUrl(youtube.url) || parseYouTubeUrl(youtube.embed_src);
+  return parsed ? parsed.id : "";
+}
+
+function getYouTubeStartSeconds(youtube, videoId) {
+  if (!youtube || !videoId) return 0;
+  var candidates = [youtube.url, youtube.embed_src];
+  for (var i = 0; i < candidates.length; i++) {
+    var parsed = parseYouTubeUrl(candidates[i]);
+    if (!parsed || parsed.id !== videoId) continue;
+    var query = parsed.url.searchParams;
+    var raw = query.get("t") || query.get("start") || new URLSearchParams(parsed.url.hash.slice(1)).get("t") || "";
+    var seconds;
+    if (/^\d+$/.test(raw)) seconds = Number(raw);
+    else {
+      var parts = raw.match(/^(?:(\d+)h)?(?:(\d+)m)?(?:(\d+)s)?$/i);
+      if (!parts || !raw) continue;
+      seconds = Number(parts[1] || 0) * 3600 + Number(parts[2] || 0) * 60 + Number(parts[3] || 0);
+    }
+    if (Number.isSafeInteger(seconds) && seconds >= 0) return seconds;
+  }
+  return 0;
+}
+
+function getYouTubeSearchUrl(youtube, row) {
+  var supplied = youtube && typeof youtube.search_url === "string" ? youtube.search_url : "";
+  try {
+    var url = new URL(supplied);
+    if (url.protocol === "https:" && (url.hostname === "youtube.com" || url.hostname.endsWith(".youtube.com")) && url.pathname === "/results") {
+      return url.href;
+    }
+  } catch (err) { /* Build a search URL from the song details below. */ }
+
+  var parts = [row && row.artist, row && row.song, row && (row.movie || row.show)]
+    .filter(function(value) { return value != null && String(value).trim(); });
+  return "https://www.youtube.com/results?search_query=" + encodeURIComponent(parts.join(" "));
+}
+
 (function () {
   if (window.Race2Player) return;
 
-  var state = { open: false, lastSong: null };
+  var state = { open: false, lastSong: null, youtubePlayer: null, youtubeMuted: true, youtubeMutePoll: null, youtubeRequestId: 0 };
+  var youtubeApiPromise = null;
 
-  function pickProvider(media) {
+  function getSavedYouTubeMuted() {
+    try {
+      var saved = localStorage.getItem(YOUTUBE_MUTED_STORAGE_KEY);
+      return saved == null ? true : saved !== "false";
+    } catch (err) { return true; }
+  }
+
+  function saveYouTubeMuted(muted) {
+    state.youtubeMuted = !!muted;
+    try { localStorage.setItem(YOUTUBE_MUTED_STORAGE_KEY, state.youtubeMuted ? "true" : "false"); }
+    catch (err) { /* Storage may be unavailable; the current player still works. */ }
+    updateYouTubeSoundButton();
+  }
+
+  function updateYouTubeSoundButton() {
+    var button = document.getElementById("player-sound-btn");
+    if (!button) return;
+    button.textContent = state.youtubeMuted ? "Turn sound on" : "Mute sound";
+    button.setAttribute("aria-pressed", state.youtubeMuted ? "false" : "true");
+  }
+
+  function ensureYouTubeApi() {
+    if (window.YT && window.YT.Player) return Promise.resolve();
+    if (youtubeApiPromise) return youtubeApiPromise;
+    youtubeApiPromise = new Promise(function(resolve, reject) {
+      var previousCallback = window.onYouTubeIframeAPIReady;
+      window.onYouTubeIframeAPIReady = function() {
+        if (typeof previousCallback === "function") {
+          try { previousCallback(); } catch (err) { /* Preserve the player callback. */ }
+        }
+        resolve();
+      };
+      var script = document.createElement("script");
+      script.src = "https://www.youtube.com/iframe_api";
+      script.async = true;
+      script.onerror = function() {
+        youtubeApiPromise = null;
+        reject(new Error("Could not load the YouTube player API"));
+      };
+      document.head.appendChild(script);
+    });
+    return youtubeApiPromise;
+  }
+
+  function stopYouTubeMutePolling() {
+    if (state.youtubeMutePoll != null) window.clearInterval(state.youtubeMutePoll);
+    state.youtubeMutePoll = null;
+  }
+
+  function disposeYouTubePlayer() {
+    stopYouTubeMutePolling();
+    state.youtubeRequestId++;
+    if (state.youtubePlayer && typeof state.youtubePlayer.destroy === "function") {
+      try { state.youtubePlayer.destroy(); } catch (err) { /* The player may already be gone. */ }
+    }
+    state.youtubePlayer = null;
+    var soundButton = document.getElementById("player-sound-btn");
+    if (soundButton) {
+      soundButton.classList.add("hidden");
+      soundButton.disabled = true;
+    }
+  }
+
+  function showYouTubeMessage(message) {
+    var el = document.getElementById("youtube-player-message");
+    if (!el) return;
+    el.textContent = message || "";
+    el.classList.toggle("hidden", !message);
+  }
+
+  function startYouTubeMutePolling(player) {
+    stopYouTubeMutePolling();
+    state.youtubeMutePoll = window.setInterval(function() {
+      if (state.youtubePlayer !== player || !state.open || typeof player.isMuted !== "function") return;
+      try {
+        var actualMuted = player.isMuted();
+        if (actualMuted !== state.youtubeMuted) saveYouTubeMuted(actualMuted);
+      } catch (err) { /* Ignore transient cross-frame player errors. */ }
+    }, 750);
+  }
+
+  function createYouTubePoster(provider) {
+    var image = document.createElement("img");
+    image.src = "https://i.ytimg.com/vi/" + encodeURIComponent(provider.video_id) + "/hqdefault.jpg";
+    image.alt = "YouTube video thumbnail";
+    image.className = "youtube-loading-poster";
+    image.referrerPolicy = "no-referrer";
+    image.onerror = function() {
+      if (image.src.indexOf("mqdefault.jpg") === -1) {
+        image.src = "https://i.ytimg.com/vi/" + encodeURIComponent(provider.video_id) + "/mqdefault.jpg";
+      } else {
+        image.classList.add("hidden");
+      }
+    };
+
+    return image;
+  }
+
+  function createYouTubePlayer(provider, embedEl) {
+    var requestId = ++state.youtubeRequestId;
+    state.youtubeMuted = getSavedYouTubeMuted();
+    embedEl.innerHTML = '<div class="youtube-player-shell"><div id="youtube-player-target"></div></div><div class="youtube-ad-note">YouTube may show ads.</div><div id="youtube-player-message" class="youtube-player-message hidden" role="status" aria-live="polite"></div>';
+    var playerShell = embedEl.querySelector(".youtube-player-shell");
+    var poster = createYouTubePoster(provider);
+    playerShell.appendChild(poster);
+    var soundButton = document.getElementById("player-sound-btn");
+    if (soundButton) {
+      soundButton.classList.remove("hidden");
+      soundButton.disabled = true;
+      updateYouTubeSoundButton();
+    }
+    showYouTubeMessage("");
+    ensureYouTubeApi().then(function() {
+      if (requestId !== state.youtubeRequestId || !state.open || !embedEl.isConnected) return;
+      var player = new window.YT.Player("youtube-player-target", {
+        width: "100%",
+        height: provider.height || 220,
+        videoId: provider.video_id,
+        playerVars: { autoplay: 0, controls: 1, playsinline: 1, rel: 0, start: provider.start_seconds || 0 },
+        events: {
+          onReady: function(event) {
+            if (requestId !== state.youtubeRequestId || !state.open) return;
+            state.youtubePlayer = event.target;
+            state.youtubeMuted = getSavedYouTubeMuted();
+            if (state.youtubeMuted) event.target.mute();
+            else event.target.unMute();
+            if (poster.parentNode) poster.parentNode.removeChild(poster);
+            updateYouTubeSoundButton();
+            if (soundButton) soundButton.disabled = false;
+            startYouTubeMutePolling(event.target);
+            showYouTubeMessage("");
+            if (provider.playlist_ids) {
+              try {
+                event.target.loadPlaylist(provider.playlist_ids, 0, 0);
+              } catch (err) {
+                showYouTubeMessage("Could not start the playlist. Try the YouTube player controls.");
+              }
+            } else {
+              event.target.playVideo();
+            }
+          },
+          onAutoplayBlocked: function() {
+            if (requestId === state.youtubeRequestId && state.open) {
+              showYouTubeMessage("Playback was blocked. Press Play in the YouTube video.");
+            }
+          },
+          onError: function() {
+            if (requestId === state.youtubeRequestId && state.open) {
+              showYouTubeMessage(provider.playlist_ids ? "This video could not play here. Try Next in the YouTube player." : "This video could not play here. Try Open in YouTube below.");
+            }
+          },
+          onStateChange: function(event) {
+            if (requestId !== state.youtubeRequestId || !state.open || !provider.playlist_ids || event.data !== 1) return;
+            showYouTubeMessage("");
+            const list = event.target.getPlaylist();
+            const index = event.target.getPlaylistIndex();
+            const id = list && list[index];
+            const link = document.getElementById("youtube-playlist-current-link");
+            if (link && /^[A-Za-z0-9_-]{11}$/.test(id || "")) link.href = "https://www.youtube.com/watch?v=" + id;
+          }
+        }
+      });
+      state.youtubePlayer = player;
+    }).catch(function() {
+      if (requestId === state.youtubeRequestId && state.open) {
+        showYouTubeMessage("YouTube could not load. Try Open in YouTube below.");
+        if (soundButton) soundButton.classList.add("hidden");
+      }
+    });
+  }
+
+  function toggleYouTubeSound() {
+    var player = state.youtubePlayer;
+    if (!player) return;
+    var muted = true;
+    try { muted = player.isMuted(); } catch (err) { muted = state.youtubeMuted; }
+    if (muted) {
+      player.unMute();
+      saveYouTubeMuted(false);
+    } else {
+      player.mute();
+      saveYouTubeMuted(true);
+    }
+  }
+
+  function providerForKey(media, key) {
     if (!media) return null;
 
-    var bc = media.bandcamp;
-    if (bc && bc.embed_src) return { key: "bandcamp", embed_src: bc.embed_src, height: 120 };
+    if (key === "youtube") {
+      var videoId = getYouTubeVideoId(media.youtube);
+      return videoId ? {
+        key: "youtube",
+        video_id: videoId,
+        start_seconds: getYouTubeStartSeconds(media.youtube, videoId),
+        embed_src: "https://www.youtube.com/embed/" + videoId + "?controls=1&playsinline=1&rel=0",
+        height: 220
+      } : null;
+    }
 
-    var sp = media.spotify;
-    if (sp && sp.embed_src) return { key: "spotify", embed_src: sp.embed_src, height: 152 };
-
-    var dz = media.deezer;
-    if (dz && dz.embed_src) return { key: "deezer", embed_src: dz.embed_src, height: 200 };
-
-    var am = media.applemusic || media.appleMusic || media.apple;
-    if (am) {
-      if (am.previewUrl) return { key: "applemusic", audio_src: am.previewUrl, height: 60 };
-      var u = am.url || am.trackViewUrl;
-      if (u && typeof u === "string" && u.indexOf("music.apple.com") !== -1) {
-        var embedUrl = u.replace("https://music.apple.com", "https://embed.music.apple.com")
-                        .replace("http://music.apple.com", "https://embed.music.apple.com");
-        return { key: "applemusic", embed_src: embedUrl, height: 175 };
+    if (key === "spotify") {
+      var sp = media.spotify;
+      if (!sp) return null;
+      var spotifyEmbed = sp.embed_src || "";
+      if (!spotifyEmbed && sp.id && /^[A-Za-z0-9]+$/.test(String(sp.id))) {
+        spotifyEmbed = "https://open.spotify.com/embed/track/" + encodeURIComponent(sp.id);
       }
+      if (!spotifyEmbed && sp.url) {
+        var spotifyMatch = String(sp.url).match(/^https:\/\/open\.spotify\.com\/track\/([A-Za-z0-9]+)/);
+        if (spotifyMatch) spotifyEmbed = "https://open.spotify.com/embed/track/" + spotifyMatch[1];
+      }
+      return spotifyEmbed ? { key: "spotify", embed_src: spotifyEmbed, height: 152 } : null;
+    }
+
+    if (key === "applemusic") {
+      var am = media.applemusic || media.appleMusic || media.apple;
+      if (!am) return null;
+      var appleUrl = am.url || am.trackViewUrl;
+      if (appleUrl && typeof appleUrl === "string" && appleUrl.indexOf("music.apple.com") !== -1) {
+        var appleEmbed = appleUrl.replace("https://music.apple.com", "https://embed.music.apple.com")
+                                 .replace("http://music.apple.com", "https://embed.music.apple.com");
+        return { key: "applemusic", embed_src: appleEmbed, height: 175 };
+      }
+      if (am.previewUrl) return { key: "applemusic", audio_src: am.previewUrl, height: 60 };
+      return null;
+    }
+
+    if (key === "bandcamp" && media.bandcamp && media.bandcamp.embed_src) {
+      return { key: "bandcamp", embed_src: media.bandcamp.embed_src, height: 120 };
+    }
+    return null;
+  }
+
+  function pickProvider(media, preferredKey) {
+    var order = preferredKey ? [preferredKey] : ["youtube", "bandcamp", "spotify", "applemusic"];
+    for (var i = 0; i < order.length; i++) {
+      var provider = providerForKey(media, order[i]);
+      if (provider) return provider;
     }
     return null;
   }
@@ -1473,17 +2348,19 @@ const playlistExport = (function(){
     } else {
       playBtn.classList.add("hidden");
       msg.classList.remove("hidden");
-      msg.textContent = "No preview available";
+      msg.textContent = "Preview not available yet";
     }
   }
 
-  function renderFloating(row) {
+  function renderFloating(row, provider) {
     var embedEl = document.getElementById("floating-player-embed");
     var linksEl = document.getElementById("floating-player-links");
     if (!embedEl || !linksEl) return;
 
-    var provider = pickProvider(row && row.media);
-    if (provider && provider.audio_src) {
+    disposeYouTubePlayer();
+    if (provider && provider.key === "youtube" && provider.video_id) {
+      createYouTubePlayer(provider, embedEl);
+    } else if (provider && provider.audio_src) {
       embedEl.innerHTML = "";
       var audio = document.createElement("audio");
       audio.controls = true;
@@ -1500,27 +2377,36 @@ const playlistExport = (function(){
         ' src="' + provider.embed_src + '"' +
         ' style="width:100%;height:' + provider.height + 'px;border:0;border-radius:10px;margin-top:10px"' +
         ' allow="autoplay; encrypted-media; fullscreen; picture-in-picture"' +
-        ' referrerpolicy="no-referrer"></iframe>';
+        ' referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>';
     } else {
       embedEl.innerHTML = '<div class="song-meta" style="margin-top:10px;color:#aaa;">No embedded player available.</div>';
     }
 
+    if (provider && provider.playlist_ids) {
+      linksEl.innerHTML = '<a id="youtube-playlist-current-link" target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=' + provider.video_id + '">Open video in YouTube</a>';
+      return;
+    }
+
     var m = (row && row.media) ? row.media : {};
     var links = [];
+    var youtubeId = getYouTubeVideoId(m.youtube);
+    var youtubeUrl = youtubeId ? "https://www.youtube.com/watch?v=" + youtubeId : getYouTubeSearchUrl(m.youtube, row);
+    var startSeconds = getYouTubeStartSeconds(m.youtube, youtubeId);
+    if (startSeconds) youtubeUrl += "&amp;t=" + startSeconds + "s";
+    links.push('<a target="_blank" rel="noopener" href="' + youtubeUrl + '">' + (youtubeId ? "Open in YouTube" : "Search YouTube") + '</a>');
     if (m.applemusic && (m.applemusic.url || m.applemusic.trackViewUrl)) links.push('<a target="_blank" rel="noopener" href="' + (m.applemusic.url || m.applemusic.trackViewUrl) + '">Open in Apple Music</a>');
     if (m.spotify && m.spotify.url)  links.push('<a href="' + m.spotify.url + '">Open in Spotify</a>');
-    if (m.deezer  && m.deezer.url)   links.push('<a href="' + m.deezer.url + '">Open in Deezer</a>');
-    if (m.bandcamp && m.bandcamp.url) links.push('<a href="' + m.bandcamp.url + '">Support on Bandcamp</a>');
+    if (m.bandcamp && m.bandcamp.url) links.push('<a target="_blank" rel="noopener" href="' + m.bandcamp.url + '">Support on Bandcamp</a>');
     linksEl.innerHTML = links.join("");
   }
 
-  function open(row) {
+  function open(row, provider) {
     var floating = document.getElementById("floating-player");
     if (!floating) return;
     state.open = true;
     floating.classList.remove("hidden");
     setFloatingTitle(row);
-    renderFloating(row);
+    renderFloating(row, provider);
   }
 
   function close() {
@@ -1528,17 +2414,29 @@ const playlistExport = (function(){
     if (!floating) return;
     state.open = false;
     floating.classList.add("hidden");
+    disposeYouTubePlayer();
     var embedEl = document.getElementById("floating-player-embed");
     if (embedEl) embedEl.innerHTML = "";
   }
 
-  function play() {
+  function play(preferredKey) {
     var row = state.lastSong;
-    var provider = pickProvider(row && row.media);
+    var provider = pickProvider(row && row.media, preferredKey);
     if (!provider || (!provider.embed_src && !provider.audio_src)) return;
-    open(row);
+    open(row, provider);
     var playBtn = document.getElementById("player-play-btn");
     if (playBtn) playBtn.textContent = "Playing";
+  }
+
+  function playYouTubePlaylist(ids, title) {
+    if (!Array.isArray(ids)) return;
+    const videos = Array.from(new Set(ids.filter(id => typeof id === "string" && /^[A-Za-z0-9_-]{11}$/.test(id))));
+    if (!videos.length) return;
+    open(null, { key: "youtube", video_id: videos[0], playlist_ids: videos, height: 220, start_seconds: 0 });
+    const heading = document.getElementById("floating-title");
+    if (heading) heading.textContent = "YouTube Playlist · " + (title || "Results") + " (" + videos.length + (videos.length === 1 ? " video)" : " videos)");
+    const playBtn = document.getElementById("player-play-btn");
+    if (playBtn) playBtn.textContent = "Play";
   }
 
   function update(row) {
@@ -1547,7 +2445,7 @@ const playlistExport = (function(){
     if (state.open) return;
   }
 
-  window.Race2Player = { update: update, play: play, close: close };
+  window.Race2Player = { update: update, play: play, playYouTubePlaylist: playYouTubePlaylist, close: close, toggleYouTubeSound: toggleYouTubeSound };
 })();
 
 document.addEventListener("click", function(e){
@@ -1560,20 +2458,50 @@ document.addEventListener("click", function(e){
     var playBtn = document.getElementById("player-play-btn");
     if (playBtn) playBtn.textContent = "Play";
   }
+  if (e.target.id === "player-sound-btn") {
+    if (window.Race2Player && typeof window.Race2Player.toggleYouTubeSound === "function") {
+      window.Race2Player.toggleYouTubeSound();
+    }
+  }
 });
 
 function renderExternalLinksForRow(row, containerEl) {
   if (!containerEl) return;
   var m = (row && row.media) ? row.media : {};
-  var links = [];
+  containerEl.innerHTML = "";
 
-  var amUrl = (m.applemusic && (m.applemusic.url || m.applemusic.trackViewUrl)) ? (m.applemusic.url || m.applemusic.trackViewUrl) : null;
-  if (amUrl) links.push('<a target="_blank" rel="noopener" href="' + amUrl + '">Apple</a>');
-  if (m.spotify && m.spotify.url) links.push('<a target="_blank" rel="noopener" href="' + m.spotify.url + '">Spotify</a>');
-  if (m.deezer && m.deezer.url) links.push('<a target="_blank" rel="noopener" href="' + m.deezer.url + '">Deezer</a>');
-  if (m.bandcamp && m.bandcamp.url) links.push('<a target="_blank" rel="noopener" href="' + m.bandcamp.url + '">Bandcamp</a>');
+  function addPlayButton(providerKey, label) {
+    var button = document.createElement("button");
+    button.type = "button";
+    button.className = "provider-play-link";
+    button.textContent = label;
+    button.addEventListener("click", function() {
+      if (window.Race2Player && typeof window.Race2Player.play === "function") {
+        window.Race2Player.play(providerKey);
+      }
+    });
+    containerEl.appendChild(button);
+  }
 
-  containerEl.innerHTML = links.join("");
+  var youtubeId = getYouTubeVideoId(m.youtube);
+  if (youtubeId) {
+    addPlayButton("youtube", "Play YouTube");
+  } else {
+    var searchLink = document.createElement("a");
+    searchLink.target = "_blank";
+    searchLink.rel = "noopener";
+    searchLink.href = getYouTubeSearchUrl(m.youtube, row);
+    searchLink.textContent = "Search YouTube";
+    containerEl.appendChild(searchLink);
+  }
+
+  var spotify = m.spotify;
+  if (spotify && (spotify.embed_src || spotify.id || spotify.url)) addPlayButton("spotify", "Play Spotify");
+
+  var apple = m.applemusic || m.appleMusic || m.apple;
+  if (apple && (apple.previewUrl || apple.url || apple.trackViewUrl)) addPlayButton("applemusic", "Play Apple Music");
+
+  if (m.bandcamp && (m.bandcamp.embed_src || m.bandcamp.url)) addPlayButton("bandcamp", "Play Bandcamp");
 }
 
 /* ===================== Charts ===================== */
@@ -1585,6 +2513,47 @@ function computeGlobalMax(framesCounts, minDisplay) {
     });
   });
   return maxVal;
+}
+
+// Each category has a set of song IDs and a set of distinct production keys.
+// Both chart frames and filtered results use these same memberships.
+function addFranchiseMembership(state, row, productions) {
+  if (row.id == null) return;
+  state.songs.add(String(row.id));
+  for (const production of productions) state.productions.add(production);
+}
+
+function buildFranchiseTimeSeries(sortedRows) {
+  const counts = new Map();
+  const allowed = new Set();
+  const frames = sortedRows.map(row => {
+    for (const [name, productions] of row.franchiseMemberships || []) {
+      if (!counts.has(name)) counts.set(name, { songs: new Set(), productions: new Set() });
+      addFranchiseMembership(counts.get(name), row, productions);
+    }
+    const snapshot = Object.create(null);
+    for (const [name, state] of counts) {
+      if (state.productions.size >= 2) {
+        allowed.add(name);
+        snapshot[name] = state.songs.size;
+      }
+    }
+    return snapshot;
+  });
+  return { frames, allowed };
+}
+
+function franchiseResults(rows, name, currentRank) {
+  const state = { songs: new Set(), productions: new Set() };
+  const result = [];
+  for (const row of rows) {
+    if (row.id == null || (currentRank != null && row.rank < currentRank)) continue;
+    const membership = row.franchiseMemberships && row.franchiseMemberships.get(name);
+    if (!membership) continue;
+    if (!state.songs.has(String(row.id))) result.push(row);
+    addFranchiseMembership(state, row, membership);
+  }
+  return state.productions.size >= 2 ? result : [];
 }
 
 function buildMetricTimeSeries(sortedRows, categoryFn, minCountFinal) {
@@ -1710,7 +2679,7 @@ function updateChart(chart, frameCounts, prevFrameCounts, allowedSet, labelFn, f
   const entries = Object.entries(frameCounts || {})
     .filter(([cat, cnt]) => allowedSet.has(cat) && cnt != null && cnt >= minDisplay);
 
-  entries.sort((a,b) => d3.descending(a[1], b[1]));
+  entries.sort((a,b) => d3.descending(a[1], b[1]) || (options.alphabeticalTies ? String(a[0]).localeCompare(String(b[0])) : 0));
   const ordered = entries.slice(0, topN);
   const count = ordered.length;
 
@@ -1890,6 +2859,19 @@ function initSwipeStepping() {
   }, { passive: true });
 }
 
+function setPanelExpanded(cell, expanded) {
+  const body = cell.querySelector(".cell-body");
+  const btn = cell.querySelector(".cell-toggle");
+  if (!body || !btn) return;
+  cell.classList.toggle("is-collapsed", !expanded);
+  cell.classList.toggle("is-expanded", expanded);
+  body.style.display = expanded ? "" : "none";
+  body.classList.remove("is-hidden");
+  body.setAttribute("aria-hidden", String(!expanded));
+  btn.textContent = expanded ? "Hide" : "Show";
+  btn.setAttribute("aria-expanded", String(expanded));
+}
+
 function initCellToggles() {
   document.querySelectorAll(".cell").forEach(cell => {
     if (cell.classList.contains("spacer")) return;
@@ -1898,18 +2880,12 @@ function initCellToggles() {
     const body = cell.querySelector(".cell-body");
     if (!btn || !body) return;
 
-    const initiallyHidden = body.style.display === "none";
-    cell.classList.toggle("is-collapsed", initiallyHidden);
-    cell.classList.toggle("is-expanded", !initiallyHidden);
-    btn.textContent = initiallyHidden ? "Show" : "Hide";
+    const initiallyHidden = body.style.display === "none" || cell.classList.contains("is-collapsed");
+    setPanelExpanded(cell, !initiallyHidden);
 
     btn.addEventListener("click", () => {
-      const isHidden = body.style.display === "none";
-      body.style.display = isHidden ? "" : "none";
-
-      cell.classList.toggle("is-collapsed", !isHidden);
-      cell.classList.toggle("is-expanded", isHidden);
-      btn.textContent = isHidden ? "Hide" : "Show";
+      const isHidden = body.style.display === "none" || cell.classList.contains("is-collapsed");
+      setPanelExpanded(cell, isHidden);
 
       if (window.__DASH_INITIALIZED__) rebuildChartsAndRedraw(window.__DASH_SPEC__);
     });
@@ -1984,6 +2960,55 @@ let metrics = [];
 let metricState = {};
 let currentFrameIndex = 0;
 
+/* ===================== Share Current Song ===================== */
+const shareSongButton = document.getElementById("share-song-btn");
+const shareSongStatus = document.getElementById("share-song-status");
+let shareStatusTimer = null;
+
+function showShareSongStatus(message) {
+  clearTimeout(shareStatusTimer);
+  shareSongStatus.textContent = message;
+  shareSongStatus.classList.toggle("hidden", !message);
+  if (message) shareStatusTimer = setTimeout(() => {
+    shareSongStatus.textContent = "";
+    shareSongStatus.classList.add("hidden");
+  }, 3500);
+}
+
+async function shareCurrentSong() {
+  const row = sortedSongs[currentFrameIndex];
+  if (!row || row.rank == null) return;
+  const url = new URL(window.location.href);
+  url.pathname = url.pathname.replace(/\/(\d+)\/?$/, "/");
+  url.search = "";
+  // Keep a valid selected panel when sharing from a panel deep link.
+  const panel = document.getElementById(url.hash.slice(1));
+  if (!panel || !panel.classList.contains("draggable-cell")) url.hash = "";
+  url.searchParams.set("song", String(row.rank));
+  const link = url.href;
+  const title = "#" + row.rank + " — " + cleanLabelText(row.song || "") + " — " + cleanLabelText(row.artist || "");
+  const movie = cleanLabelText(row.movie || "");
+  const data = { text: title + (movie ? " · " + movie : "") + "\n\n" + link };
+  const mobile = window.matchMedia("(pointer: coarse)").matches || /Android|iPhone|iPad|iPod/i.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+  if (mobile && typeof navigator.share === "function") {
+    try {
+      await navigator.share(data);
+      return;
+    } catch (err) {
+      if (err && err.name === "AbortError") return;
+    }
+  }
+  try {
+    if (!navigator.clipboard || !navigator.clipboard.writeText) throw new Error("Clipboard unavailable");
+    await navigator.clipboard.writeText(link);
+    showShareSongStatus("Song link copied!");
+  } catch (err) {
+    window.prompt("Copy song link:", link);
+  }
+}
+
+shareSongButton.addEventListener("click", shareCurrentSong);
+
 function rowCellsForSpec(row, spec) {
   const cols = spec.songListColumns || ["Rank","Song","Artist","Original"];
   const cells = [];
@@ -1993,6 +3018,11 @@ function rowCellsForSpec(row, spec) {
     else if (c === "Song") cells.push(cleanLabelText(row.song || ""));
     else if (c === "Artist") cells.push(cleanLabelText(row.artist || ""));
     else if (c === "Original") cells.push(cleanLabelText(row.originalArtist || ""));
+    else if (c === "Movie / TV") {
+      const title = cleanLabelText(row.movie || "");
+      const year = row.movieYear_parsed ? String(row.movieYear_parsed) : "";
+      cells.push(formatProductionTitle(title, year));
+    }
     else cells.push("");
   }
   return cells;
@@ -2021,27 +3051,60 @@ function renderUpcomingFromCurrent(currentRank, spec) {
   }).join("");
 }
 
+// Explain hidden-field matches without changing the original song/production titles.
+function searchMatchNotes(row, query) {
+  const terms = parseSongSearch(query);
+  const visible = [row.rank, row.song, row.artist, row.movie, row.movieYear_parsed].filter(v => v != null).map(normalizeSearchText);
+  const missing = terms.filter(term => !searchTermMatches(visible, term));
+  if (!missing.length) return [];
+  const fields = [
+    ["Also", row.other], ["Album", row.album], ["Artist credit", artistCategories(row).join(", ")],
+    ["Original artist", row.originalArtist], ["Director / creator", (row.productionCredits || []).join(", ")],
+    ["Franchise / universe", Array.from((row.franchiseMemberships || new Map()).keys()).join(", ")],
+    ["Genre", (row.genre_list || []).join(", ")],
+    ["Song release", [row.releaseDate, row.decade_parsed].filter(Boolean).join(" · ")],
+    ["Year", [row.originalYear_parsed, row.coverYear_parsed, row.originalDecade, row.movie_year].filter(Boolean).join(" · ")]
+  ];
+  return fields.filter(([, value]) => value && missing.some(term => searchTermMatches([normalizeSearchText(value)], term)))
+    .map(([label, value]) => label + ": " + cleanLabelText(value));
+}
+
+function escapeSearchNote(value) {
+  return String(value).replace(/[&<>"']/g, ch => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[ch]);
+}
+
 function renderFilteredSongs(spec) {
   if (!resultsBody) return;
   const af = filterState.getActive();
   if (!af) { resultsBody.innerHTML = ""; return; }
 
-  const matches = [];
-  for (let i=0; i<sortedSongs.length; i++) {
-    const r = sortedSongs[i];
-    if (filterState.matches(r, af)) matches.push(r);
-  }
+  const matches = filterState.getFilteredRows(sortedSongs);
   matches.sort((a,b) => Number(a.rank||0) - Number(b.rank||0));
+  if (af.type === "search" && !matches.length) {
+    resultsBody.innerHTML = '<tr><td class="search-empty" colspan="' + (spec.songListColumns || []).length + '">' + (filterState.hasRemovals() ? "No songs left in this playlist" : "No matching songs") + '</td></tr>';
+    return;
+  }
 
   resultsBody.innerHTML = matches.map(rr => {
     const rank = (rr.rank != null) ? String(rr.rank) : "";
-    const tds = rowCellsForSpec(rr, spec).map(v => "<td>" + v + "</td>").join("");
+    const cells = rowCellsForSpec(rr, spec);
+    if (af.type === "search") {
+      cells[0] += '<button type="button" class="remove-result" data-remove-result="' + rank
+        + '" aria-label="Remove ' + escapeSearchNote(cleanLabelText(rr.song)) + ' from playlist" title="Remove from playlist">×</button>';
+      const notes = searchMatchNotes(rr, af.value);
+      const col = (spec.songListColumns || []).indexOf("Movie / TV");
+      const target = col >= 0 ? col : 1;
+      if (notes.length && cells[target] != null) cells[target] += notes.map(note => '<span class="search-match-note">' + escapeSearchNote(note) + '</span>').join("");
+    }
+    const tds = cells.map(v => "<td>" + v + "</td>").join("");
     return "<tr data-rank=\"" + rank + "\">" + tds + "</tr>";
   }).join("");
 }
 
 function renderSongList(currentRank, spec) {
+  document.getElementById("search-undo-remove").classList.toggle("hidden", !filterState.hasRemovals());
   filterState.setCurrentRank(currentRank);
+  if (filterState.getActive()?.type === "franchise") playlistExport.updateButtons();
   if (filterState.getActive()) renderFilteredSongs(spec);
   else renderUpcomingFromCurrent(currentRank, spec);
 }
@@ -2076,12 +3139,17 @@ async function init() {
   });
   playlistExport.init();
 try {
-    const resp = await fetch(DATA_ENDPOINT);
-    if (!resp.ok) throw new Error("HTTP " + resp.status);
-    const data = await resp.json();
-    if (!Array.isArray(data)) throw new Error("Data endpoint must return an array");
-
-    const normalized = data.map(d => normalizeRow(d));
+    const [sources, productionCredits, attribution] = await Promise.all([fetchDashboardSources(), spec.mode === "screen" ? loadProductionCredits() : Promise.resolve({ credits: new Map(), franchises: new Map() }), spec.mode === "screen" ? loadArtistAttribution() : Promise.resolve({})]);
+    const data = sources.rows;
+    const mediaLinks = sources.mediaLinks;
+    const normalized = data.map(d => {
+      const row = normalizeRow(addMediaLinks(d, mediaLinks));
+      row.productionCredits = Array.from(productionCredits.credits.get(String(row.id)) || []);
+      row.franchiseMemberships = productionCredits.franchises.get(String(row.id)) || new Map();
+      if (spec.mode === "screen") row.artistAttribution = resolveArtistAttribution(row, attribution);
+      row.searchFields = songSearchFields(row);
+      return row;
+    });
 
     const filtered = normalized.filter(row => {
       if (row.rank == null || isNaN(row.rank)) return false;
@@ -2096,6 +3164,7 @@ try {
     }
 
     sortedSongs = filtered.slice().sort((a,b) => d3.descending(a.rank, b.rank));
+    document.getElementById("results-search").disabled = false;
     frameRanks = sortedSongs.map(r => r.rank);
     rankToRow = {};
     rankToFrameIndex = {};
@@ -2111,7 +3180,14 @@ try {
     metricState = {};
 
     metrics.forEach(metric => {
-      const { frames, allowed } = buildMetricTimeSeries(sortedSongs, metric.categoryFn, metric.minFinal);
+      const { frames, allowed } = metric.id === "franchises"
+        ? buildFranchiseTimeSeries(sortedSongs)
+        : buildMetricTimeSeries(sortedSongs, metric.categoryFn, metric.minFinal);
+      if (metric.id === "franchises") {
+        const status = document.getElementById("franchises-status");
+        status.textContent = "No franchises or universes with two represented productions yet";
+        status.classList.toggle("hidden", allowed.size > 0);
+      }
       const globalMax = computeGlobalMax(frames, MIN_DISPLAY_COUNT);
       const svgEl = document.getElementById(metric.svgId);
       const chart = svgEl ? setupChart(svgEl, metric.topN, globalMax, allowed) : null;
@@ -2129,8 +3205,31 @@ try {
     const numFrames = sortedSongs.length;
     frameSlider.min = 0;
     frameSlider.max = numFrames - 1;
-    frameSlider.value = 0;
-    currentFrameIndex = 0;
+    // Completed countdown: start at #1 (or the lowest available rank).
+    let initialFrameIndex = numFrames - 1;
+    // Allow shareable song deep links such as ?593 or ?song=593. A numeric
+    // final path segment is also understood when the host serves the app there.
+    let requestedRank = null;
+    try {
+      const params = new URLSearchParams(window.location.search || "");
+      const namedRank = params.get("song");
+      const compactRank = (window.location.search || "").match(/^\?(\d+)$/);
+      const pathRank = (window.location.pathname || "").match(/\/(\d+)\/?$/);
+      const rankText = namedRank || (compactRank && compactRank[1]) || (pathRank && pathRank[1]);
+      if (rankText && /^\d+$/.test(rankText)) requestedRank = String(Number(rankText));
+    } catch (e) { /* Ignore malformed or unavailable URL data. */ }
+    if (requestedRank != null && Object.prototype.hasOwnProperty.call(rankToFrameIndex, requestedRank)) {
+      initialFrameIndex = rankToFrameIndex[requestedRank];
+    }
+    try {
+      const savedRank = sessionStorage.getItem(CURRENT_RANK_STORAGE_KEY);
+      if (requestedRank == null && savedRank != null && Object.prototype.hasOwnProperty.call(rankToFrameIndex, savedRank)) {
+        initialFrameIndex = rankToFrameIndex[savedRank];
+      }
+      sessionStorage.removeItem(CURRENT_RANK_STORAGE_KEY);
+    } catch (e) { /* session storage may be unavailable */ }
+    frameSlider.value = String(initialFrameIndex);
+    currentFrameIndex = initialFrameIndex;
 
     frameSlider.addEventListener("input", e => {
       __isScrubbing = true;
@@ -2163,7 +3262,16 @@ if (resultsBody) {
     }
 
     window.__DASH_INITIALIZED__ = true;
-    updateDashboard(0, spec);
+    updateDashboard(initialFrameIndex, spec);
+    startLiveUpdatePolling(data, mediaLinks);
+
+    try {
+      const pendingMessage = sessionStorage.getItem(PENDING_UPDATE_STORAGE_KEY);
+      if (pendingMessage) {
+        sessionStorage.removeItem(PENDING_UPDATE_STORAGE_KEY);
+        showLiveUpdateNotice(pendingMessage, false);
+      }
+    } catch (e) { /* session storage may be unavailable */ }
 
   } catch (err) {
     console.error(err);
@@ -2197,8 +3305,9 @@ function updateDashboard(frameIndex, spec) {
       state.labelFn,
       state.fullLabelFn,
       {
-        minDisplayCount: MIN_DISPLAY_COUNT,
+        minDisplayCount: metric.id === "franchises" ? 1 : MIN_DISPLAY_COUNT,
         fastRiserThreshold: FAST_RISER_THRESHOLD,
+        alphabeticalTies: metric.id === "franchises",
         clickable: clickable,onItemClick: function(cat){
           const ft = filterState.metricIdToType(metric.id);
           if (!ft) return;
@@ -2212,11 +3321,13 @@ function updateDashboard(frameIndex, spec) {
 
   const row = sortedSongs[currentFrameIndex];
   const imgUrl = row.albumArt || "";
+  shareSongButton.disabled = row.rank == null;
+  showShareSongStatus("");
   const altText = cleanLabelText(row.song || "") + " - " + cleanLabelText(row.artist || "");
   scheduleAlbumArtUpdate(imgUrl, altText, !__isScrubbing);
 
   const title = cleanLabelText(row.song || "(Unknown song)");
-  const artist = cleanLabelText(row.artist || "(Unknown cover artist)");
+  const artist = cleanLabelText(row.artist || "(Unknown artist)");
   const origArtist = cleanLabelText(row.originalArtist || "(Unknown original artist)");
   const origYear = row.originalYear_parsed ? String(row.originalYear_parsed) : "Unknown";
   const coverYear = row.coverYear_parsed ? String(row.coverYear_parsed) : "Unknown";
@@ -2227,6 +3338,13 @@ function updateDashboard(frameIndex, spec) {
     const ystd = row.year_parsed != null ? String(row.year_parsed) : "Unknown";
     currentSongArtist.textContent = artist;
     currentSongMeta.textContent = "Rank " + row.rank + " · Year: " + ystd;
+  } else if (spec.mode === "screen") {
+    const movieTitle = cleanLabelText(row.movie || "(Unknown movie / TV title)");
+    const movieYear = row.movieYear_parsed ? String(row.movieYear_parsed) : "Unknown year";
+    const supplemental = cleanLabelText(row.other || "");
+    currentSongArtist.textContent = artist;
+    currentSongMeta.textContent = "Rank " + row.rank + " · Featured in: " + formatProductionTitle(movieTitle, movieYear) +
+      (supplemental ? " · Also: " + supplemental : "");
   } else {
     currentSongArtist.textContent = artist + " (covering " + origArtist + ")";
     currentSongMeta.textContent = "Rank " + row.rank + " · Original year: " + origYear + " · Cover year: " + coverYear;
@@ -2250,8 +3368,18 @@ function applyMobileDefaults() {
   var w = window.innerWidth || 9999;
   if (w > 650) return;
 
-  // Show only Current Song (cell2) and Next 10 Songs (cell9) by default
+  // Show Current Song and Last 10 by default. A shared panel link replaces Last 10
+  // in the two expanded slots so the linked panel and Current Song are immediately visible.
   var show = {"panel-current-song": true, "panel-results": true};
+  var linkedPanelId = "";
+  try {
+    linkedPanelId = decodeURIComponent((window.location.hash || "").slice(1));
+  } catch (err) { /* Ignore malformed URL fragments. */ }
+  var linkedPanel = linkedPanelId ? document.getElementById(linkedPanelId) : null;
+  if (linkedPanel && linkedPanelId !== "panel-current-song" && linkedPanel.classList.contains("draggable-cell")) {
+    show = {"panel-current-song": true};
+    show[linkedPanelId] = true;
+  }
   var cells = document.querySelectorAll(".cell");
   for (var i=0; i<cells.length; i++) {
     var cell = cells[i];
@@ -2260,16 +3388,109 @@ function applyMobileDefaults() {
     var btn = cell.querySelector(".cell-toggle");
     if (!body) continue;
 
-    if (show[cell.id]) {
-      body.classList.remove("is-hidden");
-      if (btn) btn.textContent = "Hide";
-    } else {
-      cell.classList.add("is-collapsed");
-      if (btn) btn.textContent = "Show";
-    }
+    setPanelExpanded(cell, !!show[cell.id]);
   }
 }
 window.addEventListener("load", applyMobileDefaults);
+
+/* ===================== Shareable panel links ===================== */
+var dashboardForPanelLinks = document.getElementById("dashboard");
+var originalDashboardOrder = dashboardForPanelLinks
+  ? Array.prototype.slice.call(dashboardForPanelLinks.children)
+  : [];
+
+function refreshPanelPicker() {
+  var picker = document.getElementById("panel-picker");
+  if (!picker || !dashboardForPanelLinks) return;
+
+  var selectedId = "";
+  try {
+    selectedId = decodeURIComponent((window.location.hash || "").slice(1));
+  } catch (err) { /* Ignore malformed URL fragments. */ }
+
+  picker.innerHTML = "";
+  var placeholder = document.createElement("option");
+  placeholder.value = "panel-current-song";
+  placeholder.textContent = "Current Song";
+  picker.appendChild(placeholder);
+
+  dashboardForPanelLinks.querySelectorAll(".draggable-cell").forEach(function(panel) {
+    if (panel.id === "panel-current-song" || window.getComputedStyle(panel).display === "none") return;
+    var title = panel.querySelector(".cell-title");
+    if (!title) return;
+    var option = document.createElement("option");
+    option.value = panel.id;
+    option.textContent = title.textContent.trim();
+    picker.appendChild(option);
+  });
+
+  picker.value = Array.from(picker.options).some(option => option.value === selectedId) ? selectedId : "panel-current-song";
+}
+
+// The countdown boot runs before this script block, so applyModeSpec's first
+// refresh call cannot see this function. Populate now using the applied mode.
+refreshPanelPicker();
+
+function applyPanelHash() {
+  if (!dashboardForPanelLinks) return;
+
+  dashboardForPanelLinks.querySelectorAll(".hash-highlight").forEach(function(cell) {
+    cell.classList.remove("hash-highlight");
+  });
+
+  var panelId = "";
+  try {
+    panelId = decodeURIComponent((window.location.hash || "").slice(1));
+  } catch (err) { /* Ignore malformed URL fragments. */ }
+
+  var panel = panelId ? document.getElementById(panelId) : null;
+  if (!panel || !panel.classList.contains("draggable-cell") || panel.parentElement !== dashboardForPanelLinks || window.getComputedStyle(panel).display === "none") {
+    originalDashboardOrder.forEach(function(cell) { dashboardForPanelLinks.appendChild(cell); });
+    var picker = document.getElementById("panel-picker");
+    if (picker) picker.value = "panel-current-song";
+    applyMobileDefaults();
+    return;
+  }
+
+  var currentSong = document.getElementById("panel-current-song");
+  if (panel === currentSong) {
+    originalDashboardOrder.forEach(function(cell) { dashboardForPanelLinks.appendChild(cell); });
+  } else {
+    dashboardForPanelLinks.insertBefore(panel, dashboardForPanelLinks.firstElementChild);
+    if (currentSong) dashboardForPanelLinks.insertBefore(currentSong, panel.nextElementSibling);
+  }
+
+  var body = panel.querySelector(".cell-body");
+  var toggle = panel.querySelector(".cell-toggle");
+  var needsShow = panel.classList.contains("is-collapsed") ||
+    (body && body.style.display === "none") ||
+    (toggle && toggle.textContent.trim().toLowerCase() === "show");
+  if (needsShow && toggle) toggle.click();
+
+  setPanelExpanded(panel, true);
+  panel.classList.add("hash-highlight");
+  var panelPicker = document.getElementById("panel-picker");
+  if (panelPicker) panelPicker.value = panel.id;
+  applyMobileDefaults();
+
+  window.requestAnimationFrame(function() {
+    panel.scrollIntoView({ behavior: "smooth", block: "start" });
+  });
+}
+
+var panelPickerControl = document.getElementById("panel-picker");
+if (panelPickerControl) {
+  panelPickerControl.addEventListener("change", function() {
+    if (panelPickerControl.value) {
+      window.location.hash = encodeURIComponent(panelPickerControl.value);
+    } else {
+      window.location.hash = "";
+    }
+  });
+}
+
+window.addEventListener("load", applyPanelHash);
+window.addEventListener("hashchange", applyPanelHash);
 
 /* ===================== Device class (phone vs tablet) ===================== */
 function applyResponsiveDeviceClass() {
@@ -2291,11 +3512,7 @@ window.addEventListener("load", applyResponsiveDeviceClass);
 window.addEventListener("resize", applyResponsiveDeviceClass);
 
 
-  document.addEventListener("keydown", function(e){
-    if (e.key === "Escape" && activeFilter) {
-      clearActiveFilter();
-    }
-  });
+
 </script>
 </body>
 </html>

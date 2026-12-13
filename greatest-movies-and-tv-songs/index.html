@@ -13,15 +13,27 @@
   <link rel="apple-touch-icon" sizes="180x180" href="https://countdowndashboards.github.io/countdowns/assets/branding/apple-touch-icon.png">
   <link rel="icon" type="image/svg+xml" href="https://countdowndashboards.github.io/countdowns/assets/branding/favicon.svg">
   <link rel="icon" type="image/png" sizes="512x512" href="https://countdowndashboards.github.io/countdowns/assets/branding/icon-512.png">
-  <!-- Optional large preview: uncomment the following four tags.
-  <meta property="og:image" content="https://countdowndashboards.github.io/countdowns/assets/branding/social-preview.png">
+  <meta property="og:image" content="https://countdowndashboards.github.io/countdowns/greatest-movies-and-tv-songs/movies-tv-preview.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Five colored horizontal ranking bars, with two close leaders.">
-  -->
+  <meta property="og:image:alt" content="885 Greatest Songs from Movies &amp; TV, with five colored ranking bars.">
   <script src="https://d3js.org/d3.v7.min.js"></script>
   <style>
     * { box-sizing: border-box; }
+    .remove-result {
+      display: block;
+      min-width: 32px;
+      min-height: 32px;
+      padding: 0;
+      margin-inline: auto;
+      border: 0;
+      border-radius: 4px;
+      background: transparent;
+      color: inherit;
+      font-size: 18px;
+      cursor: pointer;
+    }
+    .remove-result:hover, .remove-result:focus-visible { background: #444; }
 
     body {
       margin: 0;
@@ -668,7 +680,7 @@
     <div id="panel-picker-wrap">
       <label for="panel-picker">Panel:</label>
       <select id="panel-picker" aria-label="Choose a dashboard panel">
-        <option value="">Choose a panel…</option>
+        <option value="panel-current-song">Current Song</option>
       </select>
     </div>
   </div>
@@ -720,6 +732,7 @@
           <div class="results-export-actions">
             <button id="playlist-spotify-btn" class="playlist-btn hidden" type="button" title="Download an .m3u file with Spotify track links">Spotify links (M3U)</button>
             <button id="playlist-apple-btn" class="playlist-btn hidden" type="button" title="Download a .txt file of Apple Music links (not an auto-import playlist)">Apple links (text)</button>
+            <button id="search-undo-remove" class="playlist-btn hidden" type="button">Undo removal</button>
             <button id="playlist-youtube-btn" class="playlist-btn hidden" type="button" title="Play the filtered videos in YouTube's embedded playlist">Play YouTube Playlist</button>
           </div>
         </div>
@@ -1644,6 +1657,7 @@ function matchesSongSearch(row, query) {
 /* ===================== FilterState module ===================== */
 const filterState = (function(){
   let activeFilter = null;
+  const removedRanks = [];
   let initialTitle = null;
   let currentRankForList = null;
 
@@ -1765,6 +1779,7 @@ const filterState = (function(){
   }
 
   function clear(spec, renderFn) {
+    removedRanks.length = 0;
     activeFilter = null;
     const search = document.getElementById("results-search");
     if (search) { search.value = ""; search.classList.remove("search-active"); }
@@ -1789,6 +1804,7 @@ const filterState = (function(){
       const list = document.querySelector("#panel-results .recent-songs");
       if (list) list.scrollTop = 0;
     }
+    if (activeFilter?.type !== type || activeFilter.value !== value) removedRanks.length = 0;
     activeFilter = { type, value };
     setTitle(titleFor(spec, activeFilter));
     dispatchChange();
@@ -1809,7 +1825,7 @@ const filterState = (function(){
     const out = [];
     for (let i=0; i<rows.length; i++) {
       const row = rows[i];
-      if (matches(row, activeFilter)) out.push(row);
+      if (matches(row, activeFilter) && !removedRanks.includes(Number(row.rank))) out.push(row);
     }
     return out;
   }
@@ -1826,6 +1842,29 @@ const filterState = (function(){
         else if (activeFilter && activeFilter.type === "search") clear(spec, renderFn);
       });
     }
+    function refreshEditedResults() {
+      setTitle(titleFor(spec, activeFilter));
+      renderFn(currentRankForList);
+      dispatchChange();
+    }
+
+    const undo = document.getElementById("search-undo-remove");
+    undo.addEventListener("click", function() {
+      const rank = removedRanks.pop();
+      refreshEditedResults();
+      const restored = resultsBody.querySelector('[data-remove-result="' + rank + '"]');
+      restored?.focus();
+    });
+    resultsBody.addEventListener("click", function(event) {
+      const remove = event.target.closest("[data-remove-result]");
+      if (!remove || activeFilter?.type !== "search") return;
+      event.stopImmediatePropagation();
+      const rank = Number(remove.dataset.removeResult);
+      removedRanks.push(rank);
+      refreshEditedResults();
+      undo.focus();
+    });
+
     const clearBtn = document.getElementById("filter-clear-btn");
     if (clearBtn) {
       clearBtn.addEventListener("click", function(ev){
@@ -1841,7 +1880,7 @@ const filterState = (function(){
     window.addEventListener("resize", function(){ updateHint(spec); });
   }
 
-  return { enabled, allowedNow, isChartFilterable, metricIdToType, matches, apply, clear, init, setCurrentRank, getActive, getFilteredRows, updateHint };
+  return { enabled, allowedNow, isChartFilterable, metricIdToType, matches, apply, clear, init, setCurrentRank, getActive, getFilteredRows, updateHint, hasRemovals: () => removedRanks.length > 0 };
 })()
 
 /* ===================== Playlist Export (filtered results) ===================== */
@@ -2949,10 +2988,10 @@ async function shareCurrentSong() {
   const url = new URL(window.location.href);
   url.pathname = url.pathname.replace(/\/(\d+)\/?$/, "/");
   url.search = "";
-  url.searchParams.set("song", String(row.rank));
   // Keep a valid selected panel when sharing from a panel deep link.
   const panel = document.getElementById(url.hash.slice(1));
   if (!panel || !panel.classList.contains("draggable-cell")) url.hash = "";
+  url.searchParams.set("song", String(row.rank));
   const link = url.href;
   const title = "#" + row.rank + " — " + cleanLabelText(row.song || "") + " — " + cleanLabelText(row.artist || "");
   const movie = cleanLabelText(row.movie || "");
@@ -3049,7 +3088,7 @@ function renderFilteredSongs(spec) {
   const matches = filterState.getFilteredRows(sortedSongs);
   matches.sort((a,b) => Number(a.rank||0) - Number(b.rank||0));
   if (af.type === "search" && !matches.length) {
-    resultsBody.innerHTML = '<tr><td class="search-empty" colspan="' + (spec.songListColumns || []).length + '">No matching songs</td></tr>';
+    resultsBody.innerHTML = '<tr><td class="search-empty" colspan="' + (spec.songListColumns || []).length + '">' + (filterState.hasRemovals() ? "No songs left in this playlist" : "No matching songs") + '</td></tr>';
     return;
   }
 
@@ -3057,6 +3096,8 @@ function renderFilteredSongs(spec) {
     const rank = (rr.rank != null) ? String(rr.rank) : "";
     const cells = rowCellsForSpec(rr, spec);
     if (af.type === "search") {
+      cells[0] += '<button type="button" class="remove-result" data-remove-result="' + rank
+        + '" aria-label="Remove ' + escapeSearchNote(cleanLabelText(rr.song)) + ' from playlist" title="Remove from playlist">×</button>';
       const notes = searchMatchNotes(rr, af.value);
       const col = (spec.songListColumns || []).indexOf("Movie / TV");
       const target = col >= 0 ? col : 1;
@@ -3068,6 +3109,7 @@ function renderFilteredSongs(spec) {
 }
 
 function renderSongList(currentRank, spec) {
+  document.getElementById("search-undo-remove").classList.toggle("hidden", !filterState.hasRemovals());
   filterState.setCurrentRank(currentRank);
   if (filterState.getActive()?.type === "franchise") playlistExport.updateButtons();
   if (filterState.getActive()) renderFilteredSongs(spec);
@@ -3341,7 +3383,7 @@ function applyMobileDefaults() {
     linkedPanelId = decodeURIComponent((window.location.hash || "").slice(1));
   } catch (err) { /* Ignore malformed URL fragments. */ }
   var linkedPanel = linkedPanelId ? document.getElementById(linkedPanelId) : null;
-  if (linkedPanel && linkedPanel.classList.contains("draggable-cell")) {
+  if (linkedPanel && linkedPanelId !== "panel-current-song" && linkedPanel.classList.contains("draggable-cell")) {
     show = {"panel-current-song": true};
     show[linkedPanelId] = true;
   }
@@ -3375,8 +3417,8 @@ function refreshPanelPicker() {
 
   picker.innerHTML = "";
   var placeholder = document.createElement("option");
-  placeholder.value = "";
-  placeholder.textContent = "Choose a panel…";
+  placeholder.value = "panel-current-song";
+  placeholder.textContent = "Current Song";
   picker.appendChild(placeholder);
 
   dashboardForPanelLinks.querySelectorAll(".draggable-cell").forEach(function(panel) {
@@ -3389,7 +3431,7 @@ function refreshPanelPicker() {
     picker.appendChild(option);
   });
 
-  picker.value = selectedId;
+  picker.value = Array.from(picker.options).some(option => option.value === selectedId) ? selectedId : "panel-current-song";
 }
 
 // The countdown boot runs before this script block, so applyModeSpec's first
@@ -3412,13 +3454,15 @@ function applyPanelHash() {
   if (!panel || !panel.classList.contains("draggable-cell") || panel.parentElement !== dashboardForPanelLinks || window.getComputedStyle(panel).display === "none") {
     originalDashboardOrder.forEach(function(cell) { dashboardForPanelLinks.appendChild(cell); });
     var picker = document.getElementById("panel-picker");
-    if (picker) picker.value = "";
+    if (picker) picker.value = "panel-current-song";
     applyMobileDefaults();
     return;
   }
 
   var currentSong = document.getElementById("panel-current-song");
-  if (panel !== currentSong) {
+  if (panel === currentSong) {
+    originalDashboardOrder.forEach(function(cell) { dashboardForPanelLinks.appendChild(cell); });
+  } else {
     dashboardForPanelLinks.insertBefore(panel, dashboardForPanelLinks.firstElementChild);
     if (currentSong) dashboardForPanelLinks.insertBefore(currentSong, panel.nextElementSibling);
   }
