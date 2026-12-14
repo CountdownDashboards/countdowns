@@ -1,10 +1,191 @@
 {
   "26": {
-    "album_links": {
-      "applemusic": {
-        "url": "https://music.apple.com/us/album/william-shakespeares-romeo-juliet/1565890397"
+    "edition": "William Shakespeare’s Romeo + Juliet: Music From the Motion Picture · 1996 Capitol CD",
+    "release_source": "https://musicbrainz.org/release/6c81dc93-8e3c-4a7d-bcd4-5c1c6e58c9f1",
+    "listing": [
+      {
+        "id": "album-26-1",
+        "song": "#1 Crush",
+        "artist": "Garbage",
+        "rank": 26,
+        "movie": "Romeo + Juliet",
+        "position": 1,
+        "disc": 1,
+        "track": "1",
+        "duration": 286466,
+        "playedId": null,
+        "media": {}
+      },
+      {
+        "id": "album-26-2",
+        "song": "Local God",
+        "artist": "Everclear",
+        "rank": 26,
+        "movie": "Romeo + Juliet",
+        "position": 2,
+        "disc": 1,
+        "track": "2",
+        "duration": 235893,
+        "playedId": null,
+        "media": {}
+      },
+      {
+        "id": "album-26-3",
+        "song": "Angel",
+        "artist": "Gavin Friday",
+        "rank": 26,
+        "movie": "Romeo + Juliet",
+        "position": 3,
+        "disc": 1,
+        "track": "3",
+        "duration": 259120,
+        "playedId": null,
+        "media": {}
+      },
+      {
+        "id": "album-26-4",
+        "song": "Pretty Piece Of Flesh",
+        "artist": "One Inch Punch",
+        "rank": 26,
+        "movie": "Romeo + Juliet",
+        "position": 4,
+        "disc": 1,
+        "track": "4",
+        "duration": 292893,
+        "playedId": null,
+        "media": {}
+      },
+      {
+        "id": "album-26-5",
+        "song": "Kissing You (Love Theme From Romeo + Juliet)",
+        "artist": "Des’ree",
+        "rank": 26,
+        "movie": "Romeo + Juliet",
+        "position": 5,
+        "disc": 1,
+        "track": "5",
+        "duration": 297826,
+        "playedId": null,
+        "media": {}
+      },
+      {
+        "id": "album-26-6",
+        "song": "Whatever (I Had A Dream)",
+        "artist": "Butthole Surfers",
+        "rank": 26,
+        "movie": "Romeo + Juliet",
+        "position": 6,
+        "disc": 1,
+        "track": "6",
+        "duration": 249120,
+        "playedId": null,
+        "media": {}
+      },
+      {
+        "id": "album-26-7",
+        "song": "Lovefool",
+        "artist": "The Cardigans",
+        "rank": 26,
+        "movie": "Romeo + Juliet",
+        "position": 7,
+        "disc": 1,
+        "track": "7",
+        "duration": 198613,
+        "playedId": null,
+        "media": {}
+      },
+      {
+        "id": "album-26-8",
+        "song": "Young Hearts Run Free",
+        "artist": "Kym Mazelle",
+        "rank": 26,
+        "movie": "Romeo + Juliet",
+        "position": 8,
+        "disc": 1,
+        "track": "8",
+        "duration": 255893,
+        "playedId": null,
+        "media": {}
+      },
+      {
+        "id": "album-26-9",
+        "song": "Everybody’s Free (To Feel Good)",
+        "artist": "Quindon Tarver",
+        "rank": 26,
+        "movie": "Romeo + Juliet",
+        "position": 9,
+        "disc": 1,
+        "track": "9",
+        "duration": 103280,
+        "playedId": null,
+        "media": {}
+      },
+      {
+        "id": "album-26-10",
+        "song": "To You I Bestow",
+        "artist": "Mundy",
+        "rank": 26,
+        "movie": "Romeo + Juliet",
+        "position": 10,
+        "disc": 1,
+        "track": "10",
+        "duration": 238586,
+        "playedId": null,
+        "media": {}
+      },
+      {
+        "id": "album-26-11",
+        "song": "Talk Show Host",
+        "artist": "Radiohead",
+        "rank": 26,
+        "movie": "Romeo + Juliet",
+        "position": 11,
+        "disc": 1,
+        "track": "11",
+        "duration": 257226,
+        "playedId": null,
+        "media": {}
+      },
+      {
+        "id": "album-26-12",
+        "song": "Little Star",
+        "artist": "Stina Nordenstam",
+        "rank": 26,
+        "movie": "Romeo + Juliet",
+        "position": 12,
+        "disc": 1,
+        "track": "12",
+        "duration": 219320,
+        "playedId": null,
+        "media": {}
+      },
+      {
+        "id": "album-26-13",
+        "song": "You and Me Song",
+        "artist": "The Wannadies",
+        "rank": 26,
+        "movie": "Romeo + Juliet",
+        "position": 13,
+        "disc": 1,
+        "track": "13",
+        "duration": 173000,
+        "playedId": null,
+        "media": {}
       }
-    }
+    ],
+    "apple_alternate": {
+      "url": "https://music.apple.com/us/album/william-shakespeares-romeo-juliet/1565890397",
+      "title": "William Shakespeare’s Romeo & Juliet",
+      "note": "Apple lists a later edition. The US lookup returned no track rows for comparison. All shows the 1996 Capitol CD."
+    },
+    "other_releases": [
+      {
+        "url": "https://music.apple.com/us/album/william-shakespeares-romeo-juliet/1565890397",
+        "title": "William Shakespeare’s Romeo & Juliet",
+        "note": "Apple lists a later edition. The US lookup returned no track rows for comparison. All shows the 1996 Capitol CD.",
+        "type": "Later soundtrack edition"
+      }
+    ]
   },
   "28": {
     "album_links": {
@@ -5778,7 +5959,15 @@
       "playable": 5,
       "unknown": 0,
       "total": 17
-    }
+    },
+    "other_releases": [
+      {
+        "title": "Love Actually (Original Motion Picture Score)",
+        "url": "https://music.apple.com/us/album/love-actually-original-motion-picture-score/1593300415?uo=4",
+        "type": "Original score",
+        "count": 33
+      }
+    ]
   },
   "76": {
     "album_links": {
@@ -9469,7 +9658,15 @@
       "playable": 0,
       "unknown": 0,
       "total": 14
-    }
+    },
+    "other_releases": [
+      {
+        "title": "Batman Forever (Original Motion Picture Score)",
+        "url": "https://music.apple.com/us/album/batman-forever-original-motion-picture-score/326630982?uo=4",
+        "type": "Original score",
+        "count": 18
+      }
+    ]
   },
   "13": {
     "album_links": {
@@ -10182,7 +10379,15 @@
       "playable": 12,
       "unknown": 0,
       "total": 12
-    }
+    },
+    "other_releases": [
+      {
+        "title": "Dirty Dancing: The Anniversary Edition (Original Motion Picture Soundtrack) [Remastered]",
+        "url": "https://music.apple.com/us/album/dirty-dancing-the-anniversary-edition-original-motion/560357036?uo=4",
+        "type": "Anniversary edition",
+        "count": 13
+      }
+    ]
   },
   "17": {
     "album_links": {
@@ -10406,7 +10611,15 @@
       "playable": 8,
       "unknown": 0,
       "total": 13
-    }
+    },
+    "other_releases": [
+      {
+        "title": "Singles (Deluxe Version) [Original Motion Picture Soundtrack]",
+        "url": "https://music.apple.com/us/album/singles-deluxe-version-original-motion-picture-soundtrack/1199642558?uo=4",
+        "type": "Deluxe song soundtrack",
+        "count": 31
+      }
+    ]
   },
   "18": {
     "album_links": {
@@ -14392,5 +14605,5695 @@
       "unknown": 0,
       "total": 20
     }
+  },
+  "23": {
+    "edition": "Trainspotting · 1996 EMI Premier CD",
+    "listing": [
+      {
+        "id": "album-23-1",
+        "song": "Lust for Life",
+        "artist": "Iggy Pop",
+        "rank": 23,
+        "movie": "Trainspotting",
+        "position": 1,
+        "duration": 313266,
+        "media": {}
+      },
+      {
+        "id": "album-23-2",
+        "song": "Deep Blue Day",
+        "artist": "Brian Eno",
+        "rank": 23,
+        "movie": "Trainspotting",
+        "position": 2,
+        "duration": 236493,
+        "media": {}
+      },
+      {
+        "id": "album-23-3",
+        "song": "Trainspotting",
+        "artist": "Primal Scream",
+        "rank": 23,
+        "movie": "Trainspotting",
+        "position": 3,
+        "duration": 634773,
+        "media": {}
+      },
+      {
+        "id": "album-23-4",
+        "song": "Atomic",
+        "artist": "Sleeper",
+        "rank": 23,
+        "movie": "Trainspotting",
+        "position": 4,
+        "duration": 309426,
+        "media": {}
+      },
+      {
+        "id": "album-23-5",
+        "song": "Temptation",
+        "artist": "New Order",
+        "rank": 23,
+        "movie": "Trainspotting",
+        "position": 5,
+        "duration": 420200,
+        "media": {}
+      },
+      {
+        "id": "album-23-6",
+        "song": "Nightclubbing",
+        "artist": "Iggy Pop",
+        "rank": 23,
+        "movie": "Trainspotting",
+        "position": 6,
+        "duration": 253666,
+        "media": {}
+      },
+      {
+        "id": "album-23-7",
+        "song": "Sing",
+        "artist": "Blur",
+        "rank": 23,
+        "movie": "Trainspotting",
+        "position": 7,
+        "duration": 360973,
+        "media": {}
+      },
+      {
+        "id": "album-23-8",
+        "song": "Perfect Day",
+        "artist": "Lou Reed",
+        "rank": 23,
+        "movie": "Trainspotting",
+        "position": 8,
+        "duration": 224760,
+        "media": {}
+      },
+      {
+        "id": "album-23-9",
+        "song": "Mile End",
+        "artist": "Pulp",
+        "rank": 23,
+        "movie": "Trainspotting",
+        "position": 9,
+        "duration": 271733,
+        "media": {}
+      },
+      {
+        "id": "album-23-10",
+        "song": "For What You Dream Of",
+        "artist": "Bedrock feat. KYO",
+        "rank": 23,
+        "movie": "Trainspotting",
+        "position": 10,
+        "duration": 387906,
+        "media": {}
+      },
+      {
+        "id": "album-23-11",
+        "song": "2:1",
+        "artist": "Elastica",
+        "rank": 23,
+        "movie": "Trainspotting",
+        "position": 11,
+        "duration": 153533,
+        "media": {}
+      },
+      {
+        "id": "album-23-12",
+        "song": "A Final Hit",
+        "artist": "Leftfield",
+        "rank": 23,
+        "movie": "Trainspotting",
+        "position": 12,
+        "duration": 195800,
+        "media": {}
+      },
+      {
+        "id": "album-23-13",
+        "song": "Born Slippy (NUXX)",
+        "artist": "Underworld",
+        "rank": 23,
+        "movie": "Trainspotting",
+        "position": 13,
+        "duration": 584600,
+        "media": {}
+      },
+      {
+        "id": "album-23-14",
+        "song": "Closet Romantic",
+        "artist": "Damon Albarn",
+        "rank": 23,
+        "movie": "Trainspotting",
+        "position": 14,
+        "duration": 189000,
+        "media": {}
+      }
+    ]
+  },
+  "25": {
+    "edition": "Apocalypse Now · 1996 Elektra 2-CD",
+    "release_source": "https://musicbrainz.org/release/34fb392b-7be2-4270-b61c-e9b672231ec4",
+    "listing": [
+      {
+        "id": "album-25-1",
+        "song": "The End",
+        "artist": "The Doors",
+        "rank": 25,
+        "movie": "Apocalypse Now",
+        "position": 1,
+        "disc": 1,
+        "track": "1",
+        "duration": 254173,
+        "playedId": null,
+        "media": {}
+      },
+      {
+        "id": "album-25-2",
+        "song": "Saigon",
+        "artist": "[dialogue]",
+        "rank": 25,
+        "movie": "Apocalypse Now",
+        "position": 2,
+        "disc": 1,
+        "track": "2",
+        "duration": 97733,
+        "playedId": null,
+        "media": {}
+      },
+      {
+        "id": "album-25-3",
+        "song": "The End Part 2",
+        "artist": "The Doors",
+        "rank": 25,
+        "movie": "Apocalypse Now",
+        "position": 3,
+        "disc": 1,
+        "track": "3",
+        "duration": 98893,
+        "playedId": null,
+        "media": {}
+      },
+      {
+        "id": "album-25-4",
+        "song": "Terminate",
+        "artist": "[dialogue]",
+        "rank": 25,
+        "movie": "Apocalypse Now",
+        "position": 4,
+        "disc": 1,
+        "track": "4",
+        "duration": 344866,
+        "playedId": null,
+        "media": {}
+      },
+      {
+        "id": "album-25-5",
+        "song": "The Delta",
+        "artist": "Carmine Coppola and Francis Coppola",
+        "rank": 25,
+        "movie": "Apocalypse Now",
+        "position": 5,
+        "disc": 1,
+        "track": "5",
+        "duration": 155306,
+        "playedId": null,
+        "media": {}
+      },
+      {
+        "id": "album-25-6",
+        "song": "P.B.R.",
+        "artist": "[dialogue]",
+        "rank": 25,
+        "movie": "Apocalypse Now",
+        "position": 6,
+        "disc": 1,
+        "track": "6",
+        "duration": 125226,
+        "playedId": null,
+        "media": {}
+      },
+      {
+        "id": "album-25-7",
+        "song": "Dossier #1",
+        "artist": "Carmine Coppola and Francis Coppola",
+        "rank": 25,
+        "movie": "Apocalypse Now",
+        "position": 7,
+        "disc": 1,
+        "track": "7",
+        "duration": 108373,
+        "playedId": null,
+        "media": {}
+      },
+      {
+        "id": "album-25-8",
+        "song": "Colonel Kilgore",
+        "artist": "[dialogue]",
+        "rank": 25,
+        "movie": "Apocalypse Now",
+        "position": 8,
+        "disc": 1,
+        "track": "8",
+        "duration": 338626,
+        "playedId": null,
+        "media": {}
+      },
+      {
+        "id": "album-25-9",
+        "song": "Orange Light",
+        "artist": "Carmine Coppola and Francis Coppola",
+        "rank": 25,
+        "movie": "Apocalypse Now",
+        "position": 9,
+        "disc": 1,
+        "track": "9",
+        "duration": 136373,
+        "playedId": null,
+        "media": {}
+      },
+      {
+        "id": "album-25-10",
+        "song": "The Ride of the Valkyries",
+        "artist": "Richard Wagner",
+        "rank": 25,
+        "movie": "Apocalypse Now",
+        "position": 10,
+        "disc": 1,
+        "track": "10",
+        "duration": 118533,
+        "playedId": null,
+        "media": {}
+      },
+      {
+        "id": "album-25-11",
+        "song": "Napalm in the Morning",
+        "artist": "[dialogue]",
+        "rank": 25,
+        "movie": "Apocalypse Now",
+        "position": 11,
+        "disc": 1,
+        "track": "11",
+        "duration": 55533,
+        "playedId": null,
+        "media": {}
+      },
+      {
+        "id": "album-25-12",
+        "song": "Pre-Tiger",
+        "artist": "Carmine Coppola and Francis Coppola",
+        "rank": 25,
+        "movie": "Apocalypse Now",
+        "position": 12,
+        "disc": 1,
+        "track": "12",
+        "duration": 287400,
+        "playedId": null,
+        "media": {}
+      },
+      {
+        "id": "album-25-13",
+        "song": "Dossier #2",
+        "artist": "Carmine Coppola and Francis Coppola",
+        "rank": 25,
+        "movie": "Apocalypse Now",
+        "position": 13,
+        "disc": 1,
+        "track": "13",
+        "duration": 209733,
+        "playedId": null,
+        "media": {}
+      },
+      {
+        "id": "album-25-14",
+        "song": "Susie Q",
+        "artist": "Flash Cadillac",
+        "rank": 25,
+        "movie": "Apocalypse Now",
+        "position": 14,
+        "disc": 1,
+        "track": "14",
+        "duration": 275893,
+        "playedId": null,
+        "media": {}
+      },
+      {
+        "id": "album-25-15",
+        "song": "Dossier #3",
+        "artist": "Carmine Coppola and Francis Coppola",
+        "rank": 25,
+        "movie": "Apocalypse Now",
+        "position": 15,
+        "disc": 1,
+        "track": "15",
+        "duration": 187640,
+        "playedId": null,
+        "media": {}
+      },
+      {
+        "id": "album-25-16",
+        "song": "75 Klicks",
+        "artist": "[dialogue]",
+        "rank": 25,
+        "movie": "Apocalypse Now",
+        "position": 16,
+        "disc": 1,
+        "track": "16",
+        "duration": 69866,
+        "playedId": null,
+        "media": {}
+      },
+      {
+        "id": "album-25-17",
+        "song": "The Nung River",
+        "artist": "Carmine Coppola and Francis Coppola",
+        "rank": 25,
+        "movie": "Apocalypse Now",
+        "position": 17,
+        "disc": 1,
+        "track": "17",
+        "duration": 188426,
+        "playedId": null,
+        "media": {}
+      },
+      {
+        "id": "album-25-18",
+        "song": "Do Lung Bridge",
+        "artist": "Carmine Coppola and Francis Coppola",
+        "rank": 25,
+        "movie": "Apocalypse Now",
+        "position": 18,
+        "disc": 2,
+        "track": "1",
+        "duration": 577973,
+        "playedId": null,
+        "media": {}
+      },
+      {
+        "id": "album-25-19",
+        "song": "Letters From Home",
+        "artist": "Carmine Coppola and Francis Coppola",
+        "rank": 25,
+        "movie": "Apocalypse Now",
+        "position": 19,
+        "disc": 2,
+        "track": "2",
+        "duration": 149826,
+        "playedId": null,
+        "media": {}
+      },
+      {
+        "id": "album-25-20",
+        "song": "Clean's Death",
+        "artist": "Carmine Coppola and Francis Coppola",
+        "rank": 25,
+        "movie": "Apocalypse Now",
+        "position": 20,
+        "disc": 2,
+        "track": "3",
+        "duration": 191906,
+        "playedId": null,
+        "media": {}
+      },
+      {
+        "id": "album-25-21",
+        "song": "Chief's Death / Strange Voyage",
+        "artist": "Carmine Coppola and Francis Coppola",
+        "rank": 25,
+        "movie": "Apocalypse Now",
+        "position": 21,
+        "disc": 2,
+        "track": "4",
+        "duration": 408426,
+        "playedId": null,
+        "media": {}
+      },
+      {
+        "id": "album-25-22",
+        "song": "Strange Voyage",
+        "artist": "Carmine Coppola and Francis Coppola",
+        "rank": 25,
+        "movie": "Apocalypse Now",
+        "position": 22,
+        "disc": 2,
+        "track": "5",
+        "duration": 255440,
+        "playedId": null,
+        "media": {}
+      },
+      {
+        "id": "album-25-23",
+        "song": "Kurtz' Compound",
+        "artist": "[dialogue]",
+        "rank": 25,
+        "movie": "Apocalypse Now",
+        "position": 23,
+        "disc": 2,
+        "track": "6",
+        "duration": 138960,
+        "playedId": null,
+        "media": {}
+      },
+      {
+        "id": "album-25-24",
+        "song": "Willard's Capture",
+        "artist": "Carmine Coppola and Francis Coppola",
+        "rank": 25,
+        "movie": "Apocalypse Now",
+        "position": 24,
+        "disc": 2,
+        "track": "7",
+        "duration": 77906,
+        "playedId": null,
+        "media": {}
+      },
+      {
+        "id": "album-25-25",
+        "song": "Errand Boy",
+        "artist": "[dialogue]",
+        "rank": 25,
+        "movie": "Apocalypse Now",
+        "position": 25,
+        "disc": 2,
+        "track": "8",
+        "duration": 126026,
+        "playedId": null,
+        "media": {}
+      },
+      {
+        "id": "album-25-26",
+        "song": "Chef's Head",
+        "artist": "Carmine Coppola and Francis Coppola",
+        "rank": 25,
+        "movie": "Apocalypse Now",
+        "position": 26,
+        "disc": 2,
+        "track": "9",
+        "duration": 121066,
+        "playedId": null,
+        "media": {}
+      },
+      {
+        "id": "album-25-27",
+        "song": "The Hollow Men",
+        "artist": "[dialogue]",
+        "rank": 25,
+        "movie": "Apocalypse Now",
+        "position": 27,
+        "disc": 2,
+        "track": "10",
+        "duration": 69906,
+        "playedId": null,
+        "media": {}
+      },
+      {
+        "id": "album-25-28",
+        "song": "Horror",
+        "artist": "[dialogue]",
+        "rank": 25,
+        "movie": "Apocalypse Now",
+        "position": 28,
+        "disc": 2,
+        "track": "11",
+        "duration": 340426,
+        "playedId": null,
+        "media": {}
+      },
+      {
+        "id": "album-25-29",
+        "song": "Even the Jungle Wanted Him Dead",
+        "artist": "[dialogue]",
+        "rank": 25,
+        "movie": "Apocalypse Now",
+        "position": 29,
+        "disc": 2,
+        "track": "12",
+        "duration": 61333,
+        "playedId": null,
+        "media": {}
+      },
+      {
+        "id": "album-25-30",
+        "song": "The End",
+        "artist": "The Doors",
+        "rank": 25,
+        "movie": "Apocalypse Now",
+        "position": 30,
+        "disc": 2,
+        "track": "13",
+        "duration": 193506,
+        "playedId": null,
+        "media": {}
+      }
+    ],
+    "apple_alternate": {
+      "url": "https://music.apple.com/us/album/the-apocalypse-now-sessions-soundtrack/454494843",
+      "title": "The Apocalypse Now Sessions",
+      "note": "The 11-track Rhythm Devils album is separate from the 30-track Elektra soundtrack in All."
+    },
+    "other_releases": [
+      {
+        "url": "https://music.apple.com/us/album/the-apocalypse-now-sessions-soundtrack/454494843",
+        "title": "The Apocalypse Now Sessions",
+        "note": "The 11-track Rhythm Devils album is separate from the 30-track Elektra soundtrack in All.",
+        "type": "Recording sessions"
+      }
+    ]
+  },
+  "43": {
+    "edition": "Casablanca · 1997 Rhino / Turner CD",
+    "release_source": "https://musicbrainz.org/release/66daf989-0227-451b-88c8-47edb65e2f6b",
+    "listing": [
+      {
+        "id": "album-43-1",
+        "song": "Main Title, Prologue",
+        "artist": "The Warner Bros. Studio Orchestra",
+        "rank": 43,
+        "movie": "Casablanca",
+        "position": 1,
+        "disc": 1,
+        "track": "1",
+        "duration": 320440,
+        "playedId": null,
+        "media": {
+          "spotify": {
+            "id": "4uKO8BPzrtLeJWc6wyk8du",
+            "url": "https://open.spotify.com/track/4uKO8BPzrtLeJWc6wyk8du"
+          }
+        }
+      },
+      {
+        "id": "album-43-2",
+        "song": "Medley: It Had to Be You / Shine",
+        "artist": "Dooley Wilson",
+        "rank": 43,
+        "movie": "Casablanca",
+        "position": 2,
+        "disc": 1,
+        "track": "2",
+        "duration": 122426,
+        "playedId": null,
+        "media": {
+          "spotify": {
+            "id": "7oVXTAp7sLsQUd1uTzJyvt",
+            "url": "https://open.spotify.com/track/7oVXTAp7sLsQUd1uTzJyvt"
+          }
+        }
+      },
+      {
+        "id": "album-43-3",
+        "song": "Knock on wood",
+        "artist": "Dooley Wilson",
+        "rank": 43,
+        "movie": "Casablanca",
+        "position": 3,
+        "disc": 1,
+        "track": "3",
+        "duration": 76533,
+        "playedId": null,
+        "media": {
+          "spotify": {
+            "id": "3T5Lb649Q6dkYO7oeojvCD",
+            "url": "https://open.spotify.com/track/3T5Lb649Q6dkYO7oeojvCD"
+          }
+        }
+      },
+      {
+        "id": "album-43-4",
+        "song": "Rick and Renault",
+        "artist": "Humphrey Bogart",
+        "rank": 43,
+        "movie": "Casablanca",
+        "position": 4,
+        "disc": 1,
+        "track": "4",
+        "duration": 71573,
+        "playedId": null,
+        "media": {
+          "spotify": {
+            "id": "7BSRUbQlpGGMmj4jxd67nD",
+            "url": "https://open.spotify.com/track/7BSRUbQlpGGMmj4jxd67nD"
+          }
+        }
+      },
+      {
+        "id": "album-43-5",
+        "song": "Arrival of Ilsa and Victor at Rick's",
+        "artist": "Ingrid Bergman",
+        "rank": 43,
+        "movie": "Casablanca",
+        "position": 5,
+        "disc": 1,
+        "track": "5",
+        "duration": 76293,
+        "playedId": null,
+        "media": {
+          "spotify": {
+            "id": "2m0OM4hfFOK4UxpXt8MwGI",
+            "url": "https://open.spotify.com/track/2m0OM4hfFOK4UxpXt8MwGI"
+          }
+        }
+      },
+      {
+        "id": "album-43-6",
+        "song": "Play it, Sam... Play \"As Time Goes By\"",
+        "artist": "Ingrid Bergman",
+        "rank": 43,
+        "movie": "Casablanca",
+        "position": 6,
+        "disc": 1,
+        "track": "6",
+        "duration": 298933,
+        "playedId": null,
+        "media": {
+          "spotify": {
+            "id": "1z3hEqfWdPvcr4vNiMmM1h",
+            "url": "https://open.spotify.com/track/1z3hEqfWdPvcr4vNiMmM1h"
+          }
+        }
+      },
+      {
+        "id": "album-43-7",
+        "song": "\"Of All The Gin Joints In All The Towns In All The World . . .\"",
+        "artist": "Humphrey Bogart",
+        "rank": 43,
+        "movie": "Casablanca",
+        "position": 7,
+        "disc": 1,
+        "track": "7",
+        "duration": 115133,
+        "playedId": null,
+        "media": {
+          "spotify": {
+            "id": "0ahmYaH4xUcP1g72ZZRFox",
+            "url": "https://open.spotify.com/track/0ahmYaH4xUcP1g72ZZRFox"
+          }
+        }
+      },
+      {
+        "id": "album-43-8",
+        "song": "Medley: Paris Montage",
+        "artist": "The Warner Bros. Studio Orchestra",
+        "rank": 43,
+        "movie": "Casablanca",
+        "position": 8,
+        "disc": 1,
+        "track": "8",
+        "duration": 228800,
+        "playedId": null,
+        "media": {
+          "spotify": {
+            "id": "1prZhukD3a97mfYZjGjk2D",
+            "url": "https://open.spotify.com/track/1prZhukD3a97mfYZjGjk2D"
+          }
+        }
+      },
+      {
+        "id": "album-43-9",
+        "song": "Medley: At La Belle Aurore",
+        "artist": "The Warner Bros. Studio Orchestra",
+        "rank": 43,
+        "movie": "Casablanca",
+        "position": 9,
+        "disc": 1,
+        "track": "9",
+        "duration": 283640,
+        "playedId": null,
+        "media": {
+          "spotify": {
+            "id": "2wbFnJD06mkGQtkb5HUT1o",
+            "url": "https://open.spotify.com/track/2wbFnJD06mkGQtkb5HUT1o"
+          }
+        }
+      },
+      {
+        "id": "album-43-10",
+        "song": "Ilsa Returns to Rick's",
+        "artist": "Ingrid Bergman",
+        "rank": 43,
+        "movie": "Casablanca",
+        "position": 10,
+        "disc": 1,
+        "track": "10",
+        "duration": 191826,
+        "playedId": null,
+        "media": {
+          "spotify": {
+            "id": "3Hoq08EmpC3OsRewVtiiYz",
+            "url": "https://open.spotify.com/track/3Hoq08EmpC3OsRewVtiiYz"
+          }
+        }
+      },
+      {
+        "id": "album-43-11",
+        "song": "Medley (Die Wacht Am Rhein, La Marseillaise)",
+        "artist": "The Warner Bros. Studio Orchestra",
+        "rank": 43,
+        "movie": "Casablanca",
+        "position": 11,
+        "disc": 1,
+        "track": "11",
+        "duration": 275066,
+        "playedId": null,
+        "media": {
+          "spotify": {
+            "id": "5HS7irZ8xbaSqamJCyFjWy",
+            "url": "https://open.spotify.com/track/5HS7irZ8xbaSqamJCyFjWy"
+          }
+        }
+      },
+      {
+        "id": "album-43-12",
+        "song": "Ilsa Demands the Letters",
+        "artist": "Ingrid Bergman",
+        "rank": 43,
+        "movie": "Casablanca",
+        "position": 12,
+        "disc": 1,
+        "track": "12",
+        "duration": 219400,
+        "playedId": null,
+        "media": {
+          "spotify": {
+            "id": "0D3P367dxVgfbAO0o233rI",
+            "url": "https://open.spotify.com/track/0D3P367dxVgfbAO0o233rI"
+          }
+        }
+      },
+      {
+        "id": "album-43-13",
+        "song": "Rick Confronts Ilsa and Laszlo",
+        "artist": "Ingrid Bergman",
+        "rank": 43,
+        "movie": "Casablanca",
+        "position": 13,
+        "disc": 1,
+        "track": "13",
+        "duration": 143906,
+        "playedId": null,
+        "media": {
+          "spotify": {
+            "id": "1y6mjHiyMhtQEV1VnLeEVZ",
+            "url": "https://open.spotify.com/track/1y6mjHiyMhtQEV1VnLeEVZ"
+          }
+        }
+      },
+      {
+        "id": "album-43-14",
+        "song": "Airport Finale, \"Here's looking at you, kid...\"",
+        "artist": "Ingrid Bergman",
+        "rank": 43,
+        "movie": "Casablanca",
+        "position": 14,
+        "disc": 1,
+        "track": "14",
+        "duration": 400266,
+        "playedId": null,
+        "media": {
+          "spotify": {
+            "id": "3Ij1a9jBlUrNpkgHNT1TL4",
+            "url": "https://open.spotify.com/track/3Ij1a9jBlUrNpkgHNT1TL4"
+          }
+        }
+      },
+      {
+        "id": "album-43-15",
+        "song": "Medley: Shine / It Had to Be You",
+        "artist": "The Warner Bros. Studio Orchestra",
+        "rank": 43,
+        "movie": "Casablanca",
+        "position": 15,
+        "disc": 1,
+        "track": "15",
+        "duration": 140666,
+        "playedId": null,
+        "media": {
+          "spotify": {
+            "id": "4Vd55FimhqspMaAsGFF8yV",
+            "url": "https://open.spotify.com/track/4Vd55FimhqspMaAsGFF8yV"
+          }
+        }
+      },
+      {
+        "id": "album-43-16",
+        "song": "Dat's What Noah Done",
+        "artist": "Dooley Wilson",
+        "rank": 43,
+        "movie": "Casablanca",
+        "position": 16,
+        "disc": 1,
+        "track": "16",
+        "duration": 80933,
+        "playedId": null,
+        "media": {
+          "spotify": {
+            "id": "78sQBmYXPha2MeKjEzZHAK",
+            "url": "https://open.spotify.com/track/78sQBmYXPha2MeKjEzZHAK"
+          }
+        }
+      },
+      {
+        "id": "album-43-17",
+        "song": "Knock on Wood",
+        "artist": "Dooley Wilson",
+        "rank": 43,
+        "movie": "Casablanca",
+        "position": 17,
+        "disc": 1,
+        "track": "17",
+        "duration": 83893,
+        "playedId": null,
+        "media": {
+          "spotify": {
+            "id": "3iULzsWhpopz4UHzELBomM",
+            "url": "https://open.spotify.com/track/3iULzsWhpopz4UHzELBomM"
+          }
+        }
+      },
+      {
+        "id": "album-43-18",
+        "song": "Medley (Ilsa Returns, As Time Goes By)",
+        "artist": "The Warner Bros. Studio Orchestra",
+        "rank": 43,
+        "movie": "Casablanca",
+        "position": 18,
+        "disc": 1,
+        "track": "18",
+        "duration": 193000,
+        "playedId": null,
+        "media": {
+          "spotify": {
+            "id": "74TtojWj3rgGAdHZn7zEQo",
+            "url": "https://open.spotify.com/track/74TtojWj3rgGAdHZn7zEQo"
+          }
+        }
+      },
+      {
+        "id": "album-43-19",
+        "song": "Medley (Laszlo, As Time Goes By, Orders)",
+        "artist": "The Warner Bros. Studio Orchestra",
+        "rank": 43,
+        "movie": "Casablanca",
+        "position": 19,
+        "disc": 1,
+        "track": "19",
+        "duration": 379666,
+        "playedId": null,
+        "media": {
+          "spotify": {
+            "id": "0wlSJS0HLZ5msbiwH6sT6m",
+            "url": "https://open.spotify.com/track/0wlSJS0HLZ5msbiwH6sT6m"
+          }
+        }
+      },
+      {
+        "id": "album-43-20",
+        "song": "As Time Goes By (Complete vocal)",
+        "artist": "Dooley Wilson",
+        "rank": 43,
+        "movie": "Casablanca",
+        "position": 20,
+        "disc": 1,
+        "track": "20",
+        "duration": 164600,
+        "playedId": null,
+        "media": {
+          "spotify": {
+            "id": "5X0M16GjlZYN1WjPNzerb5",
+            "url": "https://open.spotify.com/track/5X0M16GjlZYN1WjPNzerb5"
+          }
+        }
+      }
+    ],
+    "apple_alternate": {
+      "url": "https://music.apple.com/us/album/casablanca-original-motion-picture-soundtrack/1455697813",
+      "title": "Casablanca (Original Motion Picture Soundtrack)",
+      "note": "All 20 tracks returned by Apple follow the same program as the Rhino CD and Spotify. Apple declares 21 tracks, and the extra entry is unverified."
+    },
+    "album_links": {
+      "spotify": {
+        "url": "https://open.spotify.com/album/61pUrUqSnYMZxqhRMhWGuD"
+      }
+    },
+    "other_releases": [
+      {
+        "url": "https://music.apple.com/us/album/casablanca-original-motion-picture-soundtrack/1455697813",
+        "title": "Casablanca (Original Motion Picture Soundtrack)",
+        "note": "All 20 tracks returned by Apple follow the same program as the Rhino CD and Spotify. Apple declares 21 tracks, and the extra entry is unverified.",
+        "type": "Digital soundtrack edition"
+      }
+    ]
+  },
+  "60": {
+    "edition": "Forrest Gump: The Soundtrack · 1994 Epic Soundtrax 2-CD",
+    "release_source": "https://musicbrainz.org/release/f79349b9-19e1-3bde-b1bb-890884379318",
+    "listing": [
+      {
+        "id": "album-60-1",
+        "song": "Hound Dog",
+        "artist": "Elvis Presley",
+        "rank": 60,
+        "movie": "Forrest Gump",
+        "position": 1,
+        "disc": 1,
+        "track": "1",
+        "duration": 138493,
+        "playedId": null,
+        "media": {}
+      },
+      {
+        "id": "album-60-2",
+        "song": "Rebel Rouser",
+        "artist": "Duane Eddy",
+        "rank": 60,
+        "movie": "Forrest Gump",
+        "position": 2,
+        "disc": 1,
+        "track": "2",
+        "duration": 144840,
+        "playedId": null,
+        "media": {}
+      },
+      {
+        "id": "album-60-3",
+        "song": "(I Don’t Know Why) But I Do",
+        "artist": "Clarence “Frogman” Henry",
+        "rank": 60,
+        "movie": "Forrest Gump",
+        "position": 3,
+        "disc": 1,
+        "track": "3",
+        "duration": 141693,
+        "playedId": null,
+        "media": {}
+      },
+      {
+        "id": "album-60-4",
+        "song": "Walk Right In",
+        "artist": "The Rooftop Singers",
+        "rank": 60,
+        "movie": "Forrest Gump",
+        "position": 4,
+        "disc": 1,
+        "track": "4",
+        "duration": 155240,
+        "playedId": null,
+        "media": {}
+      },
+      {
+        "id": "album-60-5",
+        "song": "Land of 1000 Dances",
+        "artist": "Wilson Pickett",
+        "rank": 60,
+        "movie": "Forrest Gump",
+        "position": 5,
+        "disc": 1,
+        "track": "5",
+        "duration": 145960,
+        "playedId": null,
+        "media": {}
+      },
+      {
+        "id": "album-60-6",
+        "song": "Blowin’ in the Wind",
+        "artist": "Joan Baez",
+        "rank": 60,
+        "movie": "Forrest Gump",
+        "position": 6,
+        "disc": 1,
+        "track": "6",
+        "duration": 158733,
+        "playedId": null,
+        "media": {}
+      },
+      {
+        "id": "album-60-7",
+        "song": "Fortunate Son",
+        "artist": "Creedence Clearwater Revival",
+        "rank": 60,
+        "movie": "Forrest Gump",
+        "position": 7,
+        "disc": 1,
+        "track": "7",
+        "duration": 141400,
+        "playedId": null,
+        "media": {}
+      },
+      {
+        "id": "album-60-8",
+        "song": "I Can’t Help Myself (Sugar Pie Honey Bunch)",
+        "artist": "Four Tops",
+        "rank": 60,
+        "movie": "Forrest Gump",
+        "position": 8,
+        "disc": 1,
+        "track": "8",
+        "duration": 163706,
+        "playedId": null,
+        "media": {}
+      },
+      {
+        "id": "album-60-9",
+        "song": "Respect",
+        "artist": "Aretha Franklin",
+        "rank": 60,
+        "movie": "Forrest Gump",
+        "position": 9,
+        "disc": 1,
+        "track": "9",
+        "duration": 149426,
+        "playedId": null,
+        "media": {}
+      },
+      {
+        "id": "album-60-10",
+        "song": "Rainy Day Women #12 & 35",
+        "artist": "Bob Dylan",
+        "rank": 60,
+        "movie": "Forrest Gump",
+        "position": 10,
+        "disc": 1,
+        "track": "10",
+        "duration": 277840,
+        "playedId": null,
+        "media": {}
+      },
+      {
+        "id": "album-60-11",
+        "song": "Sloop John B",
+        "artist": "The Beach Boys",
+        "rank": 60,
+        "movie": "Forrest Gump",
+        "position": 11,
+        "disc": 1,
+        "track": "11",
+        "duration": 177666,
+        "playedId": null,
+        "media": {}
+      },
+      {
+        "id": "album-60-12",
+        "song": "California Dreamin’",
+        "artist": "The Mamas & the Papas",
+        "rank": 60,
+        "movie": "Forrest Gump",
+        "position": 12,
+        "disc": 1,
+        "track": "12",
+        "duration": 161560,
+        "playedId": null,
+        "media": {}
+      },
+      {
+        "id": "album-60-13",
+        "song": "For What It’s Worth",
+        "artist": "Buffalo Springfield",
+        "rank": 60,
+        "movie": "Forrest Gump",
+        "position": 13,
+        "disc": 1,
+        "track": "13",
+        "duration": 160533,
+        "playedId": null,
+        "media": {}
+      },
+      {
+        "id": "album-60-14",
+        "song": "What the World Needs Now Is Love",
+        "artist": "Jackie DeShannon",
+        "rank": 60,
+        "movie": "Forrest Gump",
+        "position": 14,
+        "disc": 1,
+        "track": "14",
+        "duration": 194266,
+        "playedId": null,
+        "media": {}
+      },
+      {
+        "id": "album-60-15",
+        "song": "Break On Through (to the Other Side)",
+        "artist": "The Doors",
+        "rank": 60,
+        "movie": "Forrest Gump",
+        "position": 15,
+        "disc": 1,
+        "track": "15",
+        "duration": 149866,
+        "playedId": null,
+        "media": {}
+      },
+      {
+        "id": "album-60-16",
+        "song": "Mrs. Robinson",
+        "artist": "Simon & Garfunkel",
+        "rank": 60,
+        "movie": "Forrest Gump",
+        "position": 16,
+        "disc": 1,
+        "track": "16",
+        "duration": 231306,
+        "playedId": null,
+        "media": {}
+      },
+      {
+        "id": "album-60-17",
+        "song": "Volunteers",
+        "artist": "Jefferson Airplane",
+        "rank": 60,
+        "movie": "Forrest Gump",
+        "position": 17,
+        "disc": 2,
+        "track": "1",
+        "duration": 128133,
+        "playedId": null,
+        "media": {}
+      },
+      {
+        "id": "album-60-18",
+        "song": "Let’s Get Together",
+        "artist": "The Youngbloods",
+        "rank": 60,
+        "movie": "Forrest Gump",
+        "position": 18,
+        "disc": 2,
+        "track": "2",
+        "duration": 279226,
+        "playedId": null,
+        "media": {}
+      },
+      {
+        "id": "album-60-19",
+        "song": "San Francisco (Be Sure to Wear Some Flowers in Your Hair)",
+        "artist": "Scott McKenzie",
+        "rank": 60,
+        "movie": "Forrest Gump",
+        "position": 19,
+        "disc": 2,
+        "track": "3",
+        "duration": 181573,
+        "playedId": null,
+        "media": {}
+      },
+      {
+        "id": "album-60-20",
+        "song": "Turn! Turn! Turn! (To Everything There Is a Season)",
+        "artist": "The Byrds",
+        "rank": 60,
+        "movie": "Forrest Gump",
+        "position": 20,
+        "disc": 2,
+        "track": "4",
+        "duration": 237400,
+        "playedId": null,
+        "media": {}
+      },
+      {
+        "id": "album-60-21",
+        "song": "Medley: Aquarius / Let the Sunshine In",
+        "artist": "The 5th Dimension",
+        "rank": 60,
+        "movie": "Forrest Gump",
+        "position": 21,
+        "disc": 2,
+        "track": "5",
+        "duration": 289893,
+        "playedId": null,
+        "media": {}
+      },
+      {
+        "id": "album-60-22",
+        "song": "Everybody’s Talkin’",
+        "artist": "Harry Nilsson",
+        "rank": 60,
+        "movie": "Forrest Gump",
+        "position": 22,
+        "disc": 2,
+        "track": "6",
+        "duration": 166133,
+        "playedId": null,
+        "media": {}
+      },
+      {
+        "id": "album-60-23",
+        "song": "Joy to the World",
+        "artist": "Three Dog Night",
+        "rank": 60,
+        "movie": "Forrest Gump",
+        "position": 23,
+        "disc": 2,
+        "track": "7",
+        "duration": 199040,
+        "playedId": null,
+        "media": {}
+      },
+      {
+        "id": "album-60-24",
+        "song": "Stoned Love",
+        "artist": "The Supremes",
+        "rank": 60,
+        "movie": "Forrest Gump",
+        "position": 24,
+        "disc": 2,
+        "track": "8",
+        "duration": 181800,
+        "playedId": null,
+        "media": {}
+      },
+      {
+        "id": "album-60-25",
+        "song": "Raindrops Keep Falling on My Head",
+        "artist": "B.J. Thomas",
+        "rank": 60,
+        "movie": "Forrest Gump",
+        "position": 25,
+        "disc": 2,
+        "track": "9",
+        "duration": 182800,
+        "playedId": null,
+        "media": {}
+      },
+      {
+        "id": "album-60-26",
+        "song": "Mr. President (Have Pity on the Working Man)",
+        "artist": "Randy Newman",
+        "rank": 60,
+        "movie": "Forrest Gump",
+        "position": 26,
+        "disc": 2,
+        "track": "10",
+        "duration": 167960,
+        "playedId": null,
+        "media": {}
+      },
+      {
+        "id": "album-60-27",
+        "song": "Sweet Home Alabama",
+        "artist": "Lynyrd Skynyrd",
+        "rank": 60,
+        "movie": "Forrest Gump",
+        "position": 27,
+        "disc": 2,
+        "track": "11",
+        "duration": 285066,
+        "playedId": null,
+        "media": {}
+      },
+      {
+        "id": "album-60-28",
+        "song": "It Keeps You Runnin’",
+        "artist": "The Doobie Brothers",
+        "rank": 60,
+        "movie": "Forrest Gump",
+        "position": 28,
+        "disc": 2,
+        "track": "12",
+        "duration": 261533,
+        "playedId": null,
+        "media": {}
+      },
+      {
+        "id": "album-60-29",
+        "song": "I’ve Got to Use My Imagination",
+        "artist": "Gladys Knight & the Pips",
+        "rank": 60,
+        "movie": "Forrest Gump",
+        "position": 29,
+        "disc": 2,
+        "track": "13",
+        "duration": 211866,
+        "playedId": null,
+        "media": {}
+      },
+      {
+        "id": "album-60-30",
+        "song": "On the Road Again",
+        "artist": "Willie Nelson",
+        "rank": 60,
+        "movie": "Forrest Gump",
+        "position": 30,
+        "disc": 2,
+        "track": "14",
+        "duration": 152906,
+        "playedId": null,
+        "media": {}
+      },
+      {
+        "id": "album-60-31",
+        "song": "Against the Wind",
+        "artist": "Bob Seger & the Silver Bullet Band",
+        "rank": 60,
+        "movie": "Forrest Gump",
+        "position": 31,
+        "disc": 2,
+        "track": "15",
+        "duration": 336000,
+        "playedId": null,
+        "media": {}
+      },
+      {
+        "id": "album-60-32",
+        "song": "Forrest Gump Suite",
+        "artist": "Alan Silvestri",
+        "rank": 60,
+        "movie": "Forrest Gump",
+        "position": 32,
+        "disc": 2,
+        "track": "16",
+        "duration": 530093,
+        "playedId": null,
+        "media": {}
+      }
+    ],
+    "apple_alternate": {
+      "url": "https://music.apple.com/us/album/forrest-gump-the-soundtrack/418556875",
+      "title": "Forrest Gump (The Soundtrack)",
+      "note": "Apple declares 34 tracks and returned 11 in the catalog lookup. All shows the 32-track Epic edition."
+    },
+    "other_releases": [
+      {
+        "url": "https://music.apple.com/us/album/forrest-gump-the-soundtrack/418556875",
+        "title": "Forrest Gump (The Soundtrack)",
+        "note": "Apple declares 34 tracks and returned 11 in the catalog lookup. All shows the 32-track Epic edition.",
+        "type": "Expanded song soundtrack"
+      }
+    ]
+  },
+  "81": {
+    "edition": "Good Will Hunting: Music From the Miramax Motion Picture · 1997 Capitol / Miramax CD",
+    "release_source": "https://musicbrainz.org/release/7b3f6e54-fd5a-4e4e-a7e5-039b74237030",
+    "listing": [
+      {
+        "id": "album-81-1",
+        "song": "Between the Bars (orchestral)",
+        "artist": "Elliott Smith",
+        "rank": 81,
+        "movie": "Good Will Hunting",
+        "position": 1,
+        "disc": 1,
+        "track": "1",
+        "duration": 69200,
+        "playedId": null,
+        "media": {}
+      },
+      {
+        "id": "album-81-2",
+        "song": "As the Rain",
+        "artist": "Jeb Loy Nichols",
+        "rank": 81,
+        "movie": "Good Will Hunting",
+        "position": 2,
+        "disc": 1,
+        "track": "2",
+        "duration": 291293,
+        "playedId": null,
+        "media": {
+          "spotify": {
+            "id": "2a1RVUvvqloq8ePmCdhONB",
+            "url": "https://open.spotify.com/track/2a1RVUvvqloq8ePmCdhONB"
+          }
+        }
+      },
+      {
+        "id": "album-81-3",
+        "song": "Angeles",
+        "artist": "Elliott Smith",
+        "rank": 81,
+        "movie": "Good Will Hunting",
+        "position": 3,
+        "disc": 1,
+        "track": "3",
+        "duration": 175506,
+        "playedId": null,
+        "media": {
+          "spotify": {
+            "id": "5J2W8qetcsH5O2Qs8XBWLr",
+            "url": "https://open.spotify.com/track/5J2W8qetcsH5O2Qs8XBWLr"
+          }
+        }
+      },
+      {
+        "id": "album-81-4",
+        "song": "No Name #3",
+        "artist": "Elliott Smith",
+        "rank": 81,
+        "movie": "Good Will Hunting",
+        "position": 4,
+        "disc": 1,
+        "track": "4",
+        "duration": 190293,
+        "playedId": null,
+        "media": {
+          "spotify": {
+            "id": "67k1ZGMHC4ZHSlg6GQfMWT",
+            "url": "https://open.spotify.com/track/67k1ZGMHC4ZHSlg6GQfMWT"
+          }
+        }
+      },
+      {
+        "id": "album-81-5",
+        "song": "Fisherman’s Blues",
+        "artist": "The Waterboys",
+        "rank": 81,
+        "movie": "Good Will Hunting",
+        "position": 5,
+        "disc": 1,
+        "track": "5",
+        "duration": 259266,
+        "playedId": null,
+        "media": {
+          "spotify": {
+            "id": "2suU6cT9vlT5DFGLaJaon1",
+            "url": "https://open.spotify.com/track/2suU6cT9vlT5DFGLaJaon1"
+          }
+        }
+      },
+      {
+        "id": "album-81-6",
+        "song": "Why Do I Lie?",
+        "artist": "Luscious Jackson",
+        "rank": 81,
+        "movie": "Good Will Hunting",
+        "position": 6,
+        "disc": 1,
+        "track": "6",
+        "duration": 207466,
+        "playedId": null,
+        "media": {}
+      },
+      {
+        "id": "album-81-7",
+        "song": "Will Hunting (main titles)",
+        "artist": "Danny Elfman",
+        "rank": 81,
+        "movie": "Good Will Hunting",
+        "position": 7,
+        "disc": 1,
+        "track": "7",
+        "duration": 161373,
+        "playedId": null,
+        "media": {
+          "spotify": {
+            "id": "1RKrYDG8ZGK4t8s5DdO4zX",
+            "url": "https://open.spotify.com/track/1RKrYDG8ZGK4t8s5DdO4zX"
+          }
+        }
+      },
+      {
+        "id": "album-81-8",
+        "song": "Between the Bars",
+        "artist": "Elliott Smith",
+        "rank": 81,
+        "movie": "Good Will Hunting",
+        "position": 8,
+        "disc": 1,
+        "track": "8",
+        "duration": 141400,
+        "playedId": null,
+        "media": {
+          "spotify": {
+            "id": "3eLY8xMeyeJqlUG2UPcdEw",
+            "url": "https://open.spotify.com/track/3eLY8xMeyeJqlUG2UPcdEw"
+          }
+        }
+      },
+      {
+        "id": "album-81-9",
+        "song": "Say Yes",
+        "artist": "Elliott Smith",
+        "rank": 81,
+        "movie": "Good Will Hunting",
+        "position": 9,
+        "disc": 1,
+        "track": "9",
+        "duration": 135200,
+        "playedId": null,
+        "media": {
+          "spotify": {
+            "id": "18TMc6shYUU4kcjTMssmTh",
+            "url": "https://open.spotify.com/track/18TMc6shYUU4kcjTMssmTh"
+          }
+        }
+      },
+      {
+        "id": "album-81-10",
+        "song": "Baker Street",
+        "artist": "Gerry Rafferty",
+        "rank": 81,
+        "movie": "Good Will Hunting",
+        "position": 10,
+        "disc": 1,
+        "track": "10",
+        "duration": 248333,
+        "playedId": null,
+        "media": {}
+      },
+      {
+        "id": "album-81-11",
+        "song": "Somebody’s Baby",
+        "artist": "Andru Donalds",
+        "rank": 81,
+        "movie": "Good Will Hunting",
+        "position": 11,
+        "disc": 1,
+        "track": "11",
+        "duration": 190466,
+        "playedId": null,
+        "media": {
+          "spotify": {
+            "id": "4aWGYG5PZCFcE2BQGBpx9w",
+            "url": "https://open.spotify.com/track/4aWGYG5PZCFcE2BQGBpx9w"
+          }
+        }
+      },
+      {
+        "id": "album-81-12",
+        "song": "Boys Better",
+        "artist": "The Dandy Warhols",
+        "rank": 81,
+        "movie": "Good Will Hunting",
+        "position": 12,
+        "disc": 1,
+        "track": "12",
+        "duration": 272426,
+        "playedId": null,
+        "media": {
+          "spotify": {
+            "id": "1dHCZD3bmjyz4DY80Pi3Wo",
+            "url": "https://open.spotify.com/track/1dHCZD3bmjyz4DY80Pi3Wo"
+          }
+        }
+      },
+      {
+        "id": "album-81-13",
+        "song": "How Can You Mend a Broken Heart",
+        "artist": "Al Green",
+        "rank": 81,
+        "movie": "Good Will Hunting",
+        "position": 13,
+        "disc": 1,
+        "track": "13",
+        "duration": 378306,
+        "playedId": null,
+        "media": {
+          "spotify": {
+            "id": "6WSvNQtN6B3MfCvPfUDzWM",
+            "url": "https://open.spotify.com/track/6WSvNQtN6B3MfCvPfUDzWM"
+          }
+        }
+      },
+      {
+        "id": "album-81-14",
+        "song": "Miss Misery",
+        "artist": "Elliott Smith",
+        "rank": 81,
+        "movie": "Good Will Hunting",
+        "position": 14,
+        "disc": 1,
+        "track": "14",
+        "duration": 192293,
+        "playedId": null,
+        "media": {
+          "spotify": {
+            "id": "4JBXUmExK3GS7X4RuUKCyt",
+            "url": "https://open.spotify.com/track/4JBXUmExK3GS7X4RuUKCyt"
+          }
+        }
+      },
+      {
+        "id": "album-81-15",
+        "song": "Weepy Donuts",
+        "artist": "Danny Elfman",
+        "rank": 81,
+        "movie": "Good Will Hunting",
+        "position": 15,
+        "disc": 1,
+        "track": "15",
+        "duration": 228933,
+        "playedId": null,
+        "media": {
+          "spotify": {
+            "id": "5r3WuGign5rbwElvahdyoq",
+            "url": "https://open.spotify.com/track/5r3WuGign5rbwElvahdyoq"
+          }
+        }
+      }
+    ],
+    "apple_alternate": {
+      "url": "https://music.apple.com/us/album/good-will-hunting-original-motion-picture-score/1443513971",
+      "title": "Good Will Hunting (Original Motion Picture Score)",
+      "note": "Apple links to Danny Elfman’s score. All shows the separate 15-track song soundtrack."
+    },
+    "album_links": {
+      "spotify": {
+        "url": "https://open.spotify.com/album/7EX07sDFRX9g2RRlXJB3dN"
+      }
+    },
+    "other_releases": [
+      {
+        "url": "https://music.apple.com/us/album/good-will-hunting-original-motion-picture-score/1443513971",
+        "title": "Good Will Hunting (Original Motion Picture Score)",
+        "note": "Apple links to Danny Elfman’s score. All shows the separate 15-track song soundtrack.",
+        "type": "Original score"
+      }
+    ]
+  },
+  "91": {
+    "edition": "Office Space: The Motion Picture Soundtrack · 1999 Interscope CD",
+    "release_source": "https://musicbrainz.org/release/9b129c40-d403-4fd9-849e-c484b9e8255f",
+    "listing": [
+      {
+        "id": "album-91-1",
+        "song": "Shove This Jay-Oh-Bee",
+        "artist": "Canibus",
+        "rank": 91,
+        "movie": "Office Space",
+        "position": 1,
+        "disc": 1,
+        "track": "1",
+        "duration": 261000,
+        "playedId": null,
+        "media": {}
+      },
+      {
+        "id": "album-91-2",
+        "song": "Get Dis Money",
+        "artist": "Slum Village",
+        "rank": 91,
+        "movie": "Office Space",
+        "position": 2,
+        "disc": 1,
+        "track": "2",
+        "duration": 216000,
+        "playedId": null,
+        "media": {}
+      },
+      {
+        "id": "album-91-3",
+        "song": "Get Off My Elevator",
+        "artist": "Kool Keith",
+        "rank": 91,
+        "movie": "Office Space",
+        "position": 3,
+        "disc": 1,
+        "track": "3",
+        "duration": 226000,
+        "playedId": null,
+        "media": {}
+      },
+      {
+        "id": "album-91-4",
+        "song": "Big Boss Man",
+        "artist": "Junior Reid",
+        "rank": 91,
+        "movie": "Office Space",
+        "position": 4,
+        "disc": 1,
+        "track": "4",
+        "duration": 226000,
+        "playedId": null,
+        "media": {}
+      },
+      {
+        "id": "album-91-5",
+        "song": "9-5",
+        "artist": "Lisa Stone",
+        "rank": 91,
+        "movie": "Office Space",
+        "position": 5,
+        "disc": 1,
+        "track": "5",
+        "duration": 220000,
+        "playedId": null,
+        "media": {}
+      },
+      {
+        "id": "album-91-6",
+        "song": "Down for Whatever",
+        "artist": "Ice Cube",
+        "rank": 91,
+        "movie": "Office Space",
+        "position": 6,
+        "disc": 1,
+        "track": "6",
+        "duration": 280000,
+        "playedId": null,
+        "media": {}
+      },
+      {
+        "id": "album-91-7",
+        "song": "Damn It Feels Good to Be a Gangsta",
+        "artist": "Geto Boys",
+        "rank": 91,
+        "movie": "Office Space",
+        "position": 7,
+        "disc": 1,
+        "track": "7",
+        "duration": 309000,
+        "playedId": null,
+        "media": {}
+      },
+      {
+        "id": "album-91-8",
+        "song": "Home",
+        "artist": "Blackman",
+        "rank": 91,
+        "movie": "Office Space",
+        "position": 8,
+        "disc": 1,
+        "track": "8",
+        "duration": 261000,
+        "playedId": null,
+        "media": {}
+      },
+      {
+        "id": "album-91-9",
+        "song": "No Tears",
+        "artist": "Scarface",
+        "rank": 91,
+        "movie": "Office Space",
+        "position": 9,
+        "disc": 1,
+        "track": "9",
+        "duration": 147000,
+        "playedId": null,
+        "media": {}
+      },
+      {
+        "id": "album-91-10",
+        "song": "Still",
+        "artist": "Geto Boys",
+        "rank": 91,
+        "movie": "Office Space",
+        "position": 10,
+        "disc": 1,
+        "track": "10",
+        "duration": 243000,
+        "playedId": null,
+        "media": {}
+      },
+      {
+        "id": "album-91-11",
+        "song": "Mambo 8",
+        "artist": "Pérez Prado",
+        "rank": 91,
+        "movie": "Office Space",
+        "position": 11,
+        "disc": 1,
+        "track": "11",
+        "duration": 126000,
+        "playedId": null,
+        "media": {}
+      },
+      {
+        "id": "album-91-12",
+        "song": "Peanut Vendor",
+        "artist": "Pérez Prado",
+        "rank": 91,
+        "movie": "Office Space",
+        "position": 12,
+        "disc": 1,
+        "track": "12",
+        "duration": 159000,
+        "playedId": null,
+        "media": {}
+      }
+    ]
+  },
+  "58": {
+    "edition": "National Lampoon's Animal House (Original Motion Picture Soundtrack) · Apple edition",
+    "album_links": {
+      "applemusic": {
+        "id": "1440843085",
+        "url": "https://music.apple.com/us/album/national-lampoons-animal-house-original-motion-picture/1440843085?uo=4"
+      }
+    },
+    "album_art": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/1c/28/19/1c2819f1-3655-b806-55e8-9d00c0905c32/00602547910691.rgb.jpg/100x100bb.jpg",
+    "apple_coverage": {
+      "total": 14,
+      "playable": 0,
+      "unknown": 0
+    },
+    "listing": [
+      {
+        "id": "album-58-1",
+        "song": "Faber College Theme",
+        "artist": "Elmer Bernstein",
+        "rank": 58,
+        "movie": "Animal House",
+        "position": 1,
+        "disc": 1,
+        "track": 1,
+        "duration": 35267,
+        "playedId": null,
+        "media": {
+          "applemusic": {
+            "id": "1440843581",
+            "url": "https://music.apple.com/us/album/faber-college-theme/1440843085?i=1440843581&uo=4"
+          }
+        }
+      },
+      {
+        "id": "album-58-2",
+        "song": "Louie, Louie",
+        "artist": "John Belushi",
+        "rank": 58,
+        "movie": "Animal House",
+        "position": 2,
+        "disc": 1,
+        "track": 2,
+        "duration": 175667,
+        "playedId": null,
+        "media": {
+          "applemusic": {
+            "id": "1440843600",
+            "url": "https://music.apple.com/us/album/louie-louie/1440843085?i=1440843600&uo=4"
+          }
+        }
+      },
+      {
+        "id": "album-58-3",
+        "song": "Twistin' the Night Away",
+        "artist": "Sam Cooke",
+        "rank": 58,
+        "movie": "Animal House",
+        "position": 3,
+        "disc": 1,
+        "track": 3,
+        "duration": 158933,
+        "playedId": null,
+        "media": {
+          "applemusic": {
+            "id": "1440843762",
+            "url": "https://music.apple.com/us/album/twistin-the-night-away/1440843085?i=1440843762&uo=4"
+          }
+        }
+      },
+      {
+        "id": "album-58-4",
+        "song": "Tossin' and Turnin'",
+        "artist": "Bobby Lewis",
+        "rank": 58,
+        "movie": "Animal House",
+        "position": 4,
+        "disc": 1,
+        "track": 4,
+        "duration": 169427,
+        "playedId": null,
+        "media": {
+          "applemusic": {
+            "id": "1440843771",
+            "url": "https://music.apple.com/us/album/tossin-and-turnin/1440843085?i=1440843771&uo=4"
+          }
+        }
+      },
+      {
+        "id": "album-58-5",
+        "song": "Shama Lama Ding Dong",
+        "artist": "Lloyd Williams",
+        "rank": 58,
+        "movie": "Animal House",
+        "position": 5,
+        "disc": 1,
+        "track": 5,
+        "duration": 168200,
+        "playedId": null,
+        "media": {
+          "applemusic": {
+            "id": "1440843782",
+            "url": "https://music.apple.com/us/album/shama-lama-ding-dong/1440843085?i=1440843782&uo=4"
+          }
+        }
+      },
+      {
+        "id": "album-58-6",
+        "song": "Hey Paula",
+        "artist": "Paul & Paula",
+        "rank": 58,
+        "movie": "Animal House",
+        "position": 6,
+        "disc": 1,
+        "track": 6,
+        "duration": 167000,
+        "playedId": null,
+        "media": {
+          "applemusic": {
+            "id": "1440843911",
+            "url": "https://music.apple.com/us/album/hey-paula/1440843085?i=1440843911&uo=4"
+          }
+        }
+      },
+      {
+        "id": "album-58-7",
+        "song": "Animal House",
+        "artist": "Stephen Bishop",
+        "rank": 58,
+        "movie": "Animal House",
+        "position": 7,
+        "disc": 1,
+        "track": 7,
+        "duration": 220800,
+        "playedId": null,
+        "media": {
+          "applemusic": {
+            "id": "1440843914",
+            "url": "https://music.apple.com/us/album/animal-house/1440843085?i=1440843914&uo=4"
+          }
+        }
+      },
+      {
+        "id": "album-58-8",
+        "song": "Intro",
+        "artist": "Steve Bishop",
+        "rank": 58,
+        "movie": "Animal House",
+        "position": 8,
+        "disc": 1,
+        "track": 8,
+        "duration": 49173,
+        "playedId": null,
+        "media": {
+          "applemusic": {
+            "id": "1440843918",
+            "url": "https://music.apple.com/us/album/intro/1440843085?i=1440843918&uo=4"
+          }
+        }
+      },
+      {
+        "id": "album-58-9",
+        "song": "Money (That's What I Want)",
+        "artist": "John Belushi",
+        "rank": 58,
+        "movie": "Animal House",
+        "position": 9,
+        "disc": 1,
+        "track": 9,
+        "duration": 150533,
+        "playedId": null,
+        "media": {
+          "applemusic": {
+            "id": "1440843923",
+            "url": "https://music.apple.com/us/album/money-thats-what-i-want/1440843085?i=1440843923&uo=4"
+          }
+        }
+      },
+      {
+        "id": "album-58-10",
+        "song": "Let's Dance",
+        "artist": "Chris Montez",
+        "rank": 58,
+        "movie": "Animal House",
+        "position": 10,
+        "disc": 1,
+        "track": 10,
+        "duration": 147627,
+        "playedId": null,
+        "media": {
+          "applemusic": {
+            "id": "1440843929",
+            "url": "https://music.apple.com/us/album/lets-dance/1440843085?i=1440843929&uo=4"
+          }
+        }
+      },
+      {
+        "id": "album-58-11",
+        "song": "Dream Girl",
+        "artist": "Stephen Bishop",
+        "rank": 58,
+        "movie": "Animal House",
+        "position": 11,
+        "disc": 1,
+        "track": 11,
+        "duration": 274333,
+        "playedId": null,
+        "media": {
+          "applemusic": {
+            "id": "1440843934",
+            "url": "https://music.apple.com/us/album/dream-girl/1440843085?i=1440843934&uo=4"
+          }
+        }
+      },
+      {
+        "id": "album-58-12",
+        "song": "(What a) Wonderful World",
+        "artist": "Sam Cooke",
+        "rank": 58,
+        "movie": "Animal House",
+        "position": 12,
+        "disc": 1,
+        "track": 12,
+        "duration": 125840,
+        "playedId": null,
+        "media": {
+          "applemusic": {
+            "id": "1440843938",
+            "url": "https://music.apple.com/us/album/what-a-wonderful-world/1440843085?i=1440843938&uo=4"
+          }
+        }
+      },
+      {
+        "id": "album-58-13",
+        "song": "Shout",
+        "artist": "Lloyd Williams",
+        "rank": 58,
+        "movie": "Animal House",
+        "position": 13,
+        "disc": 1,
+        "track": 13,
+        "duration": 265587,
+        "playedId": null,
+        "media": {
+          "applemusic": {
+            "id": "1440844186",
+            "url": "https://music.apple.com/us/album/shout/1440843085?i=1440844186&uo=4"
+          }
+        }
+      },
+      {
+        "id": "album-58-14",
+        "song": "Faber College Theme (Reprise)",
+        "artist": "Elmer Bernstein",
+        "rank": 58,
+        "movie": "Animal House",
+        "position": 14,
+        "disc": 1,
+        "track": 14,
+        "duration": 112293,
+        "playedId": null,
+        "media": {
+          "applemusic": {
+            "id": "1440844191",
+            "url": "https://music.apple.com/us/album/faber-college-theme-reprise/1440843085?i=1440844191&uo=4"
+          }
+        }
+      }
+    ]
+  },
+  "88": {
+    "edition": "The Lion King (Original Motion Picture Soundtrack) · 1994 film edition",
+    "album_links": {
+      "applemusic": {
+        "id": "1445732923",
+        "url": "https://music.apple.com/us/album/the-lion-king-original-motion-picture-soundtrack/1445732923?uo=4"
+      }
+    },
+    "album_art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/ce/80/89/ce808921-d594-fa7f-03e8-adcc92a69de8/06PNDIM00020.rgb.jpg/100x100bb.jpg",
+    "apple_coverage": {
+      "total": 12,
+      "playable": 12,
+      "unknown": 0
+    },
+    "listing": [
+      {
+        "id": "album-88-1",
+        "song": "Circle of Life",
+        "artist": "Carmen Twillie & Lebo M",
+        "rank": 88,
+        "movie": "The Lion King",
+        "position": 1,
+        "disc": 1,
+        "track": 1,
+        "duration": 239147,
+        "playedId": null,
+        "media": {
+          "applemusic": {
+            "id": "1445732924",
+            "url": "https://music.apple.com/us/album/circle-of-life/1445732923?i=1445732924&uo=4"
+          }
+        }
+      },
+      {
+        "id": "album-88-2",
+        "song": "I Just Can't Wait to Be King",
+        "artist": "Jason Weaver, Rowan Atkinson & Laura Williams",
+        "rank": 88,
+        "movie": "The Lion King",
+        "position": 2,
+        "disc": 1,
+        "track": 2,
+        "duration": 170880,
+        "playedId": null,
+        "media": {
+          "applemusic": {
+            "id": "1445732928",
+            "url": "https://music.apple.com/us/album/i-just-cant-wait-to-be-king/1445732923?i=1445732928&uo=4"
+          }
+        }
+      },
+      {
+        "id": "album-88-3",
+        "song": "Be Prepared",
+        "artist": "Jeremy Irons, Whoopi Goldberg, Cheech Marin & Jim Cummings",
+        "rank": 88,
+        "movie": "The Lion King",
+        "position": 3,
+        "disc": 1,
+        "track": 3,
+        "duration": 220213,
+        "playedId": null,
+        "media": {
+          "applemusic": {
+            "id": "1445732929",
+            "url": "https://music.apple.com/us/album/be-prepared/1445732923?i=1445732929&uo=4"
+          }
+        }
+      },
+      {
+        "id": "album-88-4",
+        "song": "Hakuna Matata",
+        "artist": "Nathan Lane, Ernie Sabella, Jason Weaver & Joseph Williams",
+        "rank": 88,
+        "movie": "The Lion King",
+        "position": 4,
+        "disc": 1,
+        "track": 4,
+        "duration": 213600,
+        "playedId": null,
+        "media": {
+          "applemusic": {
+            "id": "1445732931",
+            "url": "https://music.apple.com/us/album/hakuna-matata/1445732923?i=1445732931&uo=4"
+          }
+        }
+      },
+      {
+        "id": "album-88-5",
+        "song": "Can You Feel the Love Tonight",
+        "artist": "Joseph Williams, Sally Dworsky, Nathan Lane, Ernie Sabella & Kristle Edwards",
+        "rank": 88,
+        "movie": "The Lion King",
+        "position": 5,
+        "disc": 1,
+        "track": 5,
+        "duration": 177787,
+        "playedId": null,
+        "media": {
+          "applemusic": {
+            "id": "1445732934",
+            "url": "https://music.apple.com/us/album/can-you-feel-the-love-tonight/1445732923?i=1445732934&uo=4"
+          }
+        }
+      },
+      {
+        "id": "album-88-6",
+        "song": "This Land (Score)",
+        "artist": "Hans Zimmer & Lebo M",
+        "rank": 88,
+        "movie": "The Lion King",
+        "position": 6,
+        "disc": 1,
+        "track": 6,
+        "duration": 175400,
+        "playedId": null,
+        "media": {
+          "applemusic": {
+            "id": "1445732935",
+            "url": "https://music.apple.com/us/album/this-land-score/1445732923?i=1445732935&uo=4"
+          }
+        }
+      },
+      {
+        "id": "album-88-7",
+        "song": "...To Die For (Score)",
+        "artist": "Hans Zimmer",
+        "rank": 88,
+        "movie": "The Lion King",
+        "position": 7,
+        "disc": 1,
+        "track": 7,
+        "duration": 257640,
+        "playedId": null,
+        "media": {
+          "applemusic": {
+            "id": "1445732936",
+            "url": "https://music.apple.com/us/album/to-die-for-score/1445732923?i=1445732936&uo=4"
+          }
+        }
+      },
+      {
+        "id": "album-88-8",
+        "song": "Under the Stars (Score)",
+        "artist": "Hans Zimmer & Lebo M",
+        "rank": 88,
+        "movie": "The Lion King",
+        "position": 8,
+        "disc": 1,
+        "track": 8,
+        "duration": 225267,
+        "playedId": null,
+        "media": {
+          "applemusic": {
+            "id": "1445732937",
+            "url": "https://music.apple.com/us/album/under-the-stars-score/1445732923?i=1445732937&uo=4"
+          }
+        }
+      },
+      {
+        "id": "album-88-9",
+        "song": "King of Pride Rock (Score)",
+        "artist": "Hans Zimmer & Lebo M",
+        "rank": 88,
+        "movie": "The Lion King",
+        "position": 9,
+        "disc": 1,
+        "track": 9,
+        "duration": 359053,
+        "playedId": null,
+        "media": {
+          "applemusic": {
+            "id": "1445732938",
+            "url": "https://music.apple.com/us/album/king-of-pride-rock-score/1445732923?i=1445732938&uo=4"
+          }
+        }
+      },
+      {
+        "id": "album-88-10",
+        "song": "Circle of Life",
+        "artist": "Elton John",
+        "rank": 88,
+        "movie": "The Lion King",
+        "position": 10,
+        "disc": 1,
+        "track": 10,
+        "duration": 291600,
+        "playedId": "164",
+        "media": {
+          "applemusic": {
+            "id": "1445732940",
+            "url": "https://music.apple.com/us/album/circle-of-life/1445732923?i=1445732940&uo=4"
+          }
+        }
+      },
+      {
+        "id": "album-88-11",
+        "song": "I Just Can't Wait to Be King",
+        "artist": "Elton John",
+        "rank": 88,
+        "movie": "The Lion King",
+        "position": 11,
+        "disc": 1,
+        "track": 11,
+        "duration": 217013,
+        "playedId": null,
+        "media": {
+          "applemusic": {
+            "id": "1445733071",
+            "url": "https://music.apple.com/us/album/i-just-cant-wait-to-be-king/1445732923?i=1445733071&uo=4"
+          }
+        }
+      },
+      {
+        "id": "album-88-12",
+        "song": "Can You Feel the Love Tonight",
+        "artist": "Elton John",
+        "rank": 88,
+        "movie": "The Lion King",
+        "position": 12,
+        "disc": 1,
+        "track": 12,
+        "duration": 241013,
+        "playedId": null,
+        "media": {
+          "applemusic": {
+            "id": "1445733073",
+            "url": "https://music.apple.com/us/album/can-you-feel-the-love-tonight/1445732923?i=1445733073&uo=4"
+          }
+        }
+      }
+    ]
+  },
+  "90": {
+    "edition": "Twilight (Original Motion Picture Soundtrack) · 15-track edition with bonus tracks",
+    "album_links": {
+      "applemusic": {
+        "id": "294342468",
+        "url": "https://music.apple.com/us/album/twilight-original-motion-picture-soundtrack/294342468?uo=4"
+      }
+    },
+    "album_art": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/31/99/dd/3199ddd5-6317-d6a1-f447-712ac86161ba/mzi.bwfrnenf.jpg/100x100bb.jpg",
+    "apple_coverage": {
+      "total": 15,
+      "playable": 6,
+      "unknown": 0
+    },
+    "listing": [
+      {
+        "id": "album-90-1",
+        "song": "Supermassive Black Hole",
+        "artist": "Muse",
+        "rank": 90,
+        "movie": "Twilight",
+        "position": 1,
+        "disc": 1,
+        "track": 1,
+        "duration": 209507,
+        "playedId": "166",
+        "media": {
+          "applemusic": {
+            "id": "294342486",
+            "url": "https://music.apple.com/us/album/supermassive-black-hole/294342468?i=294342486&uo=4"
+          }
+        }
+      },
+      {
+        "id": "album-90-2",
+        "song": "Decode",
+        "artist": "Paramore",
+        "rank": 90,
+        "movie": "Twilight",
+        "position": 2,
+        "disc": 1,
+        "track": 2,
+        "duration": 261960,
+        "playedId": null,
+        "media": {
+          "applemusic": {
+            "id": "294342487",
+            "url": "https://music.apple.com/us/album/decode/294342468?i=294342487&uo=4"
+          }
+        }
+      },
+      {
+        "id": "album-90-3",
+        "song": "Full Moon",
+        "artist": "The Black Ghosts",
+        "rank": 90,
+        "movie": "Twilight",
+        "position": 3,
+        "disc": 1,
+        "track": 3,
+        "duration": 230067,
+        "playedId": null,
+        "media": {
+          "applemusic": {
+            "id": "294342488",
+            "url": "https://music.apple.com/us/album/full-moon/294342468?i=294342488&uo=4"
+          }
+        }
+      },
+      {
+        "id": "album-90-4",
+        "song": "Leave Out All the Rest",
+        "artist": "LINKIN PARK",
+        "rank": 90,
+        "movie": "Twilight",
+        "position": 4,
+        "disc": 1,
+        "track": 4,
+        "duration": 199960,
+        "playedId": null,
+        "media": {
+          "applemusic": {
+            "id": "294342495",
+            "url": "https://music.apple.com/us/album/leave-out-all-the-rest/294342468?i=294342495&uo=4"
+          }
+        }
+      },
+      {
+        "id": "album-90-5",
+        "song": "Spotlight (Twilight Mix)",
+        "artist": "MUTEMATH",
+        "rank": 90,
+        "movie": "Twilight",
+        "position": 5,
+        "disc": 1,
+        "track": 5,
+        "duration": 200516,
+        "playedId": null,
+        "media": {
+          "applemusic": {
+            "id": "294342496",
+            "url": "https://music.apple.com/us/album/spotlight-twilight-mix/294342468?i=294342496&uo=4"
+          }
+        }
+      },
+      {
+        "id": "album-90-6",
+        "song": "Go All the Way (Into the Twilight)",
+        "artist": "Perry Farrell",
+        "rank": 90,
+        "movie": "Twilight",
+        "position": 6,
+        "disc": 1,
+        "track": 6,
+        "duration": 207360,
+        "playedId": null,
+        "media": {
+          "applemusic": {
+            "id": "294342497",
+            "url": "https://music.apple.com/us/album/go-all-the-way-into-the-twilight/294342468?i=294342497&uo=4"
+          }
+        }
+      },
+      {
+        "id": "album-90-7",
+        "song": "Tremble for My Beloved",
+        "artist": "Collective Soul",
+        "rank": 90,
+        "movie": "Twilight",
+        "position": 7,
+        "disc": 1,
+        "track": 7,
+        "duration": 233027,
+        "playedId": null,
+        "media": {
+          "applemusic": {
+            "id": "294342498",
+            "url": "https://music.apple.com/us/album/tremble-for-my-beloved/294342468?i=294342498&uo=4"
+          }
+        }
+      },
+      {
+        "id": "album-90-8",
+        "song": "I Caught Myself",
+        "artist": "Paramore",
+        "rank": 90,
+        "movie": "Twilight",
+        "position": 8,
+        "disc": 1,
+        "track": 8,
+        "duration": 235440,
+        "playedId": null,
+        "media": {
+          "applemusic": {
+            "id": "294342499",
+            "url": "https://music.apple.com/us/album/i-caught-myself/294342468?i=294342499&uo=4"
+          }
+        }
+      },
+      {
+        "id": "album-90-9",
+        "song": "Eyes On Fire",
+        "artist": "Blue Foundation",
+        "rank": 90,
+        "movie": "Twilight",
+        "position": 9,
+        "disc": 1,
+        "track": 9,
+        "duration": 301347,
+        "playedId": null,
+        "media": {
+          "applemusic": {
+            "id": "294342500",
+            "url": "https://music.apple.com/us/album/eyes-on-fire/294342468?i=294342500&uo=4"
+          }
+        }
+      },
+      {
+        "id": "album-90-10",
+        "song": "Never Think",
+        "artist": "Rob Pattinson",
+        "rank": 90,
+        "movie": "Twilight",
+        "position": 10,
+        "disc": 1,
+        "track": 10,
+        "duration": 269613,
+        "playedId": null,
+        "media": {
+          "applemusic": {
+            "id": "294342505",
+            "url": "https://music.apple.com/us/album/never-think/294342468?i=294342505&uo=4"
+          }
+        }
+      },
+      {
+        "id": "album-90-11",
+        "song": "Flightless Bird, American Mouth",
+        "artist": "Iron & Wine",
+        "rank": 90,
+        "movie": "Twilight",
+        "position": 11,
+        "disc": 1,
+        "track": 11,
+        "duration": 240587,
+        "playedId": null,
+        "media": {
+          "applemusic": {
+            "id": "294342514",
+            "url": "https://music.apple.com/us/album/flightless-bird-american-mouth/294342468?i=294342514&uo=4"
+          }
+        }
+      },
+      {
+        "id": "album-90-12",
+        "song": "Bella's Lullaby",
+        "artist": "Carter Burwell",
+        "rank": 90,
+        "movie": "Twilight",
+        "position": 12,
+        "disc": 1,
+        "track": 12,
+        "duration": 138720,
+        "playedId": null,
+        "media": {
+          "applemusic": {
+            "id": "294342517",
+            "url": "https://music.apple.com/us/album/bellas-lullaby/294342468?i=294342517&uo=4"
+          }
+        }
+      },
+      {
+        "id": "album-90-13",
+        "song": "Let Me Sign (Bonus Track)",
+        "artist": "Rob Pattinson",
+        "rank": 90,
+        "movie": "Twilight",
+        "position": 13,
+        "disc": 1,
+        "track": 13,
+        "duration": 138147,
+        "playedId": null,
+        "media": {
+          "applemusic": {
+            "id": "294342518",
+            "url": "https://music.apple.com/us/album/let-me-sign-bonus-track/294342468?i=294342518&uo=4"
+          }
+        }
+      },
+      {
+        "id": "album-90-14",
+        "song": "La Traviata (Bonus Track)",
+        "artist": "Royal Philharmonic Orchestra",
+        "rank": 90,
+        "movie": "Twilight",
+        "position": 14,
+        "disc": 1,
+        "track": 14,
+        "duration": 185067,
+        "playedId": null,
+        "media": {
+          "applemusic": {
+            "id": "294342519",
+            "url": "https://music.apple.com/us/album/la-traviata-bonus-track/294342468?i=294342519&uo=4"
+          }
+        }
+      },
+      {
+        "id": "album-90-15",
+        "song": "Clair de Lune (Bonus Track)",
+        "artist": "The APM Orchestra",
+        "rank": 90,
+        "movie": "Twilight",
+        "position": 15,
+        "disc": 1,
+        "track": 15,
+        "duration": 358947,
+        "playedId": null,
+        "media": {
+          "applemusic": {
+            "id": "294342529",
+            "url": "https://music.apple.com/us/album/clair-de-lune-bonus-track/294342468?i=294342529&uo=4"
+          }
+        }
+      }
+    ]
+  },
+  "69": {
+    "edition": "Freaks and Geeks: Original Soundtrack and Score · 2004 Shout! Factory CD",
+    "release_source": "https://www.soundtrackinfo.com/tracks/freaksandgeeks/",
+    "listing": [
+      {
+        "id": "album-69-1",
+        "song": "Bad Reputation",
+        "artist": "Joan Jett",
+        "rank": 69,
+        "movie": "Freaks and Geeks",
+        "position": 1,
+        "duration": null,
+        "media": {}
+      },
+      {
+        "id": "album-69-2",
+        "song": "Geek Hallway",
+        "artist": "Michael Andrews",
+        "rank": 69,
+        "movie": "Freaks and Geeks",
+        "position": 2,
+        "duration": null,
+        "media": {}
+      },
+      {
+        "id": "album-69-3",
+        "song": "Poor Poor Pitiful Me",
+        "artist": "Warren Zevon",
+        "rank": 69,
+        "movie": "Freaks and Geeks",
+        "position": 3,
+        "duration": null,
+        "media": {}
+      },
+      {
+        "id": "album-69-4",
+        "song": "Lindsay's Theme",
+        "artist": "Michael Andrews",
+        "rank": 69,
+        "movie": "Freaks and Geeks",
+        "position": 4,
+        "duration": null,
+        "media": {}
+      },
+      {
+        "id": "album-69-5",
+        "song": "Keg Party Music",
+        "artist": "Michael Andrews",
+        "rank": 69,
+        "movie": "Freaks and Geeks",
+        "position": 5,
+        "duration": null,
+        "media": {}
+      },
+      {
+        "id": "album-69-6",
+        "song": "Look Sharp!",
+        "artist": "Joe Jackson",
+        "rank": 69,
+        "movie": "Freaks and Geeks",
+        "position": 6,
+        "duration": null,
+        "media": {}
+      },
+      {
+        "id": "album-69-7",
+        "song": "Clem's Theme",
+        "artist": "Michael Andrews",
+        "rank": 69,
+        "movie": "Freaks and Geeks",
+        "position": 7,
+        "duration": null,
+        "media": {}
+      },
+      {
+        "id": "album-69-8",
+        "song": "No Language In Our Lungs",
+        "artist": "XTC",
+        "rank": 69,
+        "movie": "Freaks and Geeks",
+        "position": 8,
+        "duration": null,
+        "media": {}
+      },
+      {
+        "id": "album-69-9",
+        "song": "Lindsay Disturbed Theme",
+        "artist": "Michael Andrews",
+        "rank": 69,
+        "movie": "Freaks and Geeks",
+        "position": 9,
+        "duration": null,
+        "media": {}
+      },
+      {
+        "id": "album-69-10",
+        "song": "Bill Gets Funky (A.K.A. Spacefunk)",
+        "artist": "Paul Feig",
+        "rank": 69,
+        "movie": "Freaks and Geeks",
+        "position": 10,
+        "duration": null,
+        "media": {}
+      },
+      {
+        "id": "album-69-11",
+        "song": "USA Rock",
+        "artist": "Michael Andrews",
+        "rank": 69,
+        "movie": "Freaks and Geeks",
+        "position": 11,
+        "duration": null,
+        "media": {}
+      },
+      {
+        "id": "album-69-12",
+        "song": "The Spirit Of Radio",
+        "artist": "Rush",
+        "rank": 69,
+        "movie": "Freaks and Geeks",
+        "position": 12,
+        "duration": null,
+        "media": {}
+      },
+      {
+        "id": "album-69-13",
+        "song": "Daniel's Theme 2",
+        "artist": "Michael Andrews",
+        "rank": 69,
+        "movie": "Freaks and Geeks",
+        "position": 13,
+        "duration": null,
+        "media": {}
+      },
+      {
+        "id": "album-69-14",
+        "song": "I'm One",
+        "artist": "The Who",
+        "rank": 69,
+        "movie": "Freaks and Geeks",
+        "position": 14,
+        "duration": null,
+        "media": {}
+      },
+      {
+        "id": "album-69-15",
+        "song": "Porno Music",
+        "artist": "Michael Andrews",
+        "rank": 69,
+        "movie": "Freaks and Geeks",
+        "position": 15,
+        "duration": null,
+        "media": {}
+      },
+      {
+        "id": "album-69-16",
+        "song": "Neal's Lament",
+        "artist": "Michael Andrews",
+        "rank": 69,
+        "movie": "Freaks and Geeks",
+        "position": 16,
+        "duration": null,
+        "media": {}
+      },
+      {
+        "id": "album-69-17",
+        "song": "The Groove Line",
+        "artist": "Heatwave",
+        "rank": 69,
+        "movie": "Freaks and Geeks",
+        "position": 17,
+        "duration": null,
+        "media": {}
+      },
+      {
+        "id": "album-69-18",
+        "song": "Ken's Ode To Joy",
+        "artist": "Michael Andrews",
+        "rank": 69,
+        "movie": "Freaks and Geeks",
+        "position": 18,
+        "duration": null,
+        "media": {}
+      },
+      {
+        "id": "album-69-19",
+        "song": "Come Sail Away",
+        "artist": "Styx",
+        "rank": 69,
+        "movie": "Freaks and Geeks",
+        "position": 19,
+        "duration": null,
+        "media": {}
+      },
+      {
+        "id": "album-69-20",
+        "song": "End Title Theme",
+        "artist": "Michael Andrews",
+        "rank": 69,
+        "movie": "Freaks and Geeks",
+        "position": 20,
+        "duration": null,
+        "media": {}
+      },
+      {
+        "id": "album-69-21",
+        "song": "Lady L",
+        "artist": "Jason Segal",
+        "rank": 69,
+        "movie": "Freaks and Geeks",
+        "position": 21,
+        "duration": null,
+        "media": {}
+      },
+      {
+        "id": "album-69-22",
+        "song": "Eighteen",
+        "artist": "Dave Gruber Allen",
+        "rank": 69,
+        "movie": "Freaks and Geeks",
+        "position": 22,
+        "duration": null,
+        "media": {}
+      },
+      {
+        "id": "album-69-23",
+        "song": "Jesus Is Just Alright",
+        "artist": "Jason Segal",
+        "rank": 69,
+        "movie": "Freaks and Geeks",
+        "position": 23,
+        "duration": null,
+        "media": {}
+      },
+      {
+        "id": "album-69-24",
+        "song": "Up On Cripple Creek",
+        "artist": "Dave Gruber Allen",
+        "rank": 69,
+        "movie": "Freaks and Geeks",
+        "position": 24,
+        "duration": null,
+        "media": {}
+      },
+      {
+        "id": "album-69-25",
+        "song": "Dumb As A Crayon",
+        "artist": "The Leaving Trains",
+        "rank": 69,
+        "movie": "Freaks and Geeks",
+        "position": 25,
+        "duration": null,
+        "media": {}
+      }
+    ]
+  },
+  "87": {
+    "edition": "Risky Business: Film Soundtrack · original album sequence",
+    "release_source": "https://tangerinedreammusic.com/en/music/detail.asp?id=28&tit=Risky+Business",
+    "listing": [
+      {
+        "id": "album-87-1",
+        "song": "Old Time Rock And Roll",
+        "artist": "Bob Seger",
+        "rank": 87,
+        "movie": "Risky Business",
+        "position": 1,
+        "duration": null,
+        "media": {}
+      },
+      {
+        "id": "album-87-2",
+        "song": "The Dream Is Always The Same",
+        "artist": "Tangerine Dream",
+        "rank": 87,
+        "movie": "Risky Business",
+        "position": 2,
+        "duration": null,
+        "media": {}
+      },
+      {
+        "id": "album-87-3",
+        "song": "No Future (Get Off The Babysitter)",
+        "artist": "Tangerine Dream",
+        "rank": 87,
+        "movie": "Risky Business",
+        "position": 3,
+        "duration": null,
+        "media": {}
+      },
+      {
+        "id": "album-87-4",
+        "song": "Guido The Killer Pimp",
+        "artist": "Tangerine Dream",
+        "rank": 87,
+        "movie": "Risky Business",
+        "position": 4,
+        "duration": null,
+        "media": {}
+      },
+      {
+        "id": "album-87-5",
+        "song": "Lana",
+        "artist": "Tangerine Dream",
+        "rank": 87,
+        "movie": "Risky Business",
+        "position": 5,
+        "duration": null,
+        "media": {}
+      },
+      {
+        "id": "album-87-6",
+        "song": "Mannish Boy (I'm A Man)",
+        "artist": "Muddy Waters",
+        "rank": 87,
+        "movie": "Risky Business",
+        "position": 6,
+        "duration": null,
+        "media": {}
+      },
+      {
+        "id": "album-87-7",
+        "song": "The Pump",
+        "artist": "Jeff Beck",
+        "rank": 87,
+        "movie": "Risky Business",
+        "position": 7,
+        "duration": null,
+        "media": {}
+      },
+      {
+        "id": "album-87-8",
+        "song": "D.M.S.R.",
+        "artist": "Prince",
+        "rank": 87,
+        "movie": "Risky Business",
+        "position": 8,
+        "duration": null,
+        "media": {}
+      },
+      {
+        "id": "album-87-9",
+        "song": "After The Fall",
+        "artist": "Journey",
+        "rank": 87,
+        "movie": "Risky Business",
+        "position": 9,
+        "duration": null,
+        "media": {}
+      },
+      {
+        "id": "album-87-10",
+        "song": "In The Air Tonight",
+        "artist": "Phil Collins",
+        "rank": 87,
+        "movie": "Risky Business",
+        "position": 10,
+        "duration": null,
+        "media": {}
+      },
+      {
+        "id": "album-87-11",
+        "song": "Love On A Real Train (Risky Business)",
+        "artist": "Tangerine Dream",
+        "rank": 87,
+        "movie": "Risky Business",
+        "position": 11,
+        "duration": null,
+        "media": {}
+      }
+    ]
+  },
+  "97": {
+    "edition": "Valley Girl · 1994 Rhino CD for the 1983 film",
+    "release_source": "https://www.soundtrackinfo.com/tracks/valleygirl/",
+    "listing": [
+      {
+        "id": "album-97-1",
+        "song": "A Million Miles Away",
+        "artist": "The Plimsouls",
+        "rank": 97,
+        "movie": "Valley Girl",
+        "position": 1,
+        "duration": null,
+        "media": {}
+      },
+      {
+        "id": "album-97-2",
+        "song": "Johnny, Are You Queer?",
+        "artist": "Josie Cotton",
+        "rank": 97,
+        "movie": "Valley Girl",
+        "position": 2,
+        "duration": null,
+        "media": {}
+      },
+      {
+        "id": "album-97-3",
+        "song": "Eyes Of A Stranger",
+        "artist": "Payola$",
+        "rank": 97,
+        "movie": "Valley Girl",
+        "position": 3,
+        "duration": null,
+        "media": {}
+      },
+      {
+        "id": "album-97-4",
+        "song": "Angst In My Pants",
+        "artist": "Sparks",
+        "rank": 97,
+        "movie": "Valley Girl",
+        "position": 4,
+        "duration": null,
+        "media": {}
+      },
+      {
+        "id": "album-97-5",
+        "song": "Who Can It Be Now?",
+        "artist": "Men At Work",
+        "rank": 97,
+        "movie": "Valley Girl",
+        "position": 5,
+        "duration": null,
+        "media": {}
+      },
+      {
+        "id": "album-97-6",
+        "song": "Everywhere At Once",
+        "artist": "The Plimsouls",
+        "rank": 97,
+        "movie": "Valley Girl",
+        "position": 6,
+        "duration": null,
+        "media": {}
+      },
+      {
+        "id": "album-97-7",
+        "song": "I La La La Love You",
+        "artist": "Pat Travers / Black Pearl",
+        "rank": 97,
+        "movie": "Valley Girl",
+        "position": 7,
+        "duration": null,
+        "media": {}
+      },
+      {
+        "id": "album-97-8",
+        "song": "He Could Be The One",
+        "artist": "Josie Cotton",
+        "rank": 97,
+        "movie": "Valley Girl",
+        "position": 8,
+        "duration": null,
+        "media": {}
+      },
+      {
+        "id": "album-97-9",
+        "song": "Love My Way",
+        "artist": "Psychedelic Furs",
+        "rank": 97,
+        "movie": "Valley Girl",
+        "position": 9,
+        "duration": null,
+        "media": {}
+      },
+      {
+        "id": "album-97-10",
+        "song": "Jukebox (Don't Put Another Dime)",
+        "artist": "The Flirts",
+        "rank": 97,
+        "movie": "Valley Girl",
+        "position": 10,
+        "duration": null,
+        "media": {}
+      },
+      {
+        "id": "album-97-11",
+        "song": "The Fanatic",
+        "artist": "Felony",
+        "rank": 97,
+        "movie": "Valley Girl",
+        "position": 11,
+        "duration": null,
+        "media": {}
+      },
+      {
+        "id": "album-97-12",
+        "song": "She Talks In Stereo",
+        "artist": "Gary Myrick / The Figures",
+        "rank": 97,
+        "movie": "Valley Girl",
+        "position": 12,
+        "duration": null,
+        "media": {}
+      },
+      {
+        "id": "album-97-13",
+        "song": "Oldest Story In The World",
+        "artist": "The Plimsouls",
+        "rank": 97,
+        "movie": "Valley Girl",
+        "position": 13,
+        "duration": null,
+        "media": {}
+      },
+      {
+        "id": "album-97-14",
+        "song": "School Is In",
+        "artist": "Josie Cotton",
+        "rank": 97,
+        "movie": "Valley Girl",
+        "position": 14,
+        "duration": null,
+        "media": {}
+      },
+      {
+        "id": "album-97-15",
+        "song": "I Melt With You",
+        "artist": "Modern English",
+        "rank": 97,
+        "movie": "Valley Girl",
+        "position": 15,
+        "duration": null,
+        "media": {}
+      }
+    ]
+  },
+  "49": {
+    "edition": "The Monkees · 1966 debut album with the TV theme",
+    "album_art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/f0/ac/1b/f0ac1b54-753e-5d3f-fa65-acc0c2ad8ec4/603497873234.jpg/100x100bb.jpg",
+    "album_links": {
+      "applemusic": {
+        "id": "1114231024",
+        "url": "https://music.apple.com/us/album/the-monkees/1114231024?uo=4"
+      }
+    },
+    "apple_coverage": {
+      "total": 12,
+      "playable": 12,
+      "unknown": 0
+    },
+    "listing": [
+      {
+        "id": "album-49-1",
+        "song": "(Theme From) The Monkees",
+        "artist": "The Monkees",
+        "rank": 49,
+        "movie": "The Monkees",
+        "position": 1,
+        "duration": 142533,
+        "media": {
+          "applemusic": {
+            "id": "1114231046",
+            "url": "https://music.apple.com/us/album/theme-from-the-monkees/1114231024?i=1114231046&uo=4"
+          }
+        }
+      },
+      {
+        "id": "album-49-2",
+        "song": "Saturday's Child",
+        "artist": "The Monkees",
+        "rank": 49,
+        "movie": "The Monkees",
+        "position": 2,
+        "duration": 166673,
+        "media": {
+          "applemusic": {
+            "id": "1114231047",
+            "url": "https://music.apple.com/us/album/saturdays-child/1114231024?i=1114231047&uo=4"
+          }
+        }
+      },
+      {
+        "id": "album-49-3",
+        "song": "I Wanna Be Free",
+        "artist": "The Monkees",
+        "rank": 49,
+        "movie": "The Monkees",
+        "position": 3,
+        "duration": 149469,
+        "media": {
+          "applemusic": {
+            "id": "1114231048",
+            "url": "https://music.apple.com/us/album/i-wanna-be-free/1114231024?i=1114231048&uo=4"
+          }
+        }
+      },
+      {
+        "id": "album-49-4",
+        "song": "Tomorrow's Gonna Be Another Day",
+        "artist": "The Monkees",
+        "rank": 49,
+        "movie": "The Monkees",
+        "position": 4,
+        "duration": 163136,
+        "media": {
+          "applemusic": {
+            "id": "1114231049",
+            "url": "https://music.apple.com/us/album/tomorrows-gonna-be-another-day/1114231024?i=1114231049&uo=4"
+          }
+        }
+      },
+      {
+        "id": "album-49-5",
+        "song": "Papa Gene's Blues",
+        "artist": "The Monkees",
+        "rank": 49,
+        "movie": "The Monkees",
+        "position": 5,
+        "duration": 122569,
+        "media": {
+          "applemusic": {
+            "id": "1114231050",
+            "url": "https://music.apple.com/us/album/papa-genes-blues/1114231024?i=1114231050&uo=4"
+          }
+        }
+      },
+      {
+        "id": "album-49-6",
+        "song": "Take a Giant Step",
+        "artist": "The Monkees",
+        "rank": 49,
+        "movie": "The Monkees",
+        "position": 6,
+        "duration": 153748,
+        "media": {
+          "applemusic": {
+            "id": "1114231051",
+            "url": "https://music.apple.com/us/album/take-a-giant-step/1114231024?i=1114231051&uo=4"
+          }
+        }
+      },
+      {
+        "id": "album-49-7",
+        "song": "Last Train to Clarksville",
+        "artist": "The Monkees",
+        "rank": 49,
+        "movie": "The Monkees",
+        "position": 7,
+        "duration": 169316,
+        "media": {
+          "applemusic": {
+            "id": "1114231059",
+            "url": "https://music.apple.com/us/album/last-train-to-clarksville/1114231024?i=1114231059&uo=4"
+          }
+        }
+      },
+      {
+        "id": "album-49-8",
+        "song": "This Just Doesn't Seem to Be My Day",
+        "artist": "The Monkees",
+        "rank": 49,
+        "movie": "The Monkees",
+        "position": 8,
+        "duration": 130154,
+        "media": {
+          "applemusic": {
+            "id": "1114231092",
+            "url": "https://music.apple.com/us/album/this-just-doesnt-seem-to-be-my-day/1114231024?i=1114231092&uo=4"
+          }
+        }
+      },
+      {
+        "id": "album-49-9",
+        "song": "Let's Dance On",
+        "artist": "The Monkees",
+        "rank": 49,
+        "movie": "The Monkees",
+        "position": 9,
+        "duration": 154322,
+        "media": {
+          "applemusic": {
+            "id": "1114231093",
+            "url": "https://music.apple.com/us/album/lets-dance-on/1114231024?i=1114231093&uo=4"
+          }
+        }
+      },
+      {
+        "id": "album-49-10",
+        "song": "I'll Be True to You",
+        "artist": "The Monkees",
+        "rank": 49,
+        "movie": "The Monkees",
+        "position": 10,
+        "duration": 172289,
+        "media": {
+          "applemusic": {
+            "id": "1114231094",
+            "url": "https://music.apple.com/us/album/ill-be-true-to-you/1114231024?i=1114231094&uo=4"
+          }
+        }
+      },
+      {
+        "id": "album-49-11",
+        "song": "Sweet Young Thing",
+        "artist": "The Monkees",
+        "rank": 49,
+        "movie": "The Monkees",
+        "position": 11,
+        "duration": 120280,
+        "media": {
+          "applemusic": {
+            "id": "1114231095",
+            "url": "https://music.apple.com/us/album/sweet-young-thing/1114231024?i=1114231095&uo=4"
+          }
+        }
+      },
+      {
+        "id": "album-49-12",
+        "song": "Gonna Buy Me a Dog",
+        "artist": "The Monkees",
+        "rank": 49,
+        "movie": "The Monkees",
+        "position": 12,
+        "duration": 162819,
+        "media": {
+          "applemusic": {
+            "id": "1114231096",
+            "url": "https://music.apple.com/us/album/gonna-buy-me-a-dog/1114231024?i=1114231096&uo=4"
+          }
+        }
+      }
+    ]
+  },
+  "68": {
+    "edition": "The Bear: The Final Season (Original Soundtrack) · final-season score",
+    "album_art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c2/9f/03/c29f03a6-2bc6-3e58-dc03-594309438373/26UMGIM77126.rgb.jpg/100x100bb.jpg",
+    "album_links": {
+      "applemusic": {
+        "id": "6783565558",
+        "url": "https://music.apple.com/us/album/the-bear-the-final-season-original-soundtrack/6783565558?uo=4"
+      }
+    },
+    "apple_coverage": {
+      "total": 17,
+      "playable": 17,
+      "unknown": 0
+    },
+    "listing": [
+      {
+        "id": "album-68-1",
+        "song": "The Bear \"Finale\"",
+        "artist": "Christian Lundberg",
+        "rank": 68,
+        "movie": "The Bear",
+        "position": 1,
+        "duration": 585600,
+        "media": {
+          "applemusic": {
+            "id": "6783565567",
+            "url": "https://music.apple.com/us/album/the-bear-finale/6783565558?i=6783565567&uo=4"
+          }
+        }
+      },
+      {
+        "id": "album-68-2",
+        "song": "We'll Get You Another",
+        "artist": "Christian Lundberg",
+        "rank": 68,
+        "movie": "The Bear",
+        "position": 2,
+        "duration": 326064,
+        "media": {
+          "applemusic": {
+            "id": "6783565989",
+            "url": "https://music.apple.com/us/album/well-get-you-another/6783565558?i=6783565989&uo=4"
+          }
+        }
+      },
+      {
+        "id": "album-68-3",
+        "song": "Honey",
+        "artist": "Christian Lundberg",
+        "rank": 68,
+        "movie": "The Bear",
+        "position": 3,
+        "duration": 223102,
+        "media": {
+          "applemusic": {
+            "id": "6783565991",
+            "url": "https://music.apple.com/us/album/honey/6783565558?i=6783565991&uo=4"
+          }
+        }
+      },
+      {
+        "id": "album-68-4",
+        "song": "I Don't Listen to the World",
+        "artist": "Christian Lundberg",
+        "rank": 68,
+        "movie": "The Bear",
+        "position": 4,
+        "duration": 86049,
+        "media": {
+          "applemusic": {
+            "id": "6783565993",
+            "url": "https://music.apple.com/us/album/i-dont-listen-to-the-world/6783565558?i=6783565993&uo=4"
+          }
+        }
+      },
+      {
+        "id": "album-68-5",
+        "song": "Caviar",
+        "artist": "Christian Lundberg",
+        "rank": 68,
+        "movie": "The Bear",
+        "position": 5,
+        "duration": 182029,
+        "media": {
+          "applemusic": {
+            "id": "6783565994",
+            "url": "https://music.apple.com/us/album/caviar/6783565558?i=6783565994&uo=4"
+          }
+        }
+      },
+      {
+        "id": "album-68-6",
+        "song": "Who Cancelled the Wagyu",
+        "artist": "Christian Lundberg",
+        "rank": 68,
+        "movie": "The Bear",
+        "position": 6,
+        "duration": 147976,
+        "media": {
+          "applemusic": {
+            "id": "6783565995",
+            "url": "https://music.apple.com/us/album/who-cancelled-the-wagyu/6783565558?i=6783565995&uo=4"
+          }
+        }
+      },
+      {
+        "id": "album-68-7",
+        "song": "Ruined Uniforms",
+        "artist": "Christian Lundberg",
+        "rank": 68,
+        "movie": "The Bear",
+        "position": 7,
+        "duration": 432018,
+        "media": {
+          "applemusic": {
+            "id": "6783565996",
+            "url": "https://music.apple.com/us/album/ruined-uniforms/6783565558?i=6783565996&uo=4"
+          }
+        }
+      },
+      {
+        "id": "album-68-8",
+        "song": "Lots of Reservations",
+        "artist": "Christian Lundberg",
+        "rank": 68,
+        "movie": "The Bear",
+        "position": 8,
+        "duration": 130062,
+        "media": {
+          "applemusic": {
+            "id": "6783565997",
+            "url": "https://music.apple.com/us/album/lots-of-reservations/6783565558?i=6783565997&uo=4"
+          }
+        }
+      },
+      {
+        "id": "album-68-9",
+        "song": "No Capacity for Goodbye",
+        "artist": "Christian Lundberg",
+        "rank": 68,
+        "movie": "The Bear",
+        "position": 9,
+        "duration": 165104,
+        "media": {
+          "applemusic": {
+            "id": "6783565999",
+            "url": "https://music.apple.com/us/album/no-capacity-for-goodbye/6783565558?i=6783565999&uo=4"
+          }
+        }
+      },
+      {
+        "id": "album-68-10",
+        "song": "Guess How Much I Love You",
+        "artist": "Christian Lundberg",
+        "rank": 68,
+        "movie": "The Bear",
+        "position": 10,
+        "duration": 81918,
+        "media": {
+          "applemusic": {
+            "id": "6783566000",
+            "url": "https://music.apple.com/us/album/guess-how-much-i-love-you/6783565558?i=6783566000&uo=4"
+          }
+        }
+      },
+      {
+        "id": "album-68-11",
+        "song": "Late First Turn",
+        "artist": "Christian Lundberg",
+        "rank": 68,
+        "movie": "The Bear",
+        "position": 11,
+        "duration": 242647,
+        "media": {
+          "applemusic": {
+            "id": "6783566001",
+            "url": "https://music.apple.com/us/album/late-first-turn/6783565558?i=6783566001&uo=4"
+          }
+        }
+      },
+      {
+        "id": "album-68-12",
+        "song": "WGN in the House",
+        "artist": "Christian Lundberg",
+        "rank": 68,
+        "movie": "The Bear",
+        "position": 12,
+        "duration": 322269,
+        "media": {
+          "applemusic": {
+            "id": "6783566005",
+            "url": "https://music.apple.com/us/album/wgn-in-the-house/6783565558?i=6783566005&uo=4"
+          }
+        }
+      },
+      {
+        "id": "album-68-13",
+        "song": "Fire Course Two",
+        "artist": "Christian Lundberg",
+        "rank": 68,
+        "movie": "The Bear",
+        "position": 13,
+        "duration": 84100,
+        "media": {
+          "applemusic": {
+            "id": "6783566006",
+            "url": "https://music.apple.com/us/album/fire-course-two/6783565558?i=6783566006&uo=4"
+          }
+        }
+      },
+      {
+        "id": "album-68-14",
+        "song": "Rain Service Rally",
+        "artist": "Christian Lundberg",
+        "rank": 68,
+        "movie": "The Bear",
+        "position": 14,
+        "duration": 438823,
+        "media": {
+          "applemusic": {
+            "id": "6783566010",
+            "url": "https://music.apple.com/us/album/rain-service-rally/6783565558?i=6783566010&uo=4"
+          }
+        }
+      },
+      {
+        "id": "album-68-15",
+        "song": "Carmy Quit",
+        "artist": "Christian Lundberg",
+        "rank": 68,
+        "movie": "The Bear",
+        "position": 15,
+        "duration": 223837,
+        "media": {
+          "applemusic": {
+            "id": "6783566012",
+            "url": "https://music.apple.com/us/album/carmy-quit/6783565558?i=6783566012&uo=4"
+          }
+        }
+      },
+      {
+        "id": "album-68-16",
+        "song": "Nothing Left to Lose",
+        "artist": "Christian Lundberg",
+        "rank": 68,
+        "movie": "The Bear",
+        "position": 16,
+        "duration": 177390,
+        "media": {
+          "applemusic": {
+            "id": "6783566013",
+            "url": "https://music.apple.com/us/album/nothing-left-to-lose/6783565558?i=6783566013&uo=4"
+          }
+        }
+      },
+      {
+        "id": "album-68-17",
+        "song": "We Got This Because of You",
+        "artist": "Christian Lundberg",
+        "rank": 68,
+        "movie": "The Bear",
+        "position": 17,
+        "duration": 456423,
+        "media": {
+          "applemusic": {
+            "id": "6783566014",
+            "url": "https://music.apple.com/us/album/we-got-this-because-of-you/6783565558?i=6783566014&uo=4"
+          }
+        }
+      }
+    ]
+  },
+  "20": {
+    "edition": "Ferris Bueller’s Day Off · La-La Land limited CD",
+    "release_source": "https://musicbrainz.org/release/5945a56e-e1b4-48e1-b571-4a482ac5e449",
+    "listing": [
+      {
+        "id": "album-20-1",
+        "rank": 20,
+        "movie": "Ferris Bueller's Day Off",
+        "position": 1,
+        "song": "Love Missile F1-11 (Ultraviolence mix)",
+        "artist": "Sigue Sigue Sputnik",
+        "duration": 418000,
+        "media": {}
+      },
+      {
+        "id": "album-20-2",
+        "rank": 20,
+        "movie": "Ferris Bueller's Day Off",
+        "position": 2,
+        "song": "Oh Yeah",
+        "artist": "Yello",
+        "duration": 187000,
+        "media": {}
+      },
+      {
+        "id": "album-20-3",
+        "rank": 20,
+        "movie": "Ferris Bueller's Day Off",
+        "position": 3,
+        "song": "Beat City",
+        "artist": "The Flowerpot Men",
+        "duration": 217000,
+        "media": {}
+      },
+      {
+        "id": "album-20-4",
+        "rank": 20,
+        "movie": "Ferris Bueller's Day Off",
+        "position": 4,
+        "song": "B.A.D.",
+        "artist": "Big Audio Dynamite",
+        "duration": 347000,
+        "media": {}
+      },
+      {
+        "id": "album-20-5",
+        "rank": 20,
+        "movie": "Ferris Bueller's Day Off",
+        "position": 5,
+        "song": "Please, Please, Please Let Me Get What I Want",
+        "artist": "The Dream Academy",
+        "duration": 189000,
+        "media": {}
+      },
+      {
+        "id": "album-20-6",
+        "rank": 20,
+        "movie": "Ferris Bueller's Day Off",
+        "position": 6,
+        "song": "Danke schön",
+        "artist": "Wayne Newton",
+        "duration": 155000,
+        "media": {}
+      },
+      {
+        "id": "album-20-7",
+        "rank": 20,
+        "movie": "Ferris Bueller's Day Off",
+        "position": 7,
+        "song": "Radio People",
+        "artist": "Zapp",
+        "duration": 340000,
+        "media": {}
+      },
+      {
+        "id": "album-20-8",
+        "rank": 20,
+        "movie": "Ferris Bueller's Day Off",
+        "position": 8,
+        "song": "I’m Afraid",
+        "artist": "Blue Room",
+        "duration": 291000,
+        "media": {}
+      },
+      {
+        "id": "album-20-9",
+        "rank": 20,
+        "movie": "Ferris Bueller's Day Off",
+        "position": 9,
+        "song": "The Edge of Forever",
+        "artist": "The Dream Academy",
+        "duration": 261000,
+        "media": {}
+      },
+      {
+        "id": "album-20-10",
+        "rank": 20,
+        "movie": "Ferris Bueller's Day Off",
+        "position": 10,
+        "song": "Ferris in Bed",
+        "artist": "Ira Newborn",
+        "duration": 57000,
+        "media": {}
+      },
+      {
+        "id": "album-20-11",
+        "rank": 20,
+        "movie": "Ferris Bueller's Day Off",
+        "position": 11,
+        "song": "Cameron in Bed/Ferris Goes Hawaiian",
+        "artist": "Ira Newborn",
+        "duration": 104000,
+        "media": {}
+      },
+      {
+        "id": "album-20-12",
+        "rank": 20,
+        "movie": "Ferris Bueller's Day Off",
+        "position": 12,
+        "song": "I’ll Go (unused)",
+        "artist": "Ira Newborn",
+        "duration": 62000,
+        "media": {}
+      },
+      {
+        "id": "album-20-13",
+        "rank": 20,
+        "movie": "Ferris Bueller's Day Off",
+        "position": 13,
+        "song": "Nurse",
+        "artist": "Ira Newborn",
+        "duration": 11000,
+        "media": {}
+      },
+      {
+        "id": "album-20-14",
+        "rank": 20,
+        "movie": "Ferris Bueller's Day Off",
+        "position": 14,
+        "song": "Ferris on Line 2",
+        "artist": "Ira Newborn",
+        "duration": 43000,
+        "media": {}
+      },
+      {
+        "id": "album-20-15",
+        "rank": 20,
+        "movie": "Ferris Bueller's Day Off",
+        "position": 15,
+        "song": "Bueller, Ferris Bueller",
+        "artist": "Ira Newborn",
+        "duration": 8000,
+        "media": {}
+      },
+      {
+        "id": "album-20-16",
+        "rank": 20,
+        "movie": "Ferris Bueller's Day Off",
+        "position": 16,
+        "song": "Mom Checks on Ferris",
+        "artist": "Ira Newborn",
+        "duration": 100000,
+        "media": {}
+      },
+      {
+        "id": "album-20-17",
+        "rank": 20,
+        "movie": "Ferris Bueller's Day Off",
+        "position": 17,
+        "song": "Jeannie Turns Ugly",
+        "artist": "Ira Newborn",
+        "duration": 34000,
+        "media": {}
+      },
+      {
+        "id": "album-20-18",
+        "rank": 20,
+        "movie": "Ferris Bueller's Day Off",
+        "position": 18,
+        "song": "Rooney on Patrol",
+        "artist": "Ira Newborn",
+        "duration": 86000,
+        "media": {}
+      },
+      {
+        "id": "album-20-19",
+        "rank": 20,
+        "movie": "Ferris Bueller's Day Off",
+        "position": 19,
+        "song": "Save It, Ferris (unused)",
+        "artist": "Ira Newborn",
+        "duration": 40000,
+        "media": {}
+      },
+      {
+        "id": "album-20-20",
+        "rank": 20,
+        "movie": "Ferris Bueller's Day Off",
+        "position": 20,
+        "song": "Rooney Sneaks Around/Star Wars (main title)",
+        "artist": "Ira Newborn",
+        "duration": 145000,
+        "media": {}
+      },
+      {
+        "id": "album-20-21",
+        "rank": 20,
+        "movie": "Ferris Bueller's Day Off",
+        "position": 21,
+        "song": "Going to Take a Stand (unused)",
+        "artist": "Ira Newborn",
+        "duration": 210000,
+        "media": {}
+      },
+      {
+        "id": "album-20-22",
+        "rank": 20,
+        "movie": "Ferris Bueller's Day Off",
+        "position": 22,
+        "song": "Cameron Takes the Heat",
+        "artist": "Ira Newborn",
+        "duration": 55000,
+        "media": {}
+      },
+      {
+        "id": "album-20-23",
+        "rank": 20,
+        "movie": "Ferris Bueller's Day Off",
+        "position": 23,
+        "song": "Oh Shauna Jeannie",
+        "artist": "Ira Newborn",
+        "duration": 46000,
+        "media": {}
+      },
+      {
+        "id": "album-20-24",
+        "rank": 20,
+        "movie": "Ferris Bueller's Day Off",
+        "position": 24,
+        "song": "He’s Gonna Marry Me (unused)",
+        "artist": "Ira Newborn",
+        "duration": 82000,
+        "media": {}
+      },
+      {
+        "id": "album-20-25",
+        "rank": 20,
+        "movie": "Ferris Bueller's Day Off",
+        "position": 25,
+        "song": "Dog Food Rooney/Ferris Goes to Bed",
+        "artist": "Ira Newborn",
+        "duration": 59000,
+        "media": {}
+      },
+      {
+        "id": "album-20-26",
+        "rank": 20,
+        "movie": "Ferris Bueller's Day Off",
+        "position": 26,
+        "song": "Mom, Dad and Ferris",
+        "artist": "Ira Newborn",
+        "duration": 94000,
+        "media": {}
+      },
+      {
+        "id": "album-20-27",
+        "rank": 20,
+        "movie": "Ferris Bueller's Day Off",
+        "position": 27,
+        "song": "Ferris on Line 2 (alternate)",
+        "artist": "Ira Newborn",
+        "duration": 41000,
+        "media": {}
+      },
+      {
+        "id": "album-20-28",
+        "rank": 20,
+        "movie": "Ferris Bueller's Day Off",
+        "position": 28,
+        "song": "Theme From Star Trek (unused)",
+        "artist": "Ira Newborn",
+        "duration": 30000,
+        "media": {}
+      },
+      {
+        "id": "album-20-29",
+        "rank": 20,
+        "movie": "Ferris Bueller's Day Off",
+        "position": 29,
+        "song": "Cameron Takes the Heat (alternate)",
+        "artist": "Ira Newborn",
+        "duration": 57000,
+        "media": {}
+      },
+      {
+        "id": "album-20-30",
+        "rank": 20,
+        "movie": "Ferris Bueller's Day Off",
+        "position": 30,
+        "song": "Coughlin Bros. Mortuary",
+        "artist": "Ira Newborn",
+        "duration": 27000,
+        "media": {}
+      },
+      {
+        "id": "album-20-31",
+        "rank": 20,
+        "movie": "Ferris Bueller's Day Off",
+        "position": 31,
+        "song": "Celebrated Minuet",
+        "artist": "Ira Newborn",
+        "duration": 97000,
+        "media": {}
+      },
+      {
+        "id": "album-20-32",
+        "rank": 20,
+        "movie": "Ferris Bueller's Day Off",
+        "position": 32,
+        "song": "Ballpark Baloney",
+        "artist": "Ira Newborn",
+        "duration": 70000,
+        "media": {}
+      },
+      {
+        "id": "album-20-33",
+        "rank": 20,
+        "movie": "Ferris Bueller's Day Off",
+        "position": 33,
+        "song": "Polka Medley",
+        "artist": "Ira Newborn",
+        "duration": 198000,
+        "media": {}
+      },
+      {
+        "id": "album-20-34",
+        "rank": 20,
+        "movie": "Ferris Bueller's Day Off",
+        "position": 34,
+        "song": "I’m Afraid (instrumental film version)",
+        "artist": "Blue Room",
+        "duration": 291000,
+        "media": {}
+      },
+      {
+        "id": "album-20-35",
+        "rank": 20,
+        "movie": "Ferris Bueller's Day Off",
+        "position": 35,
+        "song": "Twist and Shout (marching band overlay)",
+        "artist": "Ira Newborn",
+        "duration": 155000,
+        "media": {}
+      }
+    ]
+  },
+  "27": {
+    "edition": "Star Wars: A New Hope (Original Motion Picture Score)",
+    "album_art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/29/1c/17/291c1798-5d54-9b64-4b89-a19805cec0f8/18UMGIM22119.rgb.jpg/100x100bb.jpg",
+    "album_links": {
+      "applemusic": {
+        "url": "https://music.apple.com/us/album/star-wars-a-new-hope-original-motion-picture-score/1375814280?uo=4"
+      },
+      "spotify": {
+        "url": "https://open.spotify.com/album/55gMu4AvAKCbCaGv3GIXgy"
+      }
+    },
+    "apple_coverage": {
+      "total": 16,
+      "playable": 16,
+      "unknown": 0
+    },
+    "listing": [
+      {
+        "id": "album-27-1",
+        "rank": 27,
+        "movie": "Star Wars",
+        "position": 1,
+        "song": "Main Title",
+        "artist": "John Williams & London Symphony Orchestra",
+        "duration": 324227,
+        "media": {
+          "applemusic": {
+            "id": "1375814284",
+            "url": "https://music.apple.com/us/album/main-title/1375814280?i=1375814284&uo=4"
+          },
+          "spotify": {
+            "position": 1,
+            "id": "3ZSf1TJZyRb0rnWYuUtdX4",
+            "url": "https://open.spotify.com/track/3ZSf1TJZyRb0rnWYuUtdX4"
+          }
+        }
+      },
+      {
+        "id": "album-27-2",
+        "rank": 27,
+        "movie": "Star Wars",
+        "position": 2,
+        "song": "Imperial Attack",
+        "artist": "John Williams & London Symphony Orchestra",
+        "duration": 378307,
+        "media": {
+          "applemusic": {
+            "id": "1375815407",
+            "url": "https://music.apple.com/us/album/imperial-attack/1375814280?i=1375815407&uo=4"
+          },
+          "spotify": {
+            "position": 2,
+            "id": "3KVsq9veMUESIb3ln7Rowv",
+            "url": "https://open.spotify.com/track/3KVsq9veMUESIb3ln7Rowv"
+          }
+        }
+      },
+      {
+        "id": "album-27-3",
+        "rank": 27,
+        "movie": "Star Wars",
+        "position": 3,
+        "song": "Princess Leia's Theme",
+        "artist": "John Williams & London Symphony Orchestra",
+        "duration": 263210,
+        "media": {
+          "applemusic": {
+            "id": "1375815408",
+            "url": "https://music.apple.com/us/album/princess-leias-theme/1375814280?i=1375815408&uo=4"
+          },
+          "spotify": {
+            "position": 3,
+            "id": "7hlYfQpGJWdheP2quiyz8j",
+            "url": "https://open.spotify.com/track/7hlYfQpGJWdheP2quiyz8j"
+          }
+        }
+      },
+      {
+        "id": "album-27-4",
+        "rank": 27,
+        "movie": "Star Wars",
+        "position": 4,
+        "song": "The Desert and the Robot Auction",
+        "artist": "John Williams & London Symphony Orchestra",
+        "duration": 172309,
+        "media": {
+          "applemusic": {
+            "id": "1375815409",
+            "url": "https://music.apple.com/us/album/the-desert-and-the-robot-auction/1375814280?i=1375815409&uo=4"
+          },
+          "spotify": {
+            "position": 4,
+            "id": "6I50fU69S2yz4yc96r55s2",
+            "url": "https://open.spotify.com/track/6I50fU69S2yz4yc96r55s2"
+          }
+        }
+      },
+      {
+        "id": "album-27-5",
+        "rank": 27,
+        "movie": "Star Wars",
+        "position": 5,
+        "song": "Ben's Death and TIE Fighter Attack",
+        "artist": "John Williams & London Symphony Orchestra",
+        "duration": 233749,
+        "media": {
+          "applemusic": {
+            "id": "1375815410",
+            "url": "https://music.apple.com/us/album/bens-death-and-tie-fighter-attack/1375814280?i=1375815410&uo=4"
+          },
+          "spotify": {
+            "position": 5,
+            "id": "4bCeqjpV9iyqM3UFJuTJf3",
+            "url": "https://open.spotify.com/track/4bCeqjpV9iyqM3UFJuTJf3"
+          }
+        }
+      },
+      {
+        "id": "album-27-6",
+        "rank": 27,
+        "movie": "Star Wars",
+        "position": 6,
+        "song": "The Little People Work",
+        "artist": "John Williams & London Symphony Orchestra",
+        "duration": 248326,
+        "media": {
+          "applemusic": {
+            "id": "1375815411",
+            "url": "https://music.apple.com/us/album/the-little-people-work/1375814280?i=1375815411&uo=4"
+          },
+          "spotify": {
+            "position": 6,
+            "id": "2FMeboz4OrxtJz49sJsg4d",
+            "url": "https://open.spotify.com/track/2FMeboz4OrxtJz49sJsg4d"
+          }
+        }
+      },
+      {
+        "id": "album-27-7",
+        "rank": 27,
+        "movie": "Star Wars",
+        "position": 7,
+        "song": "Rescue of the Princess",
+        "artist": "John Williams & London Symphony Orchestra",
+        "duration": 287487,
+        "media": {
+          "applemusic": {
+            "id": "1375815412",
+            "url": "https://music.apple.com/us/album/rescue-of-the-princess/1375814280?i=1375815412&uo=4"
+          },
+          "spotify": {
+            "position": 7,
+            "id": "15VDap1Kj0FjLe1VWADhW2",
+            "url": "https://open.spotify.com/track/15VDap1Kj0FjLe1VWADhW2"
+          }
+        }
+      },
+      {
+        "id": "album-27-8",
+        "rank": 27,
+        "movie": "Star Wars",
+        "position": 8,
+        "song": "Inner City",
+        "artist": "John Williams & London Symphony Orchestra",
+        "duration": 254520,
+        "media": {
+          "applemusic": {
+            "id": "1375815414",
+            "url": "https://music.apple.com/us/album/inner-city/1375814280?i=1375815414&uo=4"
+          },
+          "spotify": {
+            "position": 8,
+            "id": "2FNM1hkj22dtos4SmRsjND",
+            "url": "https://open.spotify.com/track/2FNM1hkj22dtos4SmRsjND"
+          }
+        }
+      },
+      {
+        "id": "album-27-9",
+        "rank": 27,
+        "movie": "Star Wars",
+        "position": 9,
+        "song": "Cantina Band",
+        "artist": "John Williams & London Symphony Orchestra",
+        "duration": 164293,
+        "media": {
+          "applemusic": {
+            "id": "1375815415",
+            "url": "https://music.apple.com/us/album/cantina-band/1375814280?i=1375815415&uo=4"
+          },
+          "spotify": {
+            "position": 9,
+            "id": "5ZSAdkQb23NPIcUGt6exdm",
+            "url": "https://open.spotify.com/track/5ZSAdkQb23NPIcUGt6exdm"
+          }
+        }
+      },
+      {
+        "id": "album-27-10",
+        "rank": 27,
+        "movie": "Star Wars",
+        "position": 10,
+        "song": "The Land of the Sand People",
+        "artist": "John Williams & London Symphony Orchestra",
+        "duration": 175780,
+        "media": {
+          "applemusic": {
+            "id": "1375815416",
+            "url": "https://music.apple.com/us/album/the-land-of-the-sand-people/1375814280?i=1375815416&uo=4"
+          },
+          "spotify": {
+            "position": 10,
+            "id": "21n9uPZmtIKoWnuzliKwgk",
+            "url": "https://open.spotify.com/track/21n9uPZmtIKoWnuzliKwgk"
+          }
+        }
+      },
+      {
+        "id": "album-27-11",
+        "rank": 27,
+        "movie": "Star Wars",
+        "position": 11,
+        "song": "Mouse Robot and Blasting Off",
+        "artist": "John Williams & London Symphony Orchestra",
+        "duration": 243867,
+        "media": {
+          "applemusic": {
+            "id": "1375815422",
+            "url": "https://music.apple.com/us/album/mouse-robot-and-blasting-off/1375814280?i=1375815422&uo=4"
+          },
+          "spotify": {
+            "position": 11,
+            "id": "2Xu7MPDIsDobH3czJMAhZM",
+            "url": "https://open.spotify.com/track/2Xu7MPDIsDobH3czJMAhZM"
+          }
+        }
+      },
+      {
+        "id": "album-27-12",
+        "rank": 27,
+        "movie": "Star Wars",
+        "position": 12,
+        "song": "The Return Home",
+        "artist": "John Williams & London Symphony Orchestra",
+        "duration": 171871,
+        "media": {
+          "applemusic": {
+            "id": "1375815643",
+            "url": "https://music.apple.com/us/album/the-return-home/1375814280?i=1375815643&uo=4"
+          },
+          "spotify": {
+            "position": 12,
+            "id": "2QWIR3HjVDjP65EmfYKzBt",
+            "url": "https://open.spotify.com/track/2QWIR3HjVDjP65EmfYKzBt"
+          }
+        }
+      },
+      {
+        "id": "album-27-13",
+        "rank": 27,
+        "movie": "Star Wars",
+        "position": 13,
+        "song": "The Walls Converge",
+        "artist": "John Williams & London Symphony Orchestra",
+        "duration": 276468,
+        "media": {
+          "applemusic": {
+            "id": "1375815645",
+            "url": "https://music.apple.com/us/album/the-walls-converge/1375814280?i=1375815645&uo=4"
+          },
+          "spotify": {
+            "position": 13,
+            "id": "2Nh7tGG4fQcEvKd824PNg7",
+            "url": "https://open.spotify.com/track/2Nh7tGG4fQcEvKd824PNg7"
+          }
+        }
+      },
+      {
+        "id": "album-27-14",
+        "rank": 27,
+        "movie": "Star Wars",
+        "position": 14,
+        "song": "The Princess Appears",
+        "artist": "John Williams & London Symphony Orchestra",
+        "duration": 247475,
+        "media": {
+          "applemusic": {
+            "id": "1375815649",
+            "url": "https://music.apple.com/us/album/the-princess-appears/1375814280?i=1375815649&uo=4"
+          },
+          "spotify": {
+            "position": 14,
+            "id": "0mcjp7typ1CcpSiycHZT2E",
+            "url": "https://open.spotify.com/track/0mcjp7typ1CcpSiycHZT2E"
+          }
+        }
+      },
+      {
+        "id": "album-27-15",
+        "rank": 27,
+        "movie": "Star Wars",
+        "position": 15,
+        "song": "The Last Battle",
+        "artist": "John Williams & London Symphony Orchestra",
+        "duration": 729153,
+        "media": {
+          "applemusic": {
+            "id": "1375815651",
+            "url": "https://music.apple.com/us/album/the-last-battle/1375814280?i=1375815651&uo=4"
+          },
+          "spotify": {
+            "position": 15,
+            "id": "1S4P7FNKSozIWwmkhb9VGq",
+            "url": "https://open.spotify.com/track/1S4P7FNKSozIWwmkhb9VGq"
+          }
+        }
+      },
+      {
+        "id": "album-27-16",
+        "rank": 27,
+        "movie": "Star Wars",
+        "position": 16,
+        "song": "The Throne Room and End Title",
+        "artist": "John Williams & London Symphony Orchestra",
+        "duration": 334411,
+        "media": {
+          "applemusic": {
+            "id": "1375815653",
+            "url": "https://music.apple.com/us/album/the-throne-room-and-end-title/1375814280?i=1375815653&uo=4"
+          },
+          "spotify": {
+            "position": 16,
+            "id": "3HjDvnmiTLKaDalq4u2Hem",
+            "url": "https://open.spotify.com/track/3HjDvnmiTLKaDalq4u2Hem"
+          }
+        }
+      }
+    ]
+  },
+  "29": {
+    "edition": "Easy Rider (Music From the Soundtrack)",
+    "album_art": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/cd/2a/eb/cd2aebb9-9f0f-6377-6b5a-f99016fa31c8/06UMGIM05102.rgb.jpg/100x100bb.jpg",
+    "album_links": {
+      "applemusic": {
+        "id": "1469577900",
+        "url": "https://music.apple.com/us/album/easy-rider-music-from-the-soundtrack/1469577900?uo=4"
+      }
+    },
+    "apple_coverage": {
+      "total": 10,
+      "playable": 4,
+      "unknown": 0
+    },
+    "listing": [
+      {
+        "id": "album-29-1",
+        "rank": 29,
+        "movie": "Easy Rider",
+        "position": 1,
+        "song": "The Pusher",
+        "artist": "Steppenwolf",
+        "duration": 349509,
+        "media": {
+          "applemusic": {
+            "id": "1469577909",
+            "url": "https://music.apple.com/us/album/the-pusher/1469577900?i=1469577909&uo=4"
+          }
+        }
+      },
+      {
+        "id": "album-29-2",
+        "rank": 29,
+        "movie": "Easy Rider",
+        "position": 2,
+        "song": "Born To Be Wild",
+        "artist": "Steppenwolf",
+        "duration": 216699,
+        "media": {
+          "applemusic": {
+            "id": "1469577917",
+            "url": "https://music.apple.com/us/album/born-to-be-wild/1469577900?i=1469577917&uo=4"
+          }
+        }
+      },
+      {
+        "id": "album-29-3",
+        "rank": 29,
+        "movie": "Easy Rider",
+        "position": 3,
+        "song": "The Weight",
+        "artist": "Smith",
+        "duration": 274160,
+        "media": {
+          "applemusic": {
+            "id": "1469577921",
+            "url": "https://music.apple.com/us/album/the-weight/1469577900?i=1469577921&uo=4"
+          }
+        }
+      },
+      {
+        "id": "album-29-4",
+        "rank": 29,
+        "movie": "Easy Rider",
+        "position": 4,
+        "song": "Wasn't Born To Follow",
+        "artist": "The Byrds",
+        "duration": 122405,
+        "media": {
+          "applemusic": {
+            "id": "1469578111",
+            "url": "https://music.apple.com/us/album/wasnt-born-to-follow/1469577900?i=1469578111&uo=4"
+          }
+        }
+      },
+      {
+        "id": "album-29-5",
+        "rank": 29,
+        "movie": "Easy Rider",
+        "position": 5,
+        "song": "If You Want To Be a Bird (Bird Song)",
+        "artist": "The Holy Modal Rounders",
+        "duration": 154779,
+        "media": {
+          "applemusic": {
+            "id": "1469578120",
+            "url": "https://music.apple.com/us/album/if-you-want-to-be-a-bird-bird-song/1469577900?i=1469578120&uo=4"
+          }
+        }
+      },
+      {
+        "id": "album-29-6",
+        "rank": 29,
+        "movie": "Easy Rider",
+        "position": 6,
+        "song": "Don't Bogart Me (aka Don't Bogart That Joint)",
+        "artist": "The Fraternity of Man",
+        "duration": 184202,
+        "media": {
+          "applemusic": {
+            "id": "1469578129",
+            "url": "https://music.apple.com/us/album/dont-bogart-me-aka-dont-bogart-that-joint/1469577900?i=1469578129&uo=4"
+          }
+        }
+      },
+      {
+        "id": "album-29-7",
+        "rank": 29,
+        "movie": "Easy Rider",
+        "position": 7,
+        "song": "If 6 Was 9",
+        "artist": "The Jimi Hendrix Experience",
+        "duration": 333959,
+        "media": {
+          "applemusic": {
+            "id": "1469578201",
+            "url": "https://music.apple.com/us/album/if-6-was-9/1469577900?i=1469578201&uo=4"
+          }
+        }
+      },
+      {
+        "id": "album-29-8",
+        "rank": 29,
+        "movie": "Easy Rider",
+        "position": 8,
+        "song": "Kyrie Ellison Mardi Gras",
+        "artist": "The Electric Prunes",
+        "duration": 240325,
+        "media": {
+          "applemusic": {
+            "id": "1469578207",
+            "url": "https://music.apple.com/us/album/kyrie-ellison-mardi-gras/1469577900?i=1469578207&uo=4"
+          }
+        }
+      },
+      {
+        "id": "album-29-9",
+        "rank": 29,
+        "movie": "Easy Rider",
+        "position": 9,
+        "song": "It's Alright Ma (I'm Only Bleeding)",
+        "artist": "Roger McGuinn",
+        "duration": 220279,
+        "media": {
+          "applemusic": {
+            "id": "1469578215",
+            "url": "https://music.apple.com/us/album/its-alright-ma-im-only-bleeding/1469577900?i=1469578215&uo=4"
+          }
+        }
+      },
+      {
+        "id": "album-29-10",
+        "rank": 29,
+        "movie": "Easy Rider",
+        "position": 10,
+        "song": "Ballad of Easy Rider",
+        "artist": "Roger McGuinn",
+        "duration": 134665,
+        "media": {
+          "applemusic": {
+            "id": "1469578224",
+            "url": "https://music.apple.com/us/album/ballad-of-easy-rider/1469577900?i=1469578224&uo=4"
+          }
+        }
+      }
+    ],
+    "other_releases": [
+      {
+        "type": "Deluxe song soundtrack",
+        "title": "Easy Rider (Original Motion Picture Soundtrack / Deluxe Edition)",
+        "url": "https://music.apple.com/us/album/easy-rider-original-motion-picture-soundtrack-deluxe/1455539188?uo=4",
+        "count": 29,
+        "note": "Apple’s US catalog flagged 15 of 29 tracks streamable on this edition."
+      }
+    ]
+  },
+  "16": {
+    "edition": "Donnie Darko (Original Motion Picture Soundtrack) · Original score",
+    "album_art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/9b/85/d1/9b85d149-a6da-ca8e-ce29-352a7e4ebfd7/751937180227.png/100x100bb.jpg",
+    "album_links": {
+      "applemusic": {
+        "id": "906900583",
+        "url": "https://music.apple.com/us/album/donnie-darko-original-motion-picture-soundtrack/906900583?uo=4"
+      }
+    },
+    "apple_coverage": {
+      "total": 18,
+      "playable": 18,
+      "unknown": 0
+    },
+    "listing": [
+      {
+        "id": "album-16-1",
+        "rank": 16,
+        "movie": "Donnie Darko",
+        "position": 1,
+        "song": "Carpathian Ridge",
+        "artist": "Michael Andrews",
+        "duration": 94133,
+        "media": {
+          "applemusic": {
+            "id": "906900590",
+            "url": "https://music.apple.com/us/album/carpathian-ridge/906900583?i=906900590&uo=4"
+          }
+        },
+        "playedId": null
+      },
+      {
+        "id": "album-16-2",
+        "rank": 16,
+        "movie": "Donnie Darko",
+        "position": 2,
+        "song": "The Tangent Universe",
+        "artist": "Michael Andrews",
+        "duration": 108773,
+        "media": {
+          "applemusic": {
+            "id": "906900593",
+            "url": "https://music.apple.com/us/album/the-tangent-universe/906900583?i=906900593&uo=4"
+          }
+        },
+        "playedId": null
+      },
+      {
+        "id": "album-16-3",
+        "rank": 16,
+        "movie": "Donnie Darko",
+        "position": 3,
+        "song": "The Artifact & Living",
+        "artist": "Michael Andrews",
+        "duration": 147840,
+        "media": {
+          "applemusic": {
+            "id": "906900594",
+            "url": "https://music.apple.com/us/album/the-artifact-living/906900583?i=906900594&uo=4"
+          }
+        },
+        "playedId": null
+      },
+      {
+        "id": "album-16-4",
+        "rank": 16,
+        "movie": "Donnie Darko",
+        "position": 4,
+        "song": "Middlesex Times",
+        "artist": "Michael Andrews",
+        "duration": 99720,
+        "media": {
+          "applemusic": {
+            "id": "906900595",
+            "url": "https://music.apple.com/us/album/middlesex-times/906900583?i=906900595&uo=4"
+          }
+        },
+        "playedId": null
+      },
+      {
+        "id": "album-16-5",
+        "rank": 16,
+        "movie": "Donnie Darko",
+        "position": 5,
+        "song": "Manipulated Living",
+        "artist": "Michael Andrews",
+        "duration": 126360,
+        "media": {
+          "applemusic": {
+            "id": "906900596",
+            "url": "https://music.apple.com/us/album/manipulated-living/906900583?i=906900596&uo=4"
+          }
+        },
+        "playedId": null
+      },
+      {
+        "id": "album-16-6",
+        "rank": 16,
+        "movie": "Donnie Darko",
+        "position": 6,
+        "song": "Philosophy of Time Travel",
+        "artist": "Michael Andrews",
+        "duration": 120773,
+        "media": {
+          "applemusic": {
+            "id": "906900598",
+            "url": "https://music.apple.com/us/album/philosophy-of-time-travel/906900583?i=906900598&uo=4"
+          }
+        },
+        "playedId": null
+      },
+      {
+        "id": "album-16-7",
+        "rank": 16,
+        "movie": "Donnie Darko",
+        "position": 7,
+        "song": "Liquid Spear Waltz",
+        "artist": "Michael Andrews",
+        "duration": 92720,
+        "media": {
+          "applemusic": {
+            "id": "906900599",
+            "url": "https://music.apple.com/us/album/liquid-spear-waltz/906900583?i=906900599&uo=4"
+          }
+        },
+        "playedId": null
+      },
+      {
+        "id": "album-16-8",
+        "rank": 16,
+        "movie": "Donnie Darko",
+        "position": 8,
+        "song": "Gretchen Ross",
+        "artist": "Michael Andrews",
+        "duration": 51867,
+        "media": {
+          "applemusic": {
+            "id": "906900601",
+            "url": "https://music.apple.com/us/album/gretchen-ross/906900583?i=906900601&uo=4"
+          }
+        },
+        "playedId": null
+      },
+      {
+        "id": "album-16-9",
+        "rank": 16,
+        "movie": "Donnie Darko",
+        "position": 9,
+        "song": "Burn It to the Ground",
+        "artist": "Michael Andrews",
+        "duration": 117253,
+        "media": {
+          "applemusic": {
+            "id": "906900604",
+            "url": "https://music.apple.com/us/album/burn-it-to-the-ground/906900583?i=906900604&uo=4"
+          }
+        },
+        "playedId": null
+      },
+      {
+        "id": "album-16-10",
+        "rank": 16,
+        "movie": "Donnie Darko",
+        "position": 10,
+        "song": "Slipping Away",
+        "artist": "Michael Andrews",
+        "duration": 75587,
+        "media": {
+          "applemusic": {
+            "id": "906900606",
+            "url": "https://music.apple.com/us/album/slipping-away/906900583?i=906900606&uo=4"
+          }
+        },
+        "playedId": null
+      },
+      {
+        "id": "album-16-11",
+        "rank": 16,
+        "movie": "Donnie Darko",
+        "position": 11,
+        "song": "Rosie Darko",
+        "artist": "Michael Andrews",
+        "duration": 83627,
+        "media": {
+          "applemusic": {
+            "id": "906900608",
+            "url": "https://music.apple.com/us/album/rosie-darko/906900583?i=906900608&uo=4"
+          }
+        },
+        "playedId": null
+      },
+      {
+        "id": "album-16-12",
+        "rank": 16,
+        "movie": "Donnie Darko",
+        "position": 12,
+        "song": "Cellar Door",
+        "artist": "Michael Andrews",
+        "duration": 63867,
+        "media": {
+          "applemusic": {
+            "id": "906900610",
+            "url": "https://music.apple.com/us/album/cellar-door/906900583?i=906900610&uo=4"
+          }
+        },
+        "playedId": null
+      },
+      {
+        "id": "album-16-13",
+        "rank": 16,
+        "movie": "Donnie Darko",
+        "position": 13,
+        "song": "Ensurance Trap",
+        "artist": "Michael Andrews",
+        "duration": 189080,
+        "media": {
+          "applemusic": {
+            "id": "906900612",
+            "url": "https://music.apple.com/us/album/ensurance-trap/906900583?i=906900612&uo=4"
+          }
+        },
+        "playedId": null
+      },
+      {
+        "id": "album-16-14",
+        "rank": 16,
+        "movie": "Donnie Darko",
+        "position": 14,
+        "song": "Waltz in the 4th Dimension",
+        "artist": "Michael Andrews",
+        "duration": 164347,
+        "media": {
+          "applemusic": {
+            "id": "906900614",
+            "url": "https://music.apple.com/us/album/waltz-in-the-4th-dimension/906900583?i=906900614&uo=4"
+          }
+        },
+        "playedId": null
+      },
+      {
+        "id": "album-16-15",
+        "rank": 16,
+        "movie": "Donnie Darko",
+        "position": 15,
+        "song": "Time Travel",
+        "artist": "Michael Andrews",
+        "duration": 179000,
+        "media": {
+          "applemusic": {
+            "id": "906900615",
+            "url": "https://music.apple.com/us/album/time-travel/906900583?i=906900615&uo=4"
+          }
+        },
+        "playedId": null
+      },
+      {
+        "id": "album-16-16",
+        "rank": 16,
+        "movie": "Donnie Darko",
+        "position": 16,
+        "song": "Did You Know Him?",
+        "artist": "Michael Andrews",
+        "duration": 110373,
+        "media": {
+          "applemusic": {
+            "id": "906900617",
+            "url": "https://music.apple.com/us/album/did-you-know-him/906900583?i=906900617&uo=4"
+          }
+        },
+        "playedId": null
+      },
+      {
+        "id": "album-16-17",
+        "rank": 16,
+        "movie": "Donnie Darko",
+        "position": 17,
+        "song": "Mad World (feat. Gary Jules)",
+        "artist": "Michael Andrews",
+        "duration": 184827,
+        "media": {
+          "applemusic": {
+            "id": "906900619",
+            "url": "https://music.apple.com/us/album/mad-world-feat-gary-jules/906900583?i=906900619&uo=4"
+          }
+        },
+        "playedId": null
+      },
+      {
+        "id": "album-16-18",
+        "rank": 16,
+        "movie": "Donnie Darko",
+        "position": 18,
+        "song": "Mad World (Alternate Version) [feat. Gary Jules]",
+        "artist": "Michael Andrews",
+        "duration": 218187,
+        "media": {
+          "applemusic": {
+            "id": "906900620",
+            "url": "https://music.apple.com/us/album/mad-world-alternate-version-feat-gary-jules/906900583?i=906900620&uo=4"
+          }
+        },
+        "playedId": null
+      }
+    ]
+  },
+  "32": {
+    "edition": "The Big Chill (Original Motion Picture Soundtrack) [15th Anniversary] · Anniversary edition",
+    "album_art": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/9f/e7/f9/9fe7f9f4-ba2f-b369-707f-76899faf1f2c/06UMGIM07593.rgb.jpg/100x100bb.jpg",
+    "album_links": {
+      "applemusic": {
+        "id": "1469579642",
+        "url": "https://music.apple.com/us/album/the-big-chill-original-motion-picture-soundtrack-15th/1469579642?uo=4"
+      }
+    },
+    "apple_coverage": {
+      "total": 10,
+      "playable": 7,
+      "unknown": 0
+    },
+    "listing": [
+      {
+        "id": "album-32-1",
+        "rank": 32,
+        "movie": "The Big Chill",
+        "position": 1,
+        "song": "I Heard It Through the Grapevine",
+        "artist": "Marvin Gaye",
+        "duration": 301493,
+        "media": {
+          "applemusic": {
+            "id": "1469579643",
+            "url": "https://music.apple.com/us/album/i-heard-it-through-the-grapevine/1469579642?i=1469579643&uo=4"
+          }
+        },
+        "playedId": "air-b014d5582ac91eb6"
+      },
+      {
+        "id": "album-32-2",
+        "rank": 32,
+        "movie": "The Big Chill",
+        "position": 2,
+        "song": "My Girl",
+        "artist": "The Temptations",
+        "duration": 163707,
+        "media": {
+          "applemusic": {
+            "id": "1469579653",
+            "url": "https://music.apple.com/us/album/my-girl/1469579642?i=1469579653&uo=4"
+          }
+        },
+        "playedId": null
+      },
+      {
+        "id": "album-32-3",
+        "rank": 32,
+        "movie": "The Big Chill",
+        "position": 3,
+        "song": "Good Lovin'",
+        "artist": "The Rascals",
+        "duration": 150960,
+        "media": {
+          "applemusic": {
+            "id": "1469579656",
+            "url": "https://music.apple.com/us/album/good-lovin/1469579642?i=1469579656&uo=4"
+          }
+        },
+        "playedId": null
+      },
+      {
+        "id": "album-32-4",
+        "rank": 32,
+        "movie": "The Big Chill",
+        "position": 4,
+        "song": "The Tracks of My Tears",
+        "artist": "Smokey Robinson & The Miracles",
+        "duration": 176707,
+        "media": {
+          "applemusic": {
+            "id": "1469579659",
+            "url": "https://music.apple.com/us/album/the-tracks-of-my-tears/1469579642?i=1469579659&uo=4"
+          }
+        },
+        "playedId": null
+      },
+      {
+        "id": "album-32-5",
+        "rank": 32,
+        "movie": "The Big Chill",
+        "position": 5,
+        "song": "Joy to the World (Edit)",
+        "artist": "Three Dog Night",
+        "duration": 216227,
+        "media": {
+          "applemusic": {
+            "id": "1469579665",
+            "url": "https://music.apple.com/us/album/joy-to-the-world-edit/1469579642?i=1469579665&uo=4"
+          }
+        },
+        "playedId": null
+      },
+      {
+        "id": "album-32-6",
+        "rank": 32,
+        "movie": "The Big Chill",
+        "position": 6,
+        "song": "Ain't Too Proud to Beg",
+        "artist": "The Temptations",
+        "duration": 153040,
+        "media": {
+          "applemusic": {
+            "id": "1469579790",
+            "url": "https://music.apple.com/us/album/aint-too-proud-to-beg/1469579642?i=1469579790&uo=4"
+          }
+        },
+        "playedId": null
+      },
+      {
+        "id": "album-32-7",
+        "rank": 32,
+        "movie": "The Big Chill",
+        "position": 7,
+        "song": "(You Make Me Feel Like) A Natural Woman",
+        "artist": "Aretha Franklin",
+        "duration": 162427,
+        "media": {
+          "applemusic": {
+            "id": "1469579792",
+            "url": "https://music.apple.com/us/album/you-make-me-feel-like-a-natural-woman/1469579642?i=1469579792&uo=4"
+          }
+        },
+        "playedId": null
+      },
+      {
+        "id": "album-32-8",
+        "rank": 32,
+        "movie": "The Big Chill",
+        "position": 8,
+        "song": "I Second That Emotion",
+        "artist": "Smokey Robinson & The Miracles",
+        "duration": 168373,
+        "media": {
+          "applemusic": {
+            "id": "1469579794",
+            "url": "https://music.apple.com/us/album/i-second-that-emotion/1469579642?i=1469579794&uo=4"
+          }
+        },
+        "playedId": null
+      },
+      {
+        "id": "album-32-9",
+        "rank": 32,
+        "movie": "The Big Chill",
+        "position": 9,
+        "song": "A Whiter Shade of Pale",
+        "artist": "Procol Harum",
+        "duration": 243200,
+        "media": {
+          "applemusic": {
+            "id": "1469579797",
+            "url": "https://music.apple.com/us/album/a-whiter-shade-of-pale/1469579642?i=1469579797&uo=4"
+          }
+        },
+        "playedId": null
+      },
+      {
+        "id": "album-32-10",
+        "rank": 32,
+        "movie": "The Big Chill",
+        "position": 10,
+        "song": "Tell Him",
+        "artist": "The Exciters",
+        "duration": 149933,
+        "media": {
+          "applemusic": {
+            "id": "1469579800",
+            "url": "https://music.apple.com/us/album/tell-him/1469579642?i=1469579800&uo=4"
+          }
+        },
+        "playedId": null
+      }
+    ]
+  },
+  "33": {
+    "edition": "The Sound Of Music (Original Soundtrack Recording) · Original film cast recording",
+    "album_art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a0/ed/16/a0ed16c5-87b6-10cd-c528-baa75475d1bb/20CRGIM25364.rgb.jpg/100x100bb.jpg",
+    "album_links": {
+      "applemusic": {
+        "id": "1550187908",
+        "url": "https://music.apple.com/us/album/the-sound-of-music-original-soundtrack-recording/1550187908?uo=4"
+      }
+    },
+    "apple_coverage": {
+      "total": 16,
+      "playable": 16,
+      "unknown": 0
+    },
+    "listing": [
+      {
+        "id": "album-33-1",
+        "rank": 33,
+        "movie": "The Sound of Music",
+        "position": 1,
+        "song": "Prelude / The Sound Of Music (Medley)",
+        "artist": "Irwin Kostal & Julie Andrews",
+        "duration": 166693,
+        "media": {
+          "applemusic": {
+            "id": "1550187917",
+            "url": "https://music.apple.com/us/album/prelude-the-sound-of-music-medley/1550187908?i=1550187917&uo=4"
+          }
+        },
+        "playedId": null
+      },
+      {
+        "id": "album-33-2",
+        "rank": 33,
+        "movie": "The Sound of Music",
+        "position": 2,
+        "song": "Overture / Preludium (Dixit Dominus) [Medley]",
+        "artist": "Anna Lee, Portia Nelson, Marni Nixon & Evadne Baker",
+        "duration": 195667,
+        "media": {
+          "applemusic": {
+            "id": "1550187920",
+            "url": "https://music.apple.com/us/album/overture-preludium-dixit-dominus-medley/1550187908?i=1550187920&uo=4"
+          }
+        },
+        "playedId": null
+      },
+      {
+        "id": "album-33-3",
+        "rank": 33,
+        "movie": "The Sound of Music",
+        "position": 3,
+        "song": "Morning Hymn / Alleluia (Medley)",
+        "artist": "Evadne Baker, Anna Lee, Marni Nixon & Portia Nelson",
+        "duration": 124507,
+        "media": {
+          "applemusic": {
+            "id": "1550187923",
+            "url": "https://music.apple.com/us/album/morning-hymn-alleluia-medley/1550187908?i=1550187923&uo=4"
+          }
+        },
+        "playedId": null
+      },
+      {
+        "id": "album-33-4",
+        "rank": 33,
+        "movie": "The Sound of Music",
+        "position": 4,
+        "song": "Maria",
+        "artist": "Evadne Baker, Anna Lee, Portia Nelson & Marni Nixon",
+        "duration": 199333,
+        "media": {
+          "applemusic": {
+            "id": "1550187931",
+            "url": "https://music.apple.com/us/album/maria/1550187908?i=1550187931&uo=4"
+          }
+        },
+        "playedId": null
+      },
+      {
+        "id": "album-33-5",
+        "rank": 33,
+        "movie": "The Sound of Music",
+        "position": 5,
+        "song": "I Have Confidence",
+        "artist": "Julie Andrews",
+        "duration": 208933,
+        "media": {
+          "applemusic": {
+            "id": "1550187935",
+            "url": "https://music.apple.com/us/album/i-have-confidence/1550187908?i=1550187935&uo=4"
+          }
+        },
+        "playedId": null
+      },
+      {
+        "id": "album-33-6",
+        "rank": 33,
+        "movie": "The Sound of Music",
+        "position": 6,
+        "song": "Sixteen Going On Seventeen",
+        "artist": "Charmian Carr & Dan Truhitte",
+        "duration": 200000,
+        "media": {
+          "applemusic": {
+            "id": "1550188241",
+            "url": "https://music.apple.com/us/album/sixteen-going-on-seventeen/1550187908?i=1550188241&uo=4"
+          }
+        },
+        "playedId": null
+      },
+      {
+        "id": "album-33-7",
+        "rank": 33,
+        "movie": "The Sound of Music",
+        "position": 7,
+        "song": "My Favorite Things",
+        "artist": "Julie Andrews",
+        "duration": 140893,
+        "media": {
+          "applemusic": {
+            "id": "1550188248",
+            "url": "https://music.apple.com/us/album/my-favorite-things/1550187908?i=1550188248&uo=4"
+          }
+        },
+        "playedId": "air-8c2fcc666a0ad316"
+      },
+      {
+        "id": "album-33-8",
+        "rank": 33,
+        "movie": "The Sound of Music",
+        "position": 8,
+        "song": "Do-Re-Mi",
+        "artist": "Julie Andrews, Nicholas Hammond, Debbie Turner, Duane Chase, Heather Menzies, Angela Cartwright, Kym Karath & Charmian Carr",
+        "duration": 335173,
+        "media": {
+          "applemusic": {
+            "id": "1550188252",
+            "url": "https://music.apple.com/us/album/do-re-mi/1550187908?i=1550188252&uo=4"
+          }
+        },
+        "playedId": null
+      },
+      {
+        "id": "album-33-9",
+        "rank": 33,
+        "movie": "The Sound of Music",
+        "position": 9,
+        "song": "The Sound Of Music",
+        "artist": "Charmain Carr, Heather Menzies, Nicholas Hammond, Duane Chase, Angela Cartwright, Debbie Turner, Kym Karath & Bill Lee",
+        "duration": 133027,
+        "media": {
+          "applemusic": {
+            "id": "1550188257",
+            "url": "https://music.apple.com/us/album/the-sound-of-music/1550187908?i=1550188257&uo=4"
+          }
+        },
+        "playedId": null
+      },
+      {
+        "id": "album-33-10",
+        "rank": 33,
+        "movie": "The Sound of Music",
+        "position": 10,
+        "song": "The Lonely Goatherd",
+        "artist": "Julie Andrews, Charmian Carr, Heather Menzies, Nicholas Hammond, Duane Chase, Angela Cartwright, Debbie Turner & Kym Karath",
+        "duration": 192800,
+        "media": {
+          "applemusic": {
+            "id": "1550188263",
+            "url": "https://music.apple.com/us/album/the-lonely-goatherd/1550187908?i=1550188263&uo=4"
+          }
+        },
+        "playedId": null
+      },
+      {
+        "id": "album-33-11",
+        "rank": 33,
+        "movie": "The Sound of Music",
+        "position": 11,
+        "song": "So Long, Farewell",
+        "artist": "Charmain Carr, Angela Cartwright, Duane Chase, Nicholas Hammond, Kym Karath, Heather Menzies & Debbie Turner",
+        "duration": 176400,
+        "media": {
+          "applemusic": {
+            "id": "1550188362",
+            "url": "https://music.apple.com/us/album/so-long-farewell/1550187908?i=1550188362&uo=4"
+          }
+        },
+        "playedId": null
+      },
+      {
+        "id": "album-33-12",
+        "rank": 33,
+        "movie": "The Sound of Music",
+        "position": 12,
+        "song": "Climb Ev'ry Mountain",
+        "artist": "Peggy Wood",
+        "duration": 138640,
+        "media": {
+          "applemusic": {
+            "id": "1550188367",
+            "url": "https://music.apple.com/us/album/climb-evry-mountain/1550187908?i=1550188367&uo=4"
+          }
+        },
+        "playedId": null
+      },
+      {
+        "id": "album-33-13",
+        "rank": 33,
+        "movie": "The Sound of Music",
+        "position": 13,
+        "song": "Something Good",
+        "artist": "Julie Andrews & Bill Lee",
+        "duration": 199360,
+        "media": {
+          "applemusic": {
+            "id": "1550188368",
+            "url": "https://music.apple.com/us/album/something-good/1550187908?i=1550188368&uo=4"
+          }
+        },
+        "playedId": null
+      },
+      {
+        "id": "album-33-14",
+        "rank": 33,
+        "movie": "The Sound of Music",
+        "position": 14,
+        "song": "Processional And Maria (The Wedding)",
+        "artist": "Anna Lee, Portia Nelson, Marni Nixon & Evadne Baker",
+        "duration": 149507,
+        "media": {
+          "applemusic": {
+            "id": "1550188369",
+            "url": "https://music.apple.com/us/album/processional-and-maria-the-wedding/1550187908?i=1550188369&uo=4"
+          }
+        },
+        "playedId": null
+      },
+      {
+        "id": "album-33-15",
+        "rank": 33,
+        "movie": "The Sound of Music",
+        "position": 15,
+        "song": "Edelweiss (Reprise)",
+        "artist": "Julie Andrews, Bill Lee, Charmian Carr, Angela Cartwright, Duane Chase, Nicholas Hammond, Kym Karath, Heather Menzies & Debbie Turner",
+        "duration": 112200,
+        "media": {
+          "applemusic": {
+            "id": "1550188566",
+            "url": "https://music.apple.com/us/album/edelweiss-reprise/1550187908?i=1550188566&uo=4"
+          }
+        },
+        "playedId": null
+      },
+      {
+        "id": "album-33-16",
+        "rank": 33,
+        "movie": "The Sound of Music",
+        "position": 16,
+        "song": "Climb Ev'ry Mountain (Reprise)",
+        "artist": "Julie Andrews",
+        "duration": 80760,
+        "media": {
+          "applemusic": {
+            "id": "1550188567",
+            "url": "https://music.apple.com/us/album/climb-evry-mountain-reprise/1550187908?i=1550188567&uo=4"
+          }
+        },
+        "playedId": null
+      }
+    ]
+  },
+  "35": {
+    "edition": "Back to the Future (Original Motion Picture Soundtrack) · Original film soundtrack",
+    "album_art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/09/78/fd/0978fd19-ae4c-605e-7e8a-4dd69c017717/15UMGIM17697.rgb.jpg/100x100bb.jpg",
+    "album_links": {
+      "applemusic": {
+        "id": "1440829748",
+        "url": "https://music.apple.com/us/album/back-to-the-future-original-motion-picture-soundtrack/1440829748?uo=4"
+      }
+    },
+    "apple_coverage": {
+      "total": 10,
+      "playable": 8,
+      "unknown": 0
+    },
+    "listing": [
+      {
+        "id": "album-35-1",
+        "rank": 35,
+        "movie": "Back to the Future",
+        "position": 1,
+        "song": "The Power of Love",
+        "artist": "Huey Lewis & The News",
+        "duration": 235067,
+        "media": {
+          "applemusic": {
+            "id": "1440829906",
+            "url": "https://music.apple.com/us/album/the-power-of-love/1440829748?i=1440829906&uo=4"
+          }
+        },
+        "playedId": "air-b2994e83e7499a4a"
+      },
+      {
+        "id": "album-35-2",
+        "rank": 35,
+        "movie": "Back to the Future",
+        "position": 2,
+        "song": "Time Bomb Town",
+        "artist": "Lindsey Buckingham",
+        "duration": 164293,
+        "media": {
+          "applemusic": {
+            "id": "1440829924",
+            "url": "https://music.apple.com/us/album/time-bomb-town/1440829748?i=1440829924&uo=4"
+          }
+        },
+        "playedId": null
+      },
+      {
+        "id": "album-35-3",
+        "rank": 35,
+        "movie": "Back to the Future",
+        "position": 3,
+        "song": "Back to the Future",
+        "artist": "The Outatime Orchestra",
+        "duration": 197333,
+        "media": {
+          "applemusic": {
+            "id": "1440829927",
+            "url": "https://music.apple.com/us/album/back-to-the-future/1440829748?i=1440829927&uo=4"
+          }
+        },
+        "playedId": null
+      },
+      {
+        "id": "album-35-4",
+        "rank": 35,
+        "movie": "Back to the Future",
+        "position": 4,
+        "song": "Heaven Is One Step Away",
+        "artist": "Eric Clapton",
+        "duration": 249000,
+        "media": {
+          "applemusic": {
+            "id": "1440829930",
+            "url": "https://music.apple.com/us/album/heaven-is-one-step-away/1440829748?i=1440829930&uo=4"
+          }
+        },
+        "playedId": null
+      },
+      {
+        "id": "album-35-5",
+        "rank": 35,
+        "movie": "Back to the Future",
+        "position": 5,
+        "song": "Back In Time",
+        "artist": "Huey Lewis & The News",
+        "duration": 257693,
+        "media": {
+          "applemusic": {
+            "id": "1440830084",
+            "url": "https://music.apple.com/us/album/back-in-time/1440829748?i=1440830084&uo=4"
+          }
+        },
+        "playedId": null
+      },
+      {
+        "id": "album-35-6",
+        "rank": 35,
+        "movie": "Back to the Future",
+        "position": 6,
+        "song": "Back to the Future Overture",
+        "artist": "The Outatime Orchestra",
+        "duration": 497293,
+        "media": {
+          "applemusic": {
+            "id": "1440830086",
+            "url": "https://music.apple.com/us/album/back-to-the-future-overture/1440829748?i=1440830086&uo=4"
+          }
+        },
+        "playedId": null
+      },
+      {
+        "id": "album-35-7",
+        "rank": 35,
+        "movie": "Back to the Future",
+        "position": 7,
+        "song": "The Wallflower (Dance With Me Henry) [feat. Richard Berry]",
+        "artist": "Etta James",
+        "duration": 161707,
+        "media": {
+          "applemusic": {
+            "id": "1440830092",
+            "url": "https://music.apple.com/us/album/the-wallflower-dance-with-me-henry-feat-richard-berry/1440829748?i=1440830092&uo=4"
+          }
+        },
+        "playedId": null
+      },
+      {
+        "id": "album-35-8",
+        "rank": 35,
+        "movie": "Back to the Future",
+        "position": 8,
+        "song": "Night Train (feat. The Starlighters)",
+        "artist": "Marvin Berry",
+        "duration": 134267,
+        "media": {
+          "applemusic": {
+            "id": "1440830095",
+            "url": "https://music.apple.com/us/album/night-train-feat-the-starlighters/1440829748?i=1440830095&uo=4"
+          }
+        },
+        "playedId": null
+      },
+      {
+        "id": "album-35-9",
+        "rank": 35,
+        "movie": "Back to the Future",
+        "position": 9,
+        "song": "Earth Angel (Will You Be Mine?) [feat. The Starlighters]",
+        "artist": "Marvin Berry",
+        "duration": 179133,
+        "media": {
+          "applemusic": {
+            "id": "1440830100",
+            "url": "https://music.apple.com/us/album/earth-angel-will-you-be-mine-feat-the-starlighters/1440829748?i=1440830100&uo=4"
+          }
+        },
+        "playedId": null
+      },
+      {
+        "id": "album-35-10",
+        "rank": 35,
+        "movie": "Back to the Future",
+        "position": 10,
+        "song": "Johnny B. Goode (feat. The Starlighters)",
+        "artist": "Marty McFly",
+        "duration": 185800,
+        "media": {
+          "applemusic": {
+            "id": "1440830106",
+            "url": "https://music.apple.com/us/album/johnny-b-goode-feat-the-starlighters/1440829748?i=1440830106&uo=4"
+          }
+        },
+        "playedId": null
+      }
+    ]
+  },
+  "37": {
+    "edition": "Breaking Bad (Music from the Original TV Series) · TV song compilation",
+    "album_art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/83/32/3e/83323ee6-7ad6-3a17-f485-757500b18202/mzi.zczqlvxw.jpg/100x100bb.jpg",
+    "album_links": {
+      "applemusic": {
+        "id": "370928500",
+        "url": "https://music.apple.com/us/album/breaking-bad-music-from-the-original-tv-series/370928500?uo=4"
+      }
+    },
+    "apple_coverage": {
+      "total": 16,
+      "playable": 16,
+      "unknown": 0
+    },
+    "listing": [
+      {
+        "id": "album-37-1",
+        "rank": 37,
+        "movie": "Breaking Bad",
+        "position": 1,
+        "song": "Breaking Bad (Main Title Theme) [Extended Version]",
+        "artist": "Dave Porter",
+        "duration": 75547,
+        "media": {
+          "applemusic": {
+            "id": "370928560",
+            "url": "https://music.apple.com/us/album/breaking-bad-main-title-theme-extended-version/370928500?i=370928560&uo=4"
+          }
+        },
+        "playedId": null
+      },
+      {
+        "id": "album-37-2",
+        "rank": 37,
+        "movie": "Breaking Bad",
+        "position": 2,
+        "song": "Out of Time Man",
+        "artist": "Mick Harvey",
+        "duration": 179436,
+        "media": {
+          "applemusic": {
+            "id": "370928562",
+            "url": "https://music.apple.com/us/album/out-of-time-man/370928500?i=370928562&uo=4"
+          }
+        },
+        "playedId": null
+      },
+      {
+        "id": "album-37-3",
+        "rank": 37,
+        "movie": "Breaking Bad",
+        "position": 3,
+        "song": "Negro y Azul: Ballad of Heisenberg",
+        "artist": "Los Cuates de Sinaloa",
+        "duration": 237654,
+        "media": {
+          "applemusic": {
+            "id": "370928563",
+            "url": "https://music.apple.com/us/album/negro-y-azul-ballad-of-heisenberg/370928500?i=370928563&uo=4"
+          }
+        },
+        "playedId": null
+      },
+      {
+        "id": "album-37-4",
+        "rank": 37,
+        "movie": "Breaking Bad",
+        "position": 4,
+        "song": "One By One",
+        "artist": "The Black Seeds",
+        "duration": 234854,
+        "media": {
+          "applemusic": {
+            "id": "370928564",
+            "url": "https://music.apple.com/us/album/one-by-one/370928500?i=370928564&uo=4"
+          }
+        },
+        "playedId": null
+      },
+      {
+        "id": "album-37-5",
+        "rank": 37,
+        "movie": "Breaking Bad",
+        "position": 5,
+        "song": "Walt Bandages His Leg",
+        "artist": "Dave Porter",
+        "duration": 98669,
+        "media": {
+          "applemusic": {
+            "id": "370928565",
+            "url": "https://music.apple.com/us/album/walt-bandages-his-leg/370928500?i=370928565&uo=4"
+          }
+        },
+        "playedId": null
+      },
+      {
+        "id": "album-37-6",
+        "rank": 37,
+        "movie": "Breaking Bad",
+        "position": 6,
+        "song": "Zungguzungguzungguzeng (Short Version)",
+        "artist": "Yellowman",
+        "duration": 254644,
+        "media": {
+          "applemusic": {
+            "id": "370928566",
+            "url": "https://music.apple.com/us/album/zungguzungguzungguzeng-short-version/370928500?i=370928566&uo=4"
+          }
+        },
+        "playedId": null
+      },
+      {
+        "id": "album-37-7",
+        "rank": 37,
+        "movie": "Breaking Bad",
+        "position": 7,
+        "song": "Mango Walk",
+        "artist": "The In Crowd",
+        "duration": 204680,
+        "media": {
+          "applemusic": {
+            "id": "370928567",
+            "url": "https://music.apple.com/us/album/mango-walk/370928500?i=370928567&uo=4"
+          }
+        },
+        "playedId": null
+      },
+      {
+        "id": "album-37-8",
+        "rank": 37,
+        "movie": "Breaking Bad",
+        "position": 8,
+        "song": "The Peanut Vendor",
+        "artist": "Alvin \"Red\" Tyler",
+        "duration": 129660,
+        "media": {
+          "applemusic": {
+            "id": "370928568",
+            "url": "https://music.apple.com/us/album/the-peanut-vendor/370928500?i=370928568&uo=4"
+          }
+        },
+        "playedId": null
+      },
+      {
+        "id": "album-37-9",
+        "rank": 37,
+        "movie": "Breaking Bad",
+        "position": 9,
+        "song": "You're All They Talk About",
+        "artist": "Dave Porter",
+        "duration": 143220,
+        "media": {
+          "applemusic": {
+            "id": "370928569",
+            "url": "https://music.apple.com/us/album/youre-all-they-talk-about/370928500?i=370928569&uo=4"
+          }
+        },
+        "playedId": null
+      },
+      {
+        "id": "album-37-10",
+        "rank": 37,
+        "movie": "Breaking Bad",
+        "position": 10,
+        "song": "Fallacies",
+        "artist": "Twaughthammer & Dave Porter",
+        "duration": 174465,
+        "media": {
+          "applemusic": {
+            "id": "370928570",
+            "url": "https://music.apple.com/us/album/fallacies/370928500?i=370928570&uo=4"
+          }
+        },
+        "playedId": null
+      },
+      {
+        "id": "album-37-11",
+        "rank": 37,
+        "movie": "Breaking Bad",
+        "position": 11,
+        "song": "Banderilla",
+        "artist": "Calexico",
+        "duration": 226707,
+        "media": {
+          "applemusic": {
+            "id": "370928571",
+            "url": "https://music.apple.com/us/album/banderilla/370928500?i=370928571&uo=4"
+          }
+        },
+        "playedId": null
+      },
+      {
+        "id": "album-37-12",
+        "rank": 37,
+        "movie": "Breaking Bad",
+        "position": 12,
+        "song": "The Morning After",
+        "artist": "Dave Porter",
+        "duration": 146623,
+        "media": {
+          "applemusic": {
+            "id": "370928572",
+            "url": "https://music.apple.com/us/album/the-morning-after/370928500?i=370928572&uo=4"
+          }
+        },
+        "playedId": null
+      },
+      {
+        "id": "album-37-13",
+        "rank": 37,
+        "movie": "Breaking Bad",
+        "position": 13,
+        "song": "Red Moon",
+        "artist": "The Walkmen",
+        "duration": 244340,
+        "media": {
+          "applemusic": {
+            "id": "370928573",
+            "url": "https://music.apple.com/us/album/red-moon/370928500?i=370928573&uo=4"
+          }
+        },
+        "playedId": null
+      },
+      {
+        "id": "album-37-14",
+        "rank": 37,
+        "movie": "Breaking Bad",
+        "position": 14,
+        "song": "The Missing Piece",
+        "artist": "Dave Porter",
+        "duration": 101349,
+        "media": {
+          "applemusic": {
+            "id": "370928579",
+            "url": "https://music.apple.com/us/album/the-missing-piece/370928500?i=370928579&uo=4"
+          }
+        },
+        "playedId": null
+      },
+      {
+        "id": "album-37-15",
+        "rank": 37,
+        "movie": "Breaking Bad",
+        "position": 15,
+        "song": "Catch Yer Own Train",
+        "artist": "The Silver Seas",
+        "duration": 188842,
+        "media": {
+          "applemusic": {
+            "id": "370928580",
+            "url": "https://music.apple.com/us/album/catch-yer-own-train/370928500?i=370928580&uo=4"
+          }
+        },
+        "playedId": null
+      },
+      {
+        "id": "album-37-16",
+        "rank": 37,
+        "movie": "Breaking Bad",
+        "position": 16,
+        "song": "End Credits - Season One",
+        "artist": "Dave Porter",
+        "duration": 33726,
+        "media": {
+          "applemusic": {
+            "id": "370928581",
+            "url": "https://music.apple.com/us/album/end-credits-season-one/370928500?i=370928581&uo=4"
+          }
+        },
+        "playedId": null
+      }
+    ],
+    "other_releases": [
+      {
+        "type": "Original score",
+        "title": "Breaking Bad (Original Score from the Television Series)",
+        "url": "https://music.apple.com/us/album/breaking-bad-original-score-from-the-television-series/553068780?uo=4",
+        "count": 20
+      },
+      {
+        "type": "Original score · Vol. 2",
+        "title": "Breaking Bad (Original Score from the Television Series), Vol. 2",
+        "url": "https://music.apple.com/us/album/breaking-bad-original-score-from-the-television/1816011089?uo=4",
+        "count": 20
+      }
+    ]
   }
 }

@@ -125,6 +125,8 @@ article.entry .actions button {padding:3px 7px;font-size:11px}
 .album-notes {flex-basis:100%;text-align:left;font-size:12px;line-height:1.4;color:#bbb}
 .album-notes summary {cursor:pointer;width:fit-content}
 .album-notes p {margin-top:5px}
+.other-releases > div {padding:4px 0 6px}
+.other-releases button {margin-top:4px}
 </style></head>
 <body><main>
 <header><h1>WXPN Top 100 Soundtracks from Movies &amp; TV</h1>
@@ -754,11 +756,39 @@ function select(g,id,mode='current'){
   Race2Player.play(key);
  }, key);
  }
+ const alternate = g.apple_alternate;
+ const otherReleases = g.other_releases || (alternate ? [{...alternate, type:'Alternate edition'}] : []);
+ if (otherReleases.length) {
+  const releases = document.createElement('details');
+  releases.className = 'album-notes other-releases';
+  const heading = document.createElement('summary');
+  heading.textContent = 'Other releases (' + otherReleases.length + ')';
+  releases.append(heading);
+  for (const release of otherReleases) {
+   const url = new URL(release.url);
+   if (url.origin !== 'https://music.apple.com' || !url.pathname.includes('/album/') || url.searchParams.has('i')) continue;
+   const row = document.createElement('div');
+   const label = document.createElement('p');
+   label.textContent = release.type + ' · ' + release.title + (release.count ? ' · ' + release.count + ' tracks' : '');
+   row.append(label);
+   if (release.note) {
+    const note = document.createElement('p');
+    note.textContent = release.note;
+    row.append(note);
+   }
+   button(row, 'Play in Apple Music', () => {
+    Race2Player.update({ song: release.title, artist: release.type, media: { applemusic: { url: url.href } } });
+    Race2Player.play('applemusic');
+   }, 'applemusic');
+   releases.append(row);
+  }
+  $('album').append(releases);
+ }
  const coverage = g.apple_coverage;
  const spotifyUrl = g.album_links?.spotify?.url;
  // Signed-in playback was tested on this specific album.
  const spotifyPlaybackConfirmed = spotifyUrl === 'https://open.spotify.com/album/2Rosrqy5gnHaKLrh2ctnVq';
- if (coverage?.total || g.album_links?.applemusic || g.album_links?.spotify) {
+ if (coverage?.total || g.album_links?.applemusic || g.album_links?.spotify || alternate) {
   const { playable = 0, total = 0, unknown = 0 } = coverage || {};
   if (g.album_links?.applemusic) {
   const label = document.createElement('span');
