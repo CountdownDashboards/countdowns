@@ -207,7 +207,12 @@
         "playedId": null,
         "duration": 114200
       }
-    ]
+    ],
+    "apple_coverage": {
+      "playable": 0,
+      "unknown": 0,
+      "total": 12
+    }
   },
   "30": {
     "album_links": {
@@ -458,7 +463,12 @@
         "playedId": null,
         "duration": 401427
       }
-    ]
+    ],
+    "apple_coverage": {
+      "playable": 12,
+      "unknown": 0,
+      "total": 15
+    }
   },
   "31": {
     "album_links": {
@@ -703,7 +713,12 @@
         "playedId": null,
         "duration": 187373
       }
-    ]
+    ],
+    "apple_coverage": {
+      "playable": 9,
+      "unknown": 0,
+      "total": 11
+    }
   },
   "34": {
     "album_links": {
@@ -922,7 +937,12 @@
         "playedId": null,
         "duration": 155320
       }
-    ]
+    ],
+    "apple_coverage": {
+      "playable": 13,
+      "unknown": 0,
+      "total": 13
+    }
   },
   "36": {
     "album_links": {
@@ -1109,7 +1129,12 @@
         "playedId": null,
         "duration": 195194
       }
-    ]
+    ],
+    "apple_coverage": {
+      "playable": 11,
+      "unknown": 0,
+      "total": 11
+    }
   },
   "38": {
     "album_links": {
@@ -1440,7 +1465,12 @@
         "playedId": null,
         "duration": 246693
       }
-    ]
+    ],
+    "apple_coverage": {
+      "playable": 9,
+      "unknown": 0,
+      "total": 20
+    }
   },
   "41": {
     "album_links": {
@@ -1787,7 +1817,12 @@
         "playedId": null,
         "duration": 434387
       }
-    ]
+    ],
+    "apple_coverage": {
+      "playable": 21,
+      "unknown": 0,
+      "total": 21
+    }
   },
   "42": {
     "album_links": {
@@ -2070,7 +2105,12 @@
         "playedId": null,
         "duration": 149438
       }
-    ]
+    ],
+    "apple_coverage": {
+      "playable": 17,
+      "unknown": 0,
+      "total": 17
+    }
   },
   "44": {
     "album_links": {
@@ -2289,7 +2329,12 @@
         "playedId": null,
         "duration": 189427
       }
-    ]
+    ],
+    "apple_coverage": {
+      "playable": 12,
+      "unknown": 0,
+      "total": 13
+    }
   },
   "45": {
     "album_links": {
@@ -2684,7 +2729,12 @@
         "playedId": null,
         "duration": 204860
       }
-    ]
+    ],
+    "apple_coverage": {
+      "playable": 24,
+      "unknown": 0,
+      "total": 24
+    }
   },
   "48": {
     "album_links": {
@@ -3015,7 +3065,12 @@
         "playedId": null,
         "duration": 76640
       }
-    ]
+    ],
+    "apple_coverage": {
+      "playable": 12,
+      "unknown": 0,
+      "total": 20
+    }
   },
   "51": {
     "album_links": {
@@ -3234,7 +3289,12 @@
         "playedId": null,
         "duration": 132822
       }
-    ]
+    ],
+    "apple_coverage": {
+      "playable": 9,
+      "unknown": 0,
+      "total": 13
+    }
   },
   "53": {
     "album_links": {
@@ -3677,7 +3737,12 @@
         "playedId": null,
         "duration": 175775
       }
-    ]
+    ],
+    "apple_coverage": {
+      "playable": 27,
+      "unknown": 0,
+      "total": 27
+    }
   },
   "54": {
     "album_links": {
@@ -3928,7 +3993,12 @@
         "playedId": "125",
         "duration": 290947
       }
-    ]
+    ],
+    "apple_coverage": {
+      "playable": 2,
+      "unknown": 0,
+      "total": 15
+    }
   },
   "63": {
     "album_links": {
@@ -4236,7 +4306,12 @@
         "playedId": null,
         "duration": 432173
       }
-    ]
+    ],
+    "apple_coverage": {
+      "playable": 8,
+      "unknown": 0,
+      "total": 14
+    }
   },
   "64": {
     "album_links": {
@@ -4628,7 +4703,12 @@
         "playedId": null,
         "duration": 371027
       }
-    ]
+    ],
+    "apple_coverage": {
+      "playable": 18,
+      "unknown": 0,
+      "total": 18
+    }
   },
   "65": {
     "album_links": {
@@ -4957,7 +5037,12 @@
         "playedId": null,
         "duration": 157893
       }
-    ]
+    ],
+    "apple_coverage": {
+      "playable": 12,
+      "unknown": 0,
+      "total": 15
+    }
   },
   "70": {
     "album_links": {
@@ -5160,7 +5245,12 @@
         "playedId": null,
         "duration": 357827
       }
-    ]
+    ],
+    "apple_coverage": {
+      "playable": 12,
+      "unknown": 0,
+      "total": 12
+    }
   },
   "72": {
     "album_links": {
@@ -5395,7 +5485,12 @@
         "playedId": null,
         "duration": 336081
       }
-    ]
+    ],
+    "apple_coverage": {
+      "playable": 14,
+      "unknown": 0,
+      "total": 14
+    }
   },
   "74": {
     "album_links": {
@@ -5678,7 +5773,12 @@
         "playedId": null,
         "duration": 207293
       }
-    ]
+    ],
+    "apple_coverage": {
+      "playable": 5,
+      "unknown": 0,
+      "total": 17
+    }
   },
   "76": {
     "album_links": {
@@ -5849,7 +5949,12 @@
         "playedId": null,
         "duration": 84373
       }
-    ]
+    ],
+    "apple_coverage": {
+      "playable": 8,
+      "unknown": 0,
+      "total": 10
+    }
   },
   "78": {
     "album_links": {
@@ -6178,7 +6283,12 @@
         "playedId": "154",
         "duration": 173720
       }
-    ]
+    ],
+    "apple_coverage": {
+      "playable": 4,
+      "unknown": 0,
+      "total": 15
+    }
   },
   "79": {
     "album_links": {
@@ -6349,7 +6459,12 @@
         "playedId": null,
         "duration": 244707
       }
-    ]
+    ],
+    "apple_coverage": {
+      "playable": 8,
+      "unknown": 0,
+      "total": 10
+    }
   },
   "82": {
     "album_links": {
@@ -7224,7 +7339,12 @@
         "playedId": null,
         "duration": 214867
       }
-    ]
+    ],
+    "apple_coverage": {
+      "playable": 54,
+      "unknown": 0,
+      "total": 54
+    }
   },
   "83": {
     "album_links": {
@@ -7511,7 +7631,12 @@
         "playedId": null,
         "duration": 222796
       }
-    ]
+    ],
+    "apple_coverage": {
+      "playable": 13,
+      "unknown": 0,
+      "total": 13
+    }
   },
   "86": {
     "album_links": {
@@ -7794,7 +7919,12 @@
         "playedId": null,
         "duration": 204907
       }
-    ]
+    ],
+    "apple_coverage": {
+      "playable": 1,
+      "unknown": 0,
+      "total": 17
+    }
   },
   "89": {
     "album_links": {
@@ -8291,7 +8421,12 @@
         "playedId": "165",
         "duration": 329107
       }
-    ]
+    ],
+    "apple_coverage": {
+      "playable": 23,
+      "unknown": 0,
+      "total": 23
+    }
   },
   "93": {
     "album_links": {
@@ -8494,7 +8629,12 @@
         "playedId": null,
         "duration": 230839
       }
-    ]
+    ],
+    "apple_coverage": {
+      "playable": 12,
+      "unknown": 0,
+      "total": 12
+    }
   },
   "98": {
     "album_links": {
@@ -8844,7 +8984,12 @@
         "playedId": null,
         "duration": 270467
       }
-    ]
+    ],
+    "apple_coverage": {
+      "playable": 16,
+      "unknown": 0,
+      "total": 16
+    }
   },
   "99": {
     "album_links": {
@@ -9079,7 +9224,12 @@
         "playedId": "173",
         "duration": 358333
       }
-    ]
+    ],
+    "apple_coverage": {
+      "playable": 7,
+      "unknown": 0,
+      "total": 14
+    }
   },
   "100": {
     "album_links": {
@@ -9314,7 +9464,12 @@
         "playedId": null,
         "duration": 279498
       }
-    ]
+    ],
+    "apple_coverage": {
+      "playable": 0,
+      "unknown": 0,
+      "total": 14
+    }
   },
   "13": {
     "album_links": {
@@ -9584,7 +9739,12 @@
         "playedId": null,
         "duration": 250984
       }
-    ]
+    ],
+    "apple_coverage": {
+      "playable": 16,
+      "unknown": 0,
+      "total": 16
+    }
   },
   "14": {
     "album_links": {
@@ -9806,7 +9966,12 @@
         "playedId": null,
         "duration": 123813
       }
-    ]
+    ],
+    "apple_coverage": {
+      "playable": 13,
+      "unknown": 0,
+      "total": 13
+    }
   },
   "15": {
     "album_links": {
@@ -10012,7 +10177,12 @@
         "playedId": null,
         "duration": 185600
       }
-    ]
+    ],
+    "apple_coverage": {
+      "playable": 12,
+      "unknown": 0,
+      "total": 12
+    }
   },
   "17": {
     "album_links": {
@@ -10231,7 +10401,12 @@
         "playedId": null,
         "duration": 496574
       }
-    ]
+    ],
+    "apple_coverage": {
+      "playable": 8,
+      "unknown": 0,
+      "total": 13
+    }
   },
   "18": {
     "album_links": {
@@ -10469,7 +10644,12 @@
         "playedId": null,
         "duration": 287467
       }
-    ]
+    ],
+    "apple_coverage": {
+      "playable": 4,
+      "unknown": 0,
+      "total": 14
+    }
   },
   "19": {
     "album_links": {
@@ -10659,7 +10839,12 @@
         "playedId": null,
         "duration": 201467
       }
-    ]
+    ],
+    "apple_coverage": {
+      "playable": 11,
+      "unknown": 0,
+      "total": 11
+    }
   },
   "22": {
     "album_links": {
@@ -10849,7 +11034,12 @@
         "playedId": null,
         "duration": 317258
       }
-    ]
+    ],
+    "apple_coverage": {
+      "playable": 11,
+      "unknown": 0,
+      "total": 11
+    }
   },
   "24": {
     "album_links": {
@@ -11055,19 +11245,296 @@
         "playedId": null,
         "duration": 253640
       }
-    ]
+    ],
+    "apple_coverage": {
+      "playable": 11,
+      "unknown": 0,
+      "total": 12
+    }
   },
   "21": {
     "album_links": {
       "spotify": {
         "url": "https://open.spotify.com/album/4pFfvZt1riTaIWzkHFfmsF"
+      },
+      "applemusic": {
+        "id": "1440847276",
+        "url": "https://music.apple.com/us/album/reservoir-dogs-original-motion-picture-soundtrack/1440847276?uo=4"
       }
-    }
+    },
+    "edition": "Reservoir Dogs (Original Motion Picture Soundtrack)",
+    "album_art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c0/89/f5/c089f5dd-949c-ac81-d449-0423cd5bf024/15UMGIM78303.rgb.jpg/100x100bb.jpg",
+    "apple_coverage": {
+      "total": 16,
+      "playable": 11,
+      "unknown": 0
+    },
+    "listing": [
+      {
+        "id": "album-21-1",
+        "song": "And Now Little Green Bag...",
+        "artist": "Steven Wright",
+        "rank": 21,
+        "movie": "Reservoir Dogs",
+        "media": {
+          "applemusic": {
+            "id": "1440847281",
+            "url": "https://music.apple.com/us/album/and-now-little-green-bag/1440847276?i=1440847281&uo=4"
+          }
+        },
+        "position": 1,
+        "playedId": null,
+        "duration": 15265
+      },
+      {
+        "id": "album-21-2",
+        "song": "Little Green Bag",
+        "artist": "George Baker Selection",
+        "rank": 21,
+        "movie": "Reservoir Dogs",
+        "media": {
+          "applemusic": {
+            "id": "1440847285",
+            "url": "https://music.apple.com/us/album/little-green-bag/1440847276?i=1440847285&uo=4"
+          }
+        },
+        "position": 2,
+        "playedId": "air-e8045e959b305104",
+        "duration": 195499
+      },
+      {
+        "id": "album-21-3",
+        "song": "Rock Flock of Five",
+        "artist": "Steven Wright",
+        "rank": 21,
+        "movie": "Reservoir Dogs",
+        "media": {
+          "applemusic": {
+            "id": "1440847286",
+            "url": "https://music.apple.com/us/album/rock-flock-of-five/1440847276?i=1440847286&uo=4"
+          }
+        },
+        "position": 3,
+        "playedId": null,
+        "duration": 11437
+      },
+      {
+        "id": "album-21-4",
+        "song": "Hooked on a Feeling",
+        "artist": "Blue Swede",
+        "rank": 21,
+        "movie": "Reservoir Dogs",
+        "media": {
+          "applemusic": {
+            "id": "1440847289",
+            "url": "https://music.apple.com/us/album/hooked-on-a-feeling/1440847276?i=1440847289&uo=4"
+          }
+        },
+        "position": 4,
+        "playedId": null,
+        "duration": 173609
+      },
+      {
+        "id": "album-21-5",
+        "song": "Bohemiath",
+        "artist": "Steven Wright",
+        "rank": 21,
+        "movie": "Reservoir Dogs",
+        "media": {
+          "applemusic": {
+            "id": "1440847295",
+            "url": "https://music.apple.com/us/album/bohemiath/1440847276?i=1440847295&uo=4"
+          }
+        },
+        "position": 5,
+        "playedId": null,
+        "duration": 34276
+      },
+      {
+        "id": "album-21-6",
+        "song": "I Gotcha",
+        "artist": "Joe Tex",
+        "rank": 21,
+        "movie": "Reservoir Dogs",
+        "media": {
+          "applemusic": {
+            "id": "1440847297",
+            "url": "https://music.apple.com/us/album/i-gotcha/1440847276?i=1440847297&uo=4"
+          }
+        },
+        "position": 6,
+        "playedId": null,
+        "duration": 147954
+      },
+      {
+        "id": "album-21-7",
+        "song": "Magic Carpet Ride",
+        "artist": "Bedlam",
+        "rank": 21,
+        "movie": "Reservoir Dogs",
+        "media": {
+          "applemusic": {
+            "id": "1440847299",
+            "url": "https://music.apple.com/us/album/magic-carpet-ride/1440847276?i=1440847299&uo=4"
+          }
+        },
+        "position": 7,
+        "playedId": null,
+        "duration": 310118
+      },
+      {
+        "id": "album-21-8",
+        "song": "Madonna Speech",
+        "artist": "Quentin Tarantino, Eddie Bunker, Harvey Keitel, Steve Buscemi & Lawrence Tierney",
+        "rank": 21,
+        "movie": "Reservoir Dogs",
+        "media": {
+          "applemusic": {
+            "id": "1440847512",
+            "url": "https://music.apple.com/us/album/madonna-speech/1440847276?i=1440847512&uo=4"
+          }
+        },
+        "position": 8,
+        "playedId": null,
+        "duration": 59540
+      },
+      {
+        "id": "album-21-9",
+        "song": "Fool For Love",
+        "artist": "Sandy Rogers",
+        "rank": 21,
+        "movie": "Reservoir Dogs",
+        "media": {
+          "applemusic": {
+            "id": "1440847516",
+            "url": "https://music.apple.com/us/album/fool-for-love/1440847276?i=1440847516&uo=4"
+          }
+        },
+        "position": 9,
+        "playedId": null,
+        "duration": 205350
+      },
+      {
+        "id": "album-21-10",
+        "song": "Super Sounds",
+        "artist": "Steven Wright",
+        "rank": 21,
+        "movie": "Reservoir Dogs",
+        "media": {
+          "applemusic": {
+            "id": "1440847520",
+            "url": "https://music.apple.com/us/album/super-sounds/1440847276?i=1440847520&uo=4"
+          }
+        },
+        "position": 10,
+        "playedId": null,
+        "duration": 18914
+      },
+      {
+        "id": "album-21-11",
+        "song": "Stuck in the Middle with You",
+        "artist": "Stealers Wheel",
+        "rank": 21,
+        "movie": "Reservoir Dogs",
+        "media": {
+          "applemusic": {
+            "id": "1440847524",
+            "url": "https://music.apple.com/us/album/stuck-in-the-middle-with-you/1440847276?i=1440847524&uo=4"
+          }
+        },
+        "position": 11,
+        "playedId": "air-ae89da7112adb607",
+        "duration": 204063
+      },
+      {
+        "id": "album-21-12",
+        "song": "Harvest Moon",
+        "artist": "Bedlam",
+        "rank": 21,
+        "movie": "Reservoir Dogs",
+        "media": {
+          "applemusic": {
+            "id": "1440847528",
+            "url": "https://music.apple.com/us/album/harvest-moon/1440847276?i=1440847528&uo=4"
+          }
+        },
+        "position": 12,
+        "playedId": null,
+        "duration": 157766
+      },
+      {
+        "id": "album-21-13",
+        "song": "Let's Get a Taco",
+        "artist": "Harvey Keitel & Tim Roth",
+        "rank": 21,
+        "movie": "Reservoir Dogs",
+        "media": {
+          "applemusic": {
+            "id": "1440847532",
+            "url": "https://music.apple.com/us/album/lets-get-a-taco/1440847276?i=1440847532&uo=4"
+          }
+        },
+        "position": 13,
+        "playedId": null,
+        "duration": 63022
+      },
+      {
+        "id": "album-21-14",
+        "song": "Keep on Truckin'",
+        "artist": "Steven Wright",
+        "rank": 21,
+        "movie": "Reservoir Dogs",
+        "media": {
+          "applemusic": {
+            "id": "1440847535",
+            "url": "https://music.apple.com/us/album/keep-on-truckin/1440847276?i=1440847535&uo=4"
+          }
+        },
+        "position": 14,
+        "playedId": null,
+        "duration": 16330
+      },
+      {
+        "id": "album-21-15",
+        "song": "Coconut",
+        "artist": "Harry Nilsson",
+        "rank": 21,
+        "movie": "Reservoir Dogs",
+        "media": {
+          "applemusic": {
+            "id": "1440847538",
+            "url": "https://music.apple.com/us/album/coconut/1440847276?i=1440847538&uo=4"
+          }
+        },
+        "position": 15,
+        "playedId": null,
+        "duration": 230139
+      },
+      {
+        "id": "album-21-16",
+        "song": "Home of Rock",
+        "artist": "Steven Wright",
+        "rank": 21,
+        "movie": "Reservoir Dogs",
+        "media": {
+          "applemusic": {
+            "id": "1440847540",
+            "url": "https://music.apple.com/us/album/home-of-rock/1440847276?i=1440847540&uo=4"
+          }
+        },
+        "position": 16,
+        "playedId": null,
+        "duration": 5127
+      }
+    ]
   },
   "5": {
     "album_links": {
       "applemusic": {
         "url": "https://music.apple.com/us/album/goodfellas-music-from-the-motion-picture/322025393?uo=4"
+      },
+      "spotify": {
+        "url": "https://open.spotify.com/album/5MfaOJg3VO99QZxvyZC30B"
       }
     },
     "album_art": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/cf/22/5b/cf225bda-2fb1-1f90-1e8f-c2c767017eaf/dj.yhjhokaj.jpg/100x100bb.jpg",
@@ -11265,7 +11732,12 @@
         "playedId": null,
         "duration": 233307
       }
-    ]
+    ],
+    "apple_coverage": {
+      "playable": 4,
+      "unknown": 0,
+      "total": 12
+    }
   },
   "6": {
     "album_links": {
@@ -11423,7 +11895,12 @@
         "playedId": "air-7bd1e13bd67bc844",
         "duration": 521867
       }
-    ]
+    ],
+    "apple_coverage": {
+      "playable": 9,
+      "unknown": 0,
+      "total": 9
+    }
   },
   "7": {
     "album_links": {
@@ -11661,7 +12138,12 @@
         "playedId": null,
         "duration": 257133
       }
-    ]
+    ],
+    "apple_coverage": {
+      "playable": 4,
+      "unknown": 0,
+      "total": 14
+    }
   },
   "8": {
     "album_links": {
@@ -11947,7 +12429,12 @@
         "playedId": null,
         "duration": 234227
       }
-    ]
+    ],
+    "apple_coverage": {
+      "playable": 9,
+      "unknown": 0,
+      "total": 17
+    }
   },
   "9": {
     "album_links": {
@@ -12265,7 +12752,12 @@
         "playedId": null,
         "duration": 140593
       }
-    ]
+    ],
+    "apple_coverage": {
+      "playable": 17,
+      "unknown": 0,
+      "total": 19
+    }
   },
   "10": {
     "album_links": {
@@ -12436,7 +12928,12 @@
         "playedId": null,
         "duration": 244493
       }
-    ]
+    ],
+    "apple_coverage": {
+      "playable": 8,
+      "unknown": 0,
+      "total": 10
+    }
   },
   "12": {
     "album_links": {
@@ -12610,7 +13107,12 @@
         "playedId": null,
         "duration": 111957
       }
-    ]
+    ],
+    "apple_coverage": {
+      "playable": 3,
+      "unknown": 0,
+      "total": 10
+    }
   },
   "11": {
     "album_links": {
@@ -12911,7 +13413,12 @@
         "playedId": null,
         "duration": 186787
       }
-    ]
+    ],
+    "apple_coverage": {
+      "playable": 14,
+      "unknown": 0,
+      "total": 14
+    }
   },
   "3": {
     "album_links": {
@@ -13185,7 +13692,12 @@
         "playedId": null,
         "duration": 207360
       }
-    ]
+    ],
+    "apple_coverage": {
+      "playable": 0,
+      "unknown": 0,
+      "total": 13
+    }
   },
   "4": {
     "album_links": {
@@ -13535,7 +14047,12 @@
         "playedId": null,
         "duration": 254607
       }
-    ]
+    ],
+    "apple_coverage": {
+      "playable": 20,
+      "unknown": 0,
+      "total": 21
+    }
   },
   "1": {
     "album_links": {
@@ -13869,6 +14386,11 @@
         "playedId": null,
         "duration": 51573
       }
-    ]
+    ],
+    "apple_coverage": {
+      "playable": 8,
+      "unknown": 0,
+      "total": 20
+    }
   }
 }

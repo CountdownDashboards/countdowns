@@ -47,7 +47,7 @@ h3{margin:6px 0;font-size:clamp(18px,1.65vw,26px);line-height:1.18}
 .active{background:#252525;box-shadow:inset 3px 0 var(--gold)}
 .entry strong{display:block;font-size:15px;line-height:1.3}.artist{font-size:14px;color:#ddd;margin-top:2px}
 .entry small{display:block;margin:3px 0;font-size:12px}
-.actions{margin-top:9px}.actions .spotify{color:#90e4a8}.youtube{color:#ffada6}
+.actions{margin-top:9px}.actions .spotify{color:#90e4a8}
 .exports{justify-content:center;border-top:1px solid #333;padding:8px 0}.exports:empty{display:none}
 #results{align-self:start;max-height:100%}
 #results .window{flex:0 1 auto;min-height:0;display:flex}
@@ -121,6 +121,10 @@ article.entry {
 article.entry .actions {margin:0;gap:4px}
 article.entry .actions:empty {display:none}
 article.entry .actions button {padding:3px 7px;font-size:11px}
+.album-coverage {font-size:11px;color:#ddd;text-align:left}
+.album-notes {flex-basis:100%;text-align:left;font-size:12px;line-height:1.4;color:#bbb}
+.album-notes summary {cursor:pointer;width:fit-content}
+.album-notes p {margin-top:5px}
 </style></head>
 <body><main>
 <header><h1>WXPN Top 100 Soundtracks from Movies &amp; TV</h1>
@@ -744,11 +748,45 @@ function select(g,id,mode='current'){
  if (!url) continue;
  const albumUrl = new URL(url);
  if (albumUrl.origin !== 'https://' + host || !albumUrl.pathname.includes('/album/') || albumUrl.searchParams.has('i')) continue;
- const actionLabel = key === 'spotify' ? 'Preview Spotify album' : 'Play ' + label;
+ const actionLabel = 'Play ' + label;
  button($('album'), actionLabel, () => {
   Race2Player.update({ song: g.edition || g.movie, artist: label, media: { [key]: { url } } });
   Race2Player.play(key);
  }, key);
+ }
+ const coverage = g.apple_coverage;
+ const spotifyUrl = g.album_links?.spotify?.url;
+ // Signed-in playback was tested on this specific album.
+ const spotifyPlaybackConfirmed = spotifyUrl === 'https://open.spotify.com/album/2Rosrqy5gnHaKLrh2ctnVq';
+ if (coverage?.total || g.album_links?.applemusic || g.album_links?.spotify) {
+  const { playable = 0, total = 0, unknown = 0 } = coverage || {};
+  if (g.album_links?.applemusic) {
+  const label = document.createElement('span');
+  label.className = 'album-coverage';
+  label.textContent = unknown === total
+   ? 'Apple Music · playback availability unknown'
+   : 'Apple Music · ' + playable + ' of ' + total + ' tracks marked playable';
+  $('album').append(label);
+  }
+
+  const notes = document.createElement('details');
+  notes.className = 'album-notes';
+  const summary = document.createElement('summary');
+  summary.textContent = 'Notes';
+  const explanation = document.createElement('p');
+  const unavailable = total - playable - unknown;
+  explanation.textContent = [
+   total ? 'Apple coverage reflects US catalog flags for this edition. Playback in the embedded player may differ.' : '',
+   g.album_links?.applemusic && !total ? 'Apple track-level availability is unknown.' : '',
+   spotifyPlaybackConfirmed
+    ? 'Spotify · all 20 tracks played in the embedded player while signed in.'
+    : spotifyUrl ? 'Spotify · sign in to Spotify in another tab in the same browser for full playback where available.' : '',
+   unavailable ? unavailable + ' listed track' + (unavailable === 1 ? ' is' : 's are') + ' marked unavailable for streaming. Apple’s lookup supplies no reason.' : '',
+   unknown ? 'Availability is unknown for ' + unknown + ' track' + (unknown === 1 ? '.' : 's.') : '',
+   'All shows the album listing. Played shows the WXPN broadcast.'
+  ].filter(Boolean).join(' ');
+  notes.append(summary, explanation);
+  $('album').append(notes);
  }
  $('status').textContent='';directory();scope=mode;$('query').value='';results(id)
 }
@@ -791,7 +829,7 @@ function results(id){
   }
   const act=document.createElement('div');act.className='row wrap actions';el.append(act);
   for(const [key,label] of [['spotify','Spotify'],['applemusic','Apple Music'],['youtube','YouTube']]){
-   if(key==='youtube'?!getYouTubeVideoId(s.media.youtube):!s.media[key]?.url)continue;
+   if(key==='youtube'?(showAlbum||!getYouTubeVideoId(s.media.youtube)):!s.media[key]?.url)continue;
    button(act,'▶ '+label,()=>play(s,key),key)
   }
   if (showSongSharing && !s.position) {
@@ -811,7 +849,7 @@ function results(id){
    let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([(ext==='m3u'?'#EXTM3U\n':'')+urls.join('\n')+'\n'],{type:'text/plain'}));a.download='soundtracks-'+key+'.'+ext;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000)
   })
  }
- let videos=matches.map(s=>getYouTubeVideoId(s.media.youtube)).filter(Boolean);
+ let videos=showAlbum?[]:matches.map(s=>getYouTubeVideoId(s.media.youtube)).filter(Boolean);
  if(new Set(videos).size>1)button(ex,'Play YouTube Playlist',()=>Race2Player.playYouTubePlaylist(videos,'Results'));
  requestAnimationFrame(syncResults)
 }
@@ -848,10 +886,11 @@ $('player-close-btn').onclick=()=>{Race2Player.close();for(const el of $('rows')
 $('player-sound-btn').onclick=()=>Race2Player.toggleYouTubeSound();
 async function get(path){let r=await fetch(path,{cache:'no-store'});if(!r.ok)throw Error(path);return r.json()}
 async function start(){
- const [data, media, albums] = await Promise.all([
+ const [data, media, albums, playedYouTube] = await Promise.all([
   get('part2_reconciled.json'),
   get('media-links.json'),
-  get('soundtrack-albums.json')
+  get('soundtrack-albums.json'),
+  get('played-youtube.json').catch(() => null)
  ]);
  for (const group of data) {
   Object.assign(group, albums[String(group.rank)]);
@@ -871,6 +910,10 @@ async function start(){
    song.rank = g.rank;
    const linkedTrack = albumTracksByPlay.get(String(song.id));
    song.media = { ...linkedTrack?.media, ...media?.tracks?.[song.id] };
+   const sharedVideo = playedYouTube?.tracks?.[song.id];
+   if (sharedVideo && !getYouTubeVideoId(song.media.youtube)) {
+    song.media.youtube = sharedVideo;
+   }
   }
  }
  $('counts').textContent=groups.length+' / 100 · '+total+' songs · Through #'+groups.at(-1).rank;$('rail').max=groups.length-1;
