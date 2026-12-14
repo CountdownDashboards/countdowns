@@ -121,7 +121,6 @@ article.entry {
 article.entry .actions {margin:0;gap:4px}
 article.entry .actions:empty {display:none}
 article.entry .actions button {padding:3px 7px;font-size:11px}
-.album-coverage {font-size:11px;color:#ddd;text-align:left}
 .album-notes {flex-basis:100%;text-align:left;font-size:12px;line-height:1.4;color:#bbb}
 .album-notes summary {cursor:pointer;width:fit-content}
 .album-notes p {margin-top:5px}
@@ -148,7 +147,7 @@ article.entry .actions button {padding:3px 7px;font-size:11px}
 <dialog id="playback-help" aria-labelledby="playback-help-title">
  <h3 id="playback-help-title">Album playback help</h3>
  <p>The album buttons on a soundtrack card open a full release in the embedded player. Sign in to Apple Music or Spotify in another tab in the same browser. Full playback depends on your account, the selected release, and availability in your region. Some tracks may still be limited to a preview or unavailable.</p>
- <p>Apple counts reflect US catalog flags for the selected edition. Playback in the embedded player may differ.</p>
+ <p>Counts show how many tracks were marked playable out of the edition’s total. Apple counts come from the US catalog. Spotify counts come from the embed when checked. Actual playback may differ.</p>
  <p><strong>All</strong> shows the selected album listing. <strong>Played</strong> shows the WXPN broadcast. Buttons beside individual songs open a single track or video.</p>
  <form method="dialog"><button>Close</button></form>
 </dialog>
@@ -779,7 +778,10 @@ function select(g,id,mode='current'){
  if (!url) continue;
  const albumUrl = new URL(url);
  if (albumUrl.origin !== 'https://' + host || !albumUrl.pathname.includes('/album/') || albumUrl.searchParams.has('i')) continue;
- const actionLabel = 'Play ' + label;
+ const coverage = key === 'applemusic' ? g.apple_coverage
+  : g.spotify_coverage?.album_url === url ? g.spotify_coverage : null;
+ const hasCount = coverage?.total > 0 && (coverage.unknown || 0) < coverage.total;
+ const actionLabel = 'Play ' + label + (hasCount ? ' · ' + coverage.playable + '/' + coverage.total : '');
  button($('album'), actionLabel, () => {
   Race2Player.update({ song: g.edition || g.movie, artist: label, media: { [key]: { url } } });
   Race2Player.play(key);
@@ -819,15 +821,6 @@ function select(g,id,mode='current'){
    releases.append(row);
   }
   $('album').append(releases);
- }
- const coverage = g.apple_coverage;
- if (g.album_links?.applemusic) {
-  const label = document.createElement('span');
-  label.className = 'album-coverage';
-  label.textContent = coverage?.total && coverage.unknown !== coverage.total
-   ? 'Apple Music · ' + coverage.playable + ' of ' + coverage.total + ' tracks marked playable'
-   : 'Apple Music · playback availability unknown';
-  $('album').append(label);
  }
  if (g.soundtrack_note) {
   const notes = document.createElement('details');
