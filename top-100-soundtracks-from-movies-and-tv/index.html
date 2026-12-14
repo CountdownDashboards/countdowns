@@ -127,6 +127,8 @@ article.entry .actions button {padding:3px 7px;font-size:11px}
 .album-notes p {margin-top:5px}
 .other-releases > div {padding:4px 0 6px}
 .other-releases button {margin-top:4px}
+.fan-listening {margin-top:8px}
+.fan-listening .btn {display:inline-block}
 </style></head>
 <body><main>
 <header><h1>WXPN Top 100 Soundtracks from Movies &amp; TV</h1>
@@ -429,9 +431,9 @@ function getYouTubeSearchUrl(youtube, row) {
     if (key === "spotify") {
       var sp = media.spotify;
       if (!sp) return null;
-      const albumMatch = String(sp.url || "").match(/^https:\/\/open\.spotify\.com\/album\/([A-Za-z0-9]+)(?=[/?#]|$)/);
-      if (albumMatch) {
-        return { key: "spotify", embed_src: "https://open.spotify.com/embed/album/" + albumMatch[1], height: 352 };
+      const collectionMatch = String(sp.url || "").match(/^https:\/\/open\.spotify\.com\/(album|playlist)\/([A-Za-z0-9]+)(?=[/?#]|$)/);
+      if (collectionMatch) {
+        return { key: "spotify", embed_src: "https://open.spotify.com/embed/" + collectionMatch[1] + "/" + collectionMatch[2], height: 352 };
       }
       var spotifyEmbed = sp.embed_src || "";
       if (!spotifyEmbed && sp.id && /^[A-Za-z0-9]+$/.test(String(sp.id))) {
@@ -743,6 +745,17 @@ function select(g,id,mode='current'){
  const c=g.c,people=c.directors?.length?c.directors:c.creators||[],type=g.media_type||({film:'Movie',tv_series:'TV',tv_special:'TV special',tv:'TV'}[c.type]||'');
  $('feature').innerHTML='<div class="cover">♫</div><div class="soundtrack-details"><h3>'+esc(g.movie)+'</h3><p class="meta">'+esc([g.year,type].filter(Boolean).join(' · '))+'</p>'+
  (people.length?'<p class="meta">'+(c.directors?.length?'Directed by ':'Created by ')+esc(people.join(', '))+'</p>':'')+'<p class="meta">'+g.songs.length+(g.songs.length===1?' song':' songs')+' played</p></div>';
+ const fanPlaylist = g.spotify_fan_playlist;
+ if (fanPlaylist?.url) {
+  const listening = document.createElement('div');
+  listening.className = 'fan-listening';
+  button(listening, 'Play Spotify fan playlist', () => {
+   Race2Player.update({ song: g.movie, artist: fanPlaylist.curator || 'Spotify fan playlist',
+    media: { spotify: { url: fanPlaylist.url } } });
+   Race2Player.play('spotify');
+  });
+  $('feature').querySelector('.soundtrack-details').append(listening);
+ }
  scheduleCover(g,initial);
  $('album').replaceChildren();
  for(const [key,label,host] of [['spotify','Spotify album','open.spotify.com'],['applemusic','Apple Music album','music.apple.com']]){

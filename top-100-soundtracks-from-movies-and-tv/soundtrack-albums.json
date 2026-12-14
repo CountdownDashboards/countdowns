@@ -18560,7 +18560,11 @@
         "duration": 155000,
         "media": {}
       }
-    ]
+    ],
+    "spotify_fan_playlist": {
+      "url": "https://open.spotify.com/playlist/3p4VX6IAs5kH9S6QRKvXgC",
+      "curator": "Consequence"
+    }
   },
   "27": {
     "edition": "Star Wars: A New Hope (Original Motion Picture Score)",
@@ -20293,6 +20297,368 @@
         "title": "Breaking Bad (Original Score from the Television Series), Vol. 2",
         "url": "https://music.apple.com/us/album/breaking-bad-original-score-from-the-television/1816011089?uo=4",
         "count": 20
+      }
+    ]
+  },
+  "47": {
+    "edition": "2001: A Space Odyssey (Music From the Motion Picture)",
+    "album_art": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/23/20/fd/2320fdcb-e512-9e88-31e2-95f3b1881919/794043181603.jpg/100x100bb.jpg",
+    "album_links": {
+      "applemusic": {
+        "id": "1456334020",
+        "url": "https://music.apple.com/us/album/2001-a-space-odyssey-music-from-the-motion-picture/1456334020?uo=4"
+      }
+    },
+    "apple_coverage": {
+      "total": 7,
+      "playable": 0,
+      "unknown": 0
+    },
+    "listing": [
+      {
+        "id": "album-47-1",
+        "rank": 47,
+        "movie": "2001: A Space Odyssey",
+        "position": 1,
+        "song": "Atmosphères",
+        "artist": "György Ligeti, Sudwestfunk Symphony Orchestra & Ernest Bour",
+        "duration": 518973,
+        "playedId": null,
+        "media": {
+          "applemusic": {
+            "id": "1456334021",
+            "url": "https://music.apple.com/us/album/atmosph%C3%A8res/1456334020?i=1456334021&uo=4"
+          }
+        }
+      },
+      {
+        "id": "album-47-2",
+        "rank": 47,
+        "movie": "2001: A Space Odyssey",
+        "position": 2,
+        "song": "Also sprach Zarathustra, Op. 30, TrV 176: I. Prelude (Sonnenaufgang)",
+        "artist": "Richard Strauss, Berlin Philharmonic Orchestra & Karl Böhm",
+        "duration": 101093,
+        "playedId": null,
+        "media": {
+          "applemusic": {
+            "id": "1456334023",
+            "url": "https://music.apple.com/us/album/also-sprach-zarathustra-op-30-trv-176-i-prelude-sonnenaufgang/1456334020?i=1456334023&uo=4"
+          }
+        }
+      },
+      {
+        "id": "album-47-3",
+        "rank": 47,
+        "movie": "2001: A Space Odyssey",
+        "position": 3,
+        "song": "Requiem For Soprano, Mezzo-Soprano, Two Mixed Choirs & Orchestra",
+        "artist": "György Ligeti, Bavarian Radio Symphony Orchestra & Francis Travis",
+        "duration": 257893,
+        "playedId": null,
+        "media": {
+          "applemusic": {
+            "id": "1456334024",
+            "url": "https://music.apple.com/us/album/requiem-for-soprano-mezzo-soprano-two-mixed-choirs/1456334020?i=1456334024&uo=4"
+          }
+        }
+      },
+      {
+        "id": "album-47-4",
+        "rank": 47,
+        "movie": "2001: A Space Odyssey",
+        "position": 4,
+        "song": "An der schönen blauen Donau, Op. 314",
+        "artist": "Johann Strauss, Berlin Philharmonic Orchestra & Herbert von Karajan",
+        "duration": 600493,
+        "playedId": null,
+        "media": {
+          "applemusic": {
+            "id": "1456334027",
+            "url": "https://music.apple.com/us/album/an-der-sch%C3%B6nen-blauen-donau-op-314/1456334020?i=1456334027&uo=4"
+          }
+        }
+      },
+      {
+        "id": "album-47-5",
+        "rank": 47,
+        "movie": "2001: A Space Odyssey",
+        "position": 5,
+        "song": "Lux Aeterna",
+        "artist": "György Ligeti, Chor des Norddeutschen Rundfunks & Helmut Franz",
+        "duration": 481587,
+        "playedId": null,
+        "media": {
+          "applemusic": {
+            "id": "1456334028",
+            "url": "https://music.apple.com/us/album/lux-aeterna/1456334020?i=1456334028&uo=4"
+          }
+        }
+      },
+      {
+        "id": "album-47-6",
+        "rank": 47,
+        "movie": "2001: A Space Odyssey",
+        "position": 6,
+        "song": "Gayane Ballet Suite: Adagio",
+        "artist": "Aram Khachaturian, Leningrad Philharmonic Symphony Orchestra & Gennady Rozhdestvensky",
+        "duration": 320653,
+        "playedId": null,
+        "media": {
+          "applemusic": {
+            "id": "1456334031",
+            "url": "https://music.apple.com/us/album/gayane-ballet-suite-adagio/1456334020?i=1456334031&uo=4"
+          }
+        }
+      },
+      {
+        "id": "album-47-7",
+        "rank": 47,
+        "movie": "2001: A Space Odyssey",
+        "position": 7,
+        "song": "Aventures",
+        "artist": "György Ligeti, Ensemble Intercontemporain, Pierre Boulez, Jane Manning, Mary Thomas & William Pearson",
+        "duration": 718067,
+        "playedId": null,
+        "media": {
+          "applemusic": {
+            "id": "1456334032",
+            "url": "https://music.apple.com/us/album/aventures/1456334020?i=1456334032&uo=4"
+          }
+        }
+      }
+    ]
+  },
+  "55": {
+    "edition": "A Hard Day's Night · The Beatles · 13 audio tracks",
+    "album_art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/db/a2/7a/dba27a46-3685-508d-d32e-a0e73cc82251/00602567713296.rgb.jpg/100x100bb.jpg",
+    "album_links": {
+      "applemusic": {
+        "id": "1441164416",
+        "url": "https://music.apple.com/us/album/a-hard-days-night/1441164416?uo=4"
+      }
+    },
+    "apple_coverage": {
+      "total": 13,
+      "playable": 13,
+      "unknown": 0
+    },
+    "listing": [
+      {
+        "id": "album-55-1",
+        "rank": 55,
+        "movie": "A Hard Day's Night",
+        "position": 1,
+        "song": "A Hard Day's Night",
+        "artist": "The Beatles",
+        "duration": 153200,
+        "playedId": "126",
+        "media": {
+          "applemusic": {
+            "id": "1441164417",
+            "url": "https://music.apple.com/us/album/a-hard-days-night/1441164416?i=1441164417&uo=4"
+          }
+        }
+      },
+      {
+        "id": "album-55-2",
+        "rank": 55,
+        "movie": "A Hard Day's Night",
+        "position": 2,
+        "song": "I Should Have Known Better",
+        "artist": "The Beatles",
+        "duration": 163080,
+        "playedId": null,
+        "media": {
+          "applemusic": {
+            "id": "1441164418",
+            "url": "https://music.apple.com/us/album/i-should-have-known-better/1441164416?i=1441164418&uo=4"
+          }
+        }
+      },
+      {
+        "id": "album-55-3",
+        "rank": 55,
+        "movie": "A Hard Day's Night",
+        "position": 3,
+        "song": "If I Fell",
+        "artist": "The Beatles",
+        "duration": 139467,
+        "playedId": null,
+        "media": {
+          "applemusic": {
+            "id": "1441164419",
+            "url": "https://music.apple.com/us/album/if-i-fell/1441164416?i=1441164419&uo=4"
+          }
+        }
+      },
+      {
+        "id": "album-55-4",
+        "rank": 55,
+        "movie": "A Hard Day's Night",
+        "position": 4,
+        "song": "I'm Happy Just to Dance with You",
+        "artist": "The Beatles",
+        "duration": 116373,
+        "playedId": null,
+        "media": {
+          "applemusic": {
+            "id": "1441164420",
+            "url": "https://music.apple.com/us/album/im-happy-just-to-dance-with-you/1441164416?i=1441164420&uo=4"
+          }
+        }
+      },
+      {
+        "id": "album-55-5",
+        "rank": 55,
+        "movie": "A Hard Day's Night",
+        "position": 5,
+        "song": "And I Love Her",
+        "artist": "The Beatles",
+        "duration": 149693,
+        "playedId": null,
+        "media": {
+          "applemusic": {
+            "id": "1441164421",
+            "url": "https://music.apple.com/us/album/and-i-love-her/1441164416?i=1441164421&uo=4"
+          }
+        }
+      },
+      {
+        "id": "album-55-6",
+        "rank": 55,
+        "movie": "A Hard Day's Night",
+        "position": 6,
+        "song": "Tell Me Why",
+        "artist": "The Beatles",
+        "duration": 128693,
+        "playedId": null,
+        "media": {
+          "applemusic": {
+            "id": "1441164422",
+            "url": "https://music.apple.com/us/album/tell-me-why/1441164416?i=1441164422&uo=4"
+          }
+        }
+      },
+      {
+        "id": "album-55-7",
+        "rank": 55,
+        "movie": "A Hard Day's Night",
+        "position": 7,
+        "song": "Can't Buy Me Love",
+        "artist": "The Beatles",
+        "duration": 131867,
+        "playedId": "127",
+        "media": {
+          "applemusic": {
+            "id": "1441164423",
+            "url": "https://music.apple.com/us/album/cant-buy-me-love/1441164416?i=1441164423&uo=4"
+          }
+        }
+      },
+      {
+        "id": "album-55-8",
+        "rank": 55,
+        "movie": "A Hard Day's Night",
+        "position": 8,
+        "song": "Any Time at All",
+        "artist": "The Beatles",
+        "duration": 131280,
+        "playedId": null,
+        "media": {
+          "applemusic": {
+            "id": "1441164424",
+            "url": "https://music.apple.com/us/album/any-time-at-all/1441164416?i=1441164424&uo=4"
+          }
+        }
+      },
+      {
+        "id": "album-55-9",
+        "rank": 55,
+        "movie": "A Hard Day's Night",
+        "position": 9,
+        "song": "I'll Cry Instead",
+        "artist": "The Beatles",
+        "duration": 105987,
+        "playedId": null,
+        "media": {
+          "applemusic": {
+            "id": "1441164425",
+            "url": "https://music.apple.com/us/album/ill-cry-instead/1441164416?i=1441164425&uo=4"
+          }
+        }
+      },
+      {
+        "id": "album-55-10",
+        "rank": 55,
+        "movie": "A Hard Day's Night",
+        "position": 10,
+        "song": "Things We Said Today",
+        "artist": "The Beatles",
+        "duration": 155333,
+        "playedId": null,
+        "media": {
+          "applemusic": {
+            "id": "1441164427",
+            "url": "https://music.apple.com/us/album/things-we-said-today/1441164416?i=1441164427&uo=4"
+          }
+        }
+      },
+      {
+        "id": "album-55-11",
+        "rank": 55,
+        "movie": "A Hard Day's Night",
+        "position": 11,
+        "song": "When I Get Home",
+        "artist": "The Beatles",
+        "duration": 136640,
+        "playedId": null,
+        "media": {
+          "applemusic": {
+            "id": "1441164428",
+            "url": "https://music.apple.com/us/album/when-i-get-home/1441164416?i=1441164428&uo=4"
+          }
+        }
+      },
+      {
+        "id": "album-55-12",
+        "rank": 55,
+        "movie": "A Hard Day's Night",
+        "position": 12,
+        "song": "You Can't Do That",
+        "artist": "The Beatles",
+        "duration": 154893,
+        "playedId": null,
+        "media": {
+          "applemusic": {
+            "id": "1441164429",
+            "url": "https://music.apple.com/us/album/you-cant-do-that/1441164416?i=1441164429&uo=4"
+          }
+        }
+      },
+      {
+        "id": "album-55-13",
+        "rank": 55,
+        "movie": "A Hard Day's Night",
+        "position": 13,
+        "song": "I'll Be Back",
+        "artist": "The Beatles",
+        "duration": 142180,
+        "playedId": null,
+        "media": {
+          "applemusic": {
+            "id": "1441164581",
+            "url": "https://music.apple.com/us/album/ill-be-back/1441164416?i=1441164581&uo=4"
+          }
+        }
+      }
+    ],
+    "other_releases": [
+      {
+        "type": "Remastered edition",
+        "title": "A Hard Day's Night (Remastered)",
+        "url": "https://music.apple.com/us/album/a-hard-days-night-remastered/6818176456?uo=4",
+        "count": 13
       }
     ]
   }
