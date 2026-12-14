@@ -399,6 +399,9 @@
     "album_links": {
       "applemusic": {
         "url": "https://music.apple.com/us/album/top-gun-original-motion-picture-soundtrack-special/387193895?uo=4"
+      },
+      "spotify": {
+        "url": "https://open.spotify.com/album/6K8iDZW8jPaoiqSzFFebJA"
       }
     },
     "album_art": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/81/2f/27/812f27f8-4c88-7b16-8a54-5113fa169781/dj.jvcruggi.jpg/100x100bb.jpg",
@@ -905,6 +908,9 @@
     "album_links": {
       "applemusic": {
         "url": "https://music.apple.com/us/album/once-music-from-the-motion-picture/254347531?uo=4"
+      },
+      "spotify": {
+        "url": "https://open.spotify.com/album/4BUG3kfPOB6DWVKKDY2icE"
       }
     },
     "album_art": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/b9/ac/45/b9ac459d-73cc-d882-2c80-eedff7767565/dj.uyllvkrw.jpg/100x100bb.jpg",
@@ -2521,6 +2527,9 @@
     "album_links": {
       "applemusic": {
         "url": "https://music.apple.com/us/album/grease-the-original-soundtrack-from-the-motion-picture/1440844625?uo=4"
+      },
+      "spotify": {
+        "url": "https://open.spotify.com/album/5n47Dui0H3pGpZSOxITmoq"
       }
     },
     "album_art": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/25/d5/dc/25d5dc67-bf45-6e42-510e-bcf6bcee1cda/00602547377951.rgb.jpg/100x100bb.jpg",
@@ -7831,6 +7840,9 @@
     "album_links": {
       "applemusic": {
         "url": "https://music.apple.com/us/album/jackie-brown-music-from-the-miramax-motion-picture/316316847?uo=4"
+      },
+      "spotify": {
+        "url": "https://open.spotify.com/album/1f0FdT3X5hFNDNj39v4Km8"
       }
     },
     "album_art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/79/6c/6d/796c6d7d-3b80-cd14-9f47-679234f8f810/mzi.gzkquvzj.jpg/100x100bb.jpg",
@@ -10393,6 +10405,9 @@
     "album_links": {
       "applemusic": {
         "url": "https://music.apple.com/us/album/singles-original-motion-picture-soundtrack/192995929?uo=4"
+      },
+      "spotify": {
+        "url": "https://open.spotify.com/album/58BEJ01sL8wK5LV3TPyngC"
       }
     },
     "album_art": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/a0/e6/97/a0e6975c-11a3-4f2b-3686-ce3bd8f5f08b/dj.nahyyxmm.jpg/100x100bb.jpg",
@@ -10408,6 +10423,10 @@
           "applemusic": {
             "id": "192995958",
             "url": "https://music.apple.com/us/album/would/192995929?i=192995958&uo=4"
+          },
+          "spotify": {
+            "id": "2da0KrvLB5acEfw9bCnwQY",
+            "url": "https://open.spotify.com/track/2da0KrvLB5acEfw9bCnwQY"
           }
         },
         "position": 1,
@@ -10424,6 +10443,10 @@
           "applemusic": {
             "id": "192995973",
             "url": "https://music.apple.com/us/album/breath/192995929?i=192995973&uo=4"
+          },
+          "spotify": {
+            "id": "7jzRpu6nsY5WlBmQqinQ43",
+            "url": "https://open.spotify.com/track/7jzRpu6nsY5WlBmQqinQ43"
           }
         },
         "position": 2,
@@ -10440,6 +10463,10 @@
           "applemusic": {
             "id": "192995985",
             "url": "https://music.apple.com/us/album/seasons/192995929?i=192995985&uo=4"
+          },
+          "spotify": {
+            "id": "4QglwXpVgc088RhQOp42vx",
+            "url": "https://open.spotify.com/track/4QglwXpVgc088RhQOp42vx"
           }
         },
         "position": 3,
@@ -10456,6 +10483,10 @@
           "applemusic": {
             "id": "192995998",
             "url": "https://music.apple.com/us/album/dyslexic-heart/192995929?i=192995998&uo=4"
+          },
+          "spotify": {
+            "id": "6h0lrpGtRIwbBiPHthDB3o",
+            "url": "https://open.spotify.com/track/6h0lrpGtRIwbBiPHthDB3o"
           }
         },
         "position": 4,
@@ -10472,6 +10503,10 @@
           "applemusic": {
             "id": "192996011",
             "url": "https://music.apple.com/us/album/battle-of-evermore/192995929?i=192996011&uo=4"
+          },
+          "spotify": {
+            "id": "6hrJCzT3uXKVudE8mapWmf",
+            "url": "https://open.spotify.com/track/6hrJCzT3uXKVudE8mapWmf"
           }
         },
         "position": 5,
@@ -10488,6 +10523,10 @@
           "applemusic": {
             "id": "192996598",
             "url": "https://music.apple.com/us/album/chloe-dancer-crown-of-thorns/192995929?i=192996598&uo=4"
+          },
+          "spotify": {
+            "id": "4QavS9OW70RMrhJFXIiT7r",
+            "url": "https://open.spotify.com/track/4QavS9OW70RMrhJFXIiT7r"
           }
         },
         "position": 6,
@@ -10504,6 +10543,10 @@
           "applemusic": {
             "id": "192996885",
             "url": "https://music.apple.com/us/album/birth-ritual/192995929?i=192996885&uo=4"
+          },
+          "spotify": {
+            "id": "0NI4NnOb5B20mYTJqqJlb6",
+            "url": "https://open.spotify.com/track/0NI4NnOb5B20mYTJqqJlb6"
           }
         },
         "position": 7,
@@ -10520,6 +10563,10 @@
           "applemusic": {
             "id": "192996958",
             "url": "https://music.apple.com/us/album/state-of-love-and-trust/192995929?i=192996958&uo=4"
+          },
+          "spotify": {
+            "id": "0KEhlgtlk0HuqBIqfGCGdF",
+            "url": "https://open.spotify.com/track/0KEhlgtlk0HuqBIqfGCGdF"
           }
         },
         "position": 8,
@@ -10536,6 +10583,10 @@
           "applemusic": {
             "id": "192997003",
             "url": "https://music.apple.com/us/album/overblown/192995929?i=192997003&uo=4"
+          },
+          "spotify": {
+            "id": "6hyJye5rjVCoAHNmP2N88c",
+            "url": "https://open.spotify.com/track/6hyJye5rjVCoAHNmP2N88c"
           }
         },
         "position": 9,
@@ -10552,6 +10603,10 @@
           "applemusic": {
             "id": "192997163",
             "url": "https://music.apple.com/us/album/waiting-for-somebody/192995929?i=192997163&uo=4"
+          },
+          "spotify": {
+            "id": "3R6GxZEzCWDNnwo8QWeOw6",
+            "url": "https://open.spotify.com/track/3R6GxZEzCWDNnwo8QWeOw6"
           }
         },
         "position": 10,
@@ -10568,6 +10623,10 @@
           "applemusic": {
             "id": "192997434",
             "url": "https://music.apple.com/us/album/may-this-be-love/192995929?i=192997434&uo=4"
+          },
+          "spotify": {
+            "id": "3hVcpeEgubInQ5oUJDTC8b",
+            "url": "https://open.spotify.com/track/3hVcpeEgubInQ5oUJDTC8b"
           }
         },
         "position": 11,
@@ -10584,6 +10643,10 @@
           "applemusic": {
             "id": "192997439",
             "url": "https://music.apple.com/us/album/nearly-lost-you/192995929?i=192997439&uo=4"
+          },
+          "spotify": {
+            "id": "4EiLHuUSKTlaGmdR17J2tc",
+            "url": "https://open.spotify.com/track/4EiLHuUSKTlaGmdR17J2tc"
           }
         },
         "position": 12,
@@ -10600,6 +10663,10 @@
           "applemusic": {
             "id": "192997547",
             "url": "https://music.apple.com/us/album/drown/192995929?i=192997547&uo=4"
+          },
+          "spotify": {
+            "id": "63lnZCrbc67QRJDeSEkhMS",
+            "url": "https://open.spotify.com/track/63lnZCrbc67QRJDeSEkhMS"
           }
         },
         "position": 13,
@@ -12976,6 +13043,9 @@
     "album_links": {
       "applemusic": {
         "url": "https://music.apple.com/us/album/philadelphia-music-from-the-motion-picture/272899249?uo=4"
+      },
+      "spotify": {
+        "url": "https://open.spotify.com/album/7EpzUNDXiDs0OJT4JERRYa"
       }
     },
     "album_art": "https://is1-ssl.mzstatic.com/image/thumb/Music/e5/d6/fc/mzi.npwnakpt.jpg/100x100bb.jpg",
@@ -12991,6 +13061,10 @@
           "applemusic": {
             "id": "272899288",
             "url": "https://music.apple.com/us/album/streets-of-philadelphia/272899249?i=272899288&uo=4"
+          },
+          "spotify": {
+            "id": "5Nj8kBJdpJJ4I9wxQyp8JH",
+            "url": "https://open.spotify.com/track/5Nj8kBJdpJJ4I9wxQyp8JH"
           }
         },
         "position": 1,
@@ -13007,6 +13081,10 @@
           "applemusic": {
             "id": "272899289",
             "url": "https://music.apple.com/us/album/lovetown/272899249?i=272899289&uo=4"
+          },
+          "spotify": {
+            "id": "4YX6zFn5F1vODXooNqP0KH",
+            "url": "https://open.spotify.com/track/4YX6zFn5F1vODXooNqP0KH"
           }
         },
         "position": 2,
@@ -13023,6 +13101,10 @@
           "applemusic": {
             "id": "272899290",
             "url": "https://music.apple.com/us/album/its-in-your-eyes/272899249?i=272899290&uo=4"
+          },
+          "spotify": {
+            "id": "3l5XUSCBEjwJUDniXUh6Cl",
+            "url": "https://open.spotify.com/track/3l5XUSCBEjwJUDniXUh6Cl"
           }
         },
         "position": 3,
@@ -13039,6 +13121,10 @@
           "applemusic": {
             "id": "272899292",
             "url": "https://music.apple.com/us/album/ibo-lele-dreams-come-true/272899249?i=272899292&uo=4"
+          },
+          "spotify": {
+            "id": "64PA3RBEfGjE8NXgwXi6Kg",
+            "url": "https://open.spotify.com/track/64PA3RBEfGjE8NXgwXi6Kg"
           }
         },
         "position": 4,
@@ -13055,6 +13141,10 @@
           "applemusic": {
             "id": "272899293",
             "url": "https://music.apple.com/us/album/please-send-me-someone-to-love/272899249?i=272899293&uo=4"
+          },
+          "spotify": {
+            "id": "06gasbM99VrJ1Gf8VVQ8V8",
+            "url": "https://open.spotify.com/track/06gasbM99VrJ1Gf8VVQ8V8"
           }
         },
         "position": 5,
@@ -13071,6 +13161,10 @@
           "applemusic": {
             "id": "272899294",
             "url": "https://music.apple.com/us/album/have-you-ever-seen-the-rain/272899249?i=272899294&uo=4"
+          },
+          "spotify": {
+            "id": "67QwcwQcOk7ySgQ07DEJ5k",
+            "url": "https://open.spotify.com/track/67QwcwQcOk7ySgQ07DEJ5k"
           }
         },
         "position": 6,
@@ -13087,6 +13181,10 @@
           "applemusic": {
             "id": "272899295",
             "url": "https://music.apple.com/us/album/i-dont-wanna-talk-about-it/272899249?i=272899295&uo=4"
+          },
+          "spotify": {
+            "id": "6djFkRMFPMeAPbEvV6FdGf",
+            "url": "https://open.spotify.com/track/6djFkRMFPMeAPbEvV6FdGf"
           }
         },
         "position": 7,
@@ -13103,6 +13201,10 @@
           "applemusic": {
             "id": "272899298",
             "url": "https://music.apple.com/us/album/la-mamma-morta/272899249?i=272899298&uo=4"
+          },
+          "spotify": {
+            "id": "2rnCae7ZO9bIfQFscasS3q",
+            "url": "https://open.spotify.com/track/2rnCae7ZO9bIfQFscasS3q"
           }
         },
         "position": 8,
@@ -13119,6 +13221,10 @@
           "applemusic": {
             "id": "272899299",
             "url": "https://music.apple.com/us/album/philadelphia/272899249?i=272899299&uo=4"
+          },
+          "spotify": {
+            "id": "031qnPtpyM3f3kjxyAX0i9",
+            "url": "https://open.spotify.com/track/031qnPtpyM3f3kjxyAX0i9"
           }
         },
         "position": 9,
@@ -13135,6 +13241,10 @@
           "applemusic": {
             "id": "272899306",
             "url": "https://music.apple.com/us/album/precedent/272899249?i=272899306&uo=4"
+          },
+          "spotify": {
+            "id": "4VzOvhYxZJLMnXRBgBfHPw",
+            "url": "https://open.spotify.com/track/4VzOvhYxZJLMnXRBgBfHPw"
           }
         },
         "position": 10,
@@ -14604,7 +14714,8 @@
       "playable": 8,
       "unknown": 0,
       "total": 20
-    }
+    },
+    "soundtrack_note": "Spotify · all 20 tracks played in the embedded player while signed in."
   },
   "23": {
     "edition": "Trainspotting · 1996 EMI Premier CD",
@@ -17941,6 +18052,9 @@
       "applemusic": {
         "id": "6783565558",
         "url": "https://music.apple.com/us/album/the-bear-the-final-season-original-soundtrack/6783565558?uo=4"
+      },
+      "spotify": {
+        "url": "https://open.spotify.com/album/2TKh4q0A3I1Hb32k7BqszM"
       }
     },
     "apple_coverage": {
@@ -17961,6 +18075,10 @@
           "applemusic": {
             "id": "6783565567",
             "url": "https://music.apple.com/us/album/the-bear-finale/6783565558?i=6783565567&uo=4"
+          },
+          "spotify": {
+            "id": "7EgeMN45HJ8JkeyzxeohJT",
+            "url": "https://open.spotify.com/track/7EgeMN45HJ8JkeyzxeohJT"
           }
         }
       },
@@ -17976,6 +18094,10 @@
           "applemusic": {
             "id": "6783565989",
             "url": "https://music.apple.com/us/album/well-get-you-another/6783565558?i=6783565989&uo=4"
+          },
+          "spotify": {
+            "id": "43yoNkLI6lta97L1qiuemQ",
+            "url": "https://open.spotify.com/track/43yoNkLI6lta97L1qiuemQ"
           }
         }
       },
@@ -17991,6 +18113,10 @@
           "applemusic": {
             "id": "6783565991",
             "url": "https://music.apple.com/us/album/honey/6783565558?i=6783565991&uo=4"
+          },
+          "spotify": {
+            "id": "1DhMs6Imy3eOg37ullhpoz",
+            "url": "https://open.spotify.com/track/1DhMs6Imy3eOg37ullhpoz"
           }
         }
       },
@@ -18006,6 +18132,10 @@
           "applemusic": {
             "id": "6783565993",
             "url": "https://music.apple.com/us/album/i-dont-listen-to-the-world/6783565558?i=6783565993&uo=4"
+          },
+          "spotify": {
+            "id": "0nkekpqJgqKo1RM855cjuZ",
+            "url": "https://open.spotify.com/track/0nkekpqJgqKo1RM855cjuZ"
           }
         }
       },
@@ -18021,6 +18151,10 @@
           "applemusic": {
             "id": "6783565994",
             "url": "https://music.apple.com/us/album/caviar/6783565558?i=6783565994&uo=4"
+          },
+          "spotify": {
+            "id": "5OUAhCybH0bCk13WlxPvFI",
+            "url": "https://open.spotify.com/track/5OUAhCybH0bCk13WlxPvFI"
           }
         }
       },
@@ -18036,6 +18170,10 @@
           "applemusic": {
             "id": "6783565995",
             "url": "https://music.apple.com/us/album/who-cancelled-the-wagyu/6783565558?i=6783565995&uo=4"
+          },
+          "spotify": {
+            "id": "6s9ZYku025HBTW0jRf71Ql",
+            "url": "https://open.spotify.com/track/6s9ZYku025HBTW0jRf71Ql"
           }
         }
       },
@@ -18051,6 +18189,10 @@
           "applemusic": {
             "id": "6783565996",
             "url": "https://music.apple.com/us/album/ruined-uniforms/6783565558?i=6783565996&uo=4"
+          },
+          "spotify": {
+            "id": "0mmErsZ8wIgqPD4K3XLQus",
+            "url": "https://open.spotify.com/track/0mmErsZ8wIgqPD4K3XLQus"
           }
         }
       },
@@ -18066,6 +18208,10 @@
           "applemusic": {
             "id": "6783565997",
             "url": "https://music.apple.com/us/album/lots-of-reservations/6783565558?i=6783565997&uo=4"
+          },
+          "spotify": {
+            "id": "3vsy3jusvMH4X4JhjP5wRX",
+            "url": "https://open.spotify.com/track/3vsy3jusvMH4X4JhjP5wRX"
           }
         }
       },
@@ -18081,6 +18227,10 @@
           "applemusic": {
             "id": "6783565999",
             "url": "https://music.apple.com/us/album/no-capacity-for-goodbye/6783565558?i=6783565999&uo=4"
+          },
+          "spotify": {
+            "id": "00kTbo9EShxd3Psh9e4JBK",
+            "url": "https://open.spotify.com/track/00kTbo9EShxd3Psh9e4JBK"
           }
         }
       },
@@ -18096,6 +18246,10 @@
           "applemusic": {
             "id": "6783566000",
             "url": "https://music.apple.com/us/album/guess-how-much-i-love-you/6783565558?i=6783566000&uo=4"
+          },
+          "spotify": {
+            "id": "7kO2avhVmzKl3RaYASUdYR",
+            "url": "https://open.spotify.com/track/7kO2avhVmzKl3RaYASUdYR"
           }
         }
       },
@@ -18111,6 +18265,10 @@
           "applemusic": {
             "id": "6783566001",
             "url": "https://music.apple.com/us/album/late-first-turn/6783565558?i=6783566001&uo=4"
+          },
+          "spotify": {
+            "id": "0cf71lxnSv7vYZC5RG364Y",
+            "url": "https://open.spotify.com/track/0cf71lxnSv7vYZC5RG364Y"
           }
         }
       },
@@ -18126,6 +18284,10 @@
           "applemusic": {
             "id": "6783566005",
             "url": "https://music.apple.com/us/album/wgn-in-the-house/6783565558?i=6783566005&uo=4"
+          },
+          "spotify": {
+            "id": "6alyc44tOA4ZHgUakN0XQ2",
+            "url": "https://open.spotify.com/track/6alyc44tOA4ZHgUakN0XQ2"
           }
         }
       },
@@ -18141,6 +18303,10 @@
           "applemusic": {
             "id": "6783566006",
             "url": "https://music.apple.com/us/album/fire-course-two/6783565558?i=6783566006&uo=4"
+          },
+          "spotify": {
+            "id": "33MOElVDCBMhijkRwZaYFQ",
+            "url": "https://open.spotify.com/track/33MOElVDCBMhijkRwZaYFQ"
           }
         }
       },
@@ -18156,6 +18322,10 @@
           "applemusic": {
             "id": "6783566010",
             "url": "https://music.apple.com/us/album/rain-service-rally/6783565558?i=6783566010&uo=4"
+          },
+          "spotify": {
+            "id": "45aeV8wjiiYSedyEJyARDh",
+            "url": "https://open.spotify.com/track/45aeV8wjiiYSedyEJyARDh"
           }
         }
       },
@@ -18171,6 +18341,10 @@
           "applemusic": {
             "id": "6783566012",
             "url": "https://music.apple.com/us/album/carmy-quit/6783565558?i=6783566012&uo=4"
+          },
+          "spotify": {
+            "id": "1np4cHN3qT68wNudfPFufI",
+            "url": "https://open.spotify.com/track/1np4cHN3qT68wNudfPFufI"
           }
         }
       },
@@ -18186,6 +18360,10 @@
           "applemusic": {
             "id": "6783566013",
             "url": "https://music.apple.com/us/album/nothing-left-to-lose/6783565558?i=6783566013&uo=4"
+          },
+          "spotify": {
+            "id": "2qZR8SGudPSA72aEmrrHad",
+            "url": "https://open.spotify.com/track/2qZR8SGudPSA72aEmrrHad"
           }
         }
       },
@@ -18201,6 +18379,10 @@
           "applemusic": {
             "id": "6783566014",
             "url": "https://music.apple.com/us/album/we-got-this-because-of-you/6783565558?i=6783566014&uo=4"
+          },
+          "spotify": {
+            "id": "2IcniLYL6kP1vHoeZrrzQT",
+            "url": "https://open.spotify.com/track/2IcniLYL6kP1vHoeZrrzQT"
           }
         }
       }
@@ -18912,6 +19094,9 @@
       "applemusic": {
         "id": "1469577900",
         "url": "https://music.apple.com/us/album/easy-rider-music-from-the-soundtrack/1469577900?uo=4"
+      },
+      "spotify": {
+        "url": "https://open.spotify.com/album/53Eub84MQoBDpOV1KVNQaf"
       }
     },
     "apple_coverage": {
@@ -19088,6 +19273,9 @@
       "applemusic": {
         "id": "906900583",
         "url": "https://music.apple.com/us/album/donnie-darko-original-motion-picture-soundtrack/906900583?uo=4"
+      },
+      "spotify": {
+        "url": "https://open.spotify.com/album/1mSv7EACPPrgNTlKDo32Kk"
       }
     },
     "apple_coverage": {
@@ -19570,6 +19758,9 @@
       "applemusic": {
         "id": "1550187908",
         "url": "https://music.apple.com/us/album/the-sound-of-music-original-soundtrack-recording/1550187908?uo=4"
+      },
+      "spotify": {
+        "url": "https://open.spotify.com/album/1KN5Lr40H56umfa1yzmO5R"
       }
     },
     "apple_coverage": {
@@ -20658,7 +20849,8 @@
         "type": "Remastered edition",
         "title": "A Hard Day's Night (Remastered)",
         "url": "https://music.apple.com/us/album/a-hard-days-night-remastered/6818176456?uo=4",
-        "count": 13
+        "count": 13,
+        "spotify_url": "https://open.spotify.com/album/6wCttLq0ADzkPgtRnUihLV"
       }
     ]
   }

@@ -16,7 +16,7 @@ header{padding:0 6px 7px;border-bottom:1px solid #222}
 .controls{max-width:780px;margin:auto;padding:5px 12px;border:1px solid #333;border-radius:999px;background:#222;white-space:nowrap}
 .rail{flex:1;min-width:40px;accent-color:#5798ce}.navbtn{font-size:16px;line-height:17px}
 #counts{font-size:12px;font-variant-numeric:tabular-nums}
-.grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr) minmax(0,1fr);gap:6px;padding:6px}
+.grid{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,5fr) minmax(0,2fr);gap:6px;padding:6px}
 .hidden,[hidden]{display:none!important}.floating-player{position:fixed;bottom:14px;left:50%;transform:translateX(-50%);width:var(--player-width, min(680px, calc(100% - 28px)));z-index:9;box-shadow:0 12px 45px #000a;max-height:88vh;overflow:auto}.floating-bar{padding:12px 12px 0;font-weight:600}.floating-title{flex:1}.player-links{display:flex;flex-wrap:wrap;gap:12px;font-size:12px;margin-top:10px}.youtube-player-shell{aspect-ratio:16/9;position:relative}.youtube-player-shell iframe,.youtube-loading-poster{width:100%;height:100%;position:absolute;inset:0}.youtube-ad-note{font-size:12px;color:var(--muted)}dialog{width:min(400px,95vw);overflow:auto}dialog::backdrop{background:#0009}dialog label{display:block;padding:9px 0}input[type=checkbox]{accent-color:var(--gold)}#status{color:var(--mint);font-size:13px}
 .window{position:relative;flex:1;min-height:120px}
 #directory{overflow-anchor:none;scroll-behavior:auto}
@@ -47,7 +47,7 @@ h3{margin:6px 0;font-size:clamp(18px,1.65vw,26px);line-height:1.18}
 .active{background:#252525;box-shadow:inset 3px 0 var(--gold)}
 .entry strong{display:block;font-size:15px;line-height:1.3}.artist{font-size:14px;color:#ddd;margin-top:2px}
 .entry small{display:block;margin:3px 0;font-size:12px}
-.actions{margin-top:9px}.actions .spotify{color:#90e4a8}
+.actions{margin-top:9px}
 .exports{justify-content:center;border-top:1px solid #333;padding:8px 0}.exports:empty{display:none}
 #results{align-self:start;max-height:100%}
 #results .window{flex:0 1 auto;min-height:0;display:flex}
@@ -129,13 +129,29 @@ article.entry .actions button {padding:3px 7px;font-size:11px}
 .other-releases button {margin-top:4px}
 .fan-listening {margin-top:8px}
 .fan-listening .btn {display:inline-block}
+ .soundtracks-heading {display:flex;align-items:center;flex-wrap:wrap;justify-content:space-between;gap:4px}
+ .soundtracks-heading h2 {flex:1 0 auto}
+ #playback-help {color:#eee;background:#202020;border:1px solid #555;border-radius:8px;width:min(420px,calc(100% - 32px));padding:16px}
+ #playback-help::backdrop {background:#0009}
+ #playback-help h3,#playback-help p {margin:0 0 10px}
 </style></head>
 <body><main>
 <header><h1>WXPN Top 100 Soundtracks from Movies &amp; TV</h1>
 <div class="controls"><button id="prev" class="navbtn" aria-label="Previous in countdown">‹</button><button id="latest">Latest</button><button id="next" class="navbtn" aria-label="Next in countdown">›</button><input type="range" id="rail" class="rail" min="0" aria-label="Browse in countdown order"><span id="counts"></span></div></header>
 <p id="loading" role="status">Loading soundtracks…</p>
 <div id="app" hidden><div class="grid">
-<section class="box"><h2>Soundtracks</h2>
+<section class="box">
+<div class="soundtracks-heading">
+ <h2>Soundtracks</h2>
+ <button id="open-playback-help" type="button" aria-haspopup="dialog">Album playback help</button>
+</div>
+<dialog id="playback-help" aria-labelledby="playback-help-title">
+ <h3 id="playback-help-title">Album playback help</h3>
+ <p>The album buttons on a soundtrack card open a full release in the embedded player. Sign in to Apple Music or Spotify in another tab in the same browser. Full playback depends on your account, the selected release, and availability in your region. Some tracks may still be limited to a preview or unavailable.</p>
+ <p>Apple counts reflect US catalog flags for the selected edition. Playback in the embedded player may differ.</p>
+ <p><strong>All</strong> shows the selected album listing. <strong>Played</strong> shows the WXPN broadcast. Buttons beside individual songs open a single track or video.</p>
+ <form method="dialog"><button>Close</button></form>
+</dialog>
 <div class="caption row"><button id="order">100 → 1</button><span><span id="dirCount"></span></span><span>Songs</span></div>
 <div class="window"><div id="directory" class="scroll" tabindex="0" role="region" aria-label="Ranked soundtracks"></div><div class="track" aria-hidden="true"><div class="thumb"></div></div></div><div id="detail" role="region"><div id="feature" aria-live="polite"></div><div class="row wrap soundtrack-actions"><div id="album"></div><button id="share" hidden aria-label="Share soundtrack">Share</button></div>
 <div id="status" role="status"></div></div></section>
@@ -647,11 +663,11 @@ function link(parent,label,url){
  const el=document.createElement('a');el.textContent=label;el.href=url;el.target='_blank';el.rel='noopener';el.className='btn';parent.append(el)
 }
 let showAlbum=false;let available=[],scope='current';
-const fields=['Production Years','Artists','Directors & Creators','Franchises & Universes'];
+const fields=['Production Years','Artists','Directors & Creators'];
 const filters=new Map(),expanded=new Set(),folded=new Set();
 const syncExplore=scrollbar($('facets'));
 function values(g){
- return [[String(g.year)],g.songs.map(s=>s.artist),[...(g.c.directors||[]),...(g.c.creators||[])],[...(g.c.franchises||[]),...(g.c.universes||[])]].map(a=>new Set(a.filter(Boolean)))
+ return [[String(g.year)],g.songs.map(s=>s.artist),[...(g.c.directors||[]),...(g.c.creators||[])]].map(a=>new Set(a.filter(Boolean)))
 }
 function passes(g,except=-1){
  for(const [i,t] of filters)if(i!==except&&!g.facets[i].has(t))return false;
@@ -793,41 +809,33 @@ function select(g,id,mode='current'){
     Race2Player.update({ song: release.title, artist: release.type, media: { applemusic: { url: url.href } } });
     Race2Player.play('applemusic');
    }, 'applemusic');
+   const spotifyUrl = release.spotify_url;
+   if (/^https:\/\/open\.spotify\.com\/album\/[A-Za-z0-9]{22}$/.test(spotifyUrl || '')) {
+    button(row, 'Play in Spotify', () => {
+     Race2Player.update({ song: release.title, artist: release.type, media: { spotify: { url: spotifyUrl } } });
+     Race2Player.play('spotify');
+    });
+   }
    releases.append(row);
   }
   $('album').append(releases);
  }
  const coverage = g.apple_coverage;
- const spotifyUrl = g.album_links?.spotify?.url;
- // Signed-in playback was tested on this specific album.
- const spotifyPlaybackConfirmed = spotifyUrl === 'https://open.spotify.com/album/2Rosrqy5gnHaKLrh2ctnVq';
- if (coverage?.total || g.album_links?.applemusic || g.album_links?.spotify || alternate) {
-  const { playable = 0, total = 0, unknown = 0 } = coverage || {};
-  if (g.album_links?.applemusic) {
+ if (g.album_links?.applemusic) {
   const label = document.createElement('span');
   label.className = 'album-coverage';
-  label.textContent = unknown === total
-   ? 'Apple Music · playback availability unknown'
-   : 'Apple Music · ' + playable + ' of ' + total + ' tracks marked playable';
+  label.textContent = coverage?.total && coverage.unknown !== coverage.total
+   ? 'Apple Music · ' + coverage.playable + ' of ' + coverage.total + ' tracks marked playable'
+   : 'Apple Music · playback availability unknown';
   $('album').append(label);
-  }
-
+ }
+ if (g.soundtrack_note) {
   const notes = document.createElement('details');
   notes.className = 'album-notes';
   const summary = document.createElement('summary');
   summary.textContent = 'Notes';
   const explanation = document.createElement('p');
-  const unavailable = total - playable - unknown;
-  explanation.textContent = [
-   total ? 'Apple coverage reflects US catalog flags for this edition. Playback in the embedded player may differ.' : '',
-   g.album_links?.applemusic && !total ? 'Apple track-level availability is unknown.' : '',
-   spotifyPlaybackConfirmed
-    ? 'Spotify · all 20 tracks played in the embedded player while signed in.'
-    : spotifyUrl ? 'Spotify · sign in to Spotify in another tab in the same browser for full playback where available.' : '',
-   unavailable ? unavailable + ' listed track' + (unavailable === 1 ? ' is' : 's are') + ' marked unavailable for streaming. Apple’s lookup supplies no reason.' : '',
-   unknown ? 'Availability is unknown for ' + unknown + ' track' + (unknown === 1 ? '.' : 's.') : '',
-   'All shows the album listing. Played shows the WXPN broadcast.'
-  ].filter(Boolean).join(' ');
+  explanation.textContent = g.soundtrack_note;
   notes.append(summary, explanation);
   $('album').append(notes);
  }
@@ -855,15 +863,23 @@ function results(id){
   const fields=[s.song,s.artist,s.album,g.movie,g.year,'#'+g.rank,...(g.c.directors||[]),...(g.c.creators||[])].map(v=>String(v||'').toLowerCase());
   return exact?fields.includes(q.slice(1,-1)):q.split(/\s+/).every(w=>fields.some(f=>f.includes(w)))
  }));
+ const resultRanks = new Set(matches.map(song => song.rank));
+ const showSoundtrackSource = resultRanks.size > 1;
+ const singleSoundtrack = resultRanks.size === 1 ? matches[0] : null;
  $('clear').hidden=!multi;$('browse').hidden=!!(scope!=='current'&&!q);
- $('summary').textContent=(q?'Search results':multi?(filters.size?'Filtered soundtracks':'Broadcast order'):'#'+current.rank+' · '+current.movie)+' · '+matches.length+(matches.length===1?' song':' songs');
+ const summaryLabel = multi
+  ? (q ? 'Search results' : filters.size ? 'Filtered soundtracks' : 'Broadcast order')
+  : '#' + current.rank + ' · ' + current.movie;
+ const soundtrackContext = showSoundtrackSource ? ' · ' + resultRanks.size + ' soundtracks'
+  : multi && singleSoundtrack ? ' · #' + singleSoundtrack.rank + ' ' + singleSoundtrack.movie : '';
+ $('summary').textContent = summaryLabel + soundtrackContext + ' · ' + matches.length + (matches.length === 1 ? ' song' : ' songs');
  if(showAlbum)$('summary').textContent=listing.length+' album tracks'+(extra.length?' · '+extra.length+' additional broadcast '+(extra.length===1?'entry':'entries'):'');
  const box=$('rows'), ex=$('exports');
  box.replaceChildren();box.scrollTop=0;
  if(!matches.length)box.innerHTML='<p class="entry">No matches. Try another title or artist.</p>';
  for(const s of matches){
   const el=document.createElement('article');el.className='entry';el.dataset.id=s.id;
-  el.innerHTML='<div class="track-details"><strong>'+esc(s.song)+'</strong> <span class="artist">'+esc(s.artist)+'</span> <small>'+esc((multi?'#'+s.rank+' · '+s.movie+' · ':'')+(s.timeslice||'').slice(11,16))+' ET</small></div>';
+  el.innerHTML='<div class="track-details"><strong>'+esc(s.song)+'</strong> <span class="artist">'+esc(s.artist)+'</span> <small>'+esc((showSoundtrackSource?'From #'+s.rank+' '+s.movie+' · ':'')+(s.timeslice||'').slice(11,16))+' ET</small></div>';
   if(s.position){
    const seconds=Math.round(s.duration/1000);
    el.querySelector('small').textContent='Track '+s.position+(seconds?' · '+Math.floor(seconds/60)+':'+String(seconds%60).padStart(2,'0'):'')+(s.playedId?' · Played title':'');
@@ -927,6 +943,7 @@ $('next').onclick=()=>select(available[available.indexOf(current)+1]);
 $('latest').onclick=()=>select(available.at(-1));
 $('player-close-btn').onclick=()=>{Race2Player.close();for(const el of $('rows').children)el.classList.remove('active')};
 $('player-sound-btn').onclick=()=>Race2Player.toggleYouTubeSound();
+$('open-playback-help').onclick = () => $('playback-help').showModal();
 async function get(path){let r=await fetch(path,{cache:'no-store'});if(!r.ok)throw Error(path);return r.json()}
 async function start(){
  const [data, media, albums, playedYouTube] = await Promise.all([
