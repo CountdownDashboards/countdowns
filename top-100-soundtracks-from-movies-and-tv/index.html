@@ -76,7 +76,7 @@ h3{margin:6px 0;font-size:clamp(18px,1.65vw,26px);line-height:1.18}
 #summary{overflow-wrap:anywhere}
 @media(max-width:760px){
  #results{max-height:min(70vh, 540px)}
- main{height:auto}.grid{grid-template-columns:1fr;grid-template-rows:465px auto 490px}
+ main{height:auto}.grid{grid-template-columns:1fr;grid-template-rows:auto}
  h1{font-size:17px}.controls{flex-wrap:wrap;justify-content:center;border-radius:12px}.rail{min-width:40%}
  .toolbar input{font-size:16px}.cover{width:min(36vw,135px)}
  .actions button,.actions a,.toolbar button{padding:7px 9px}.dir{min-height:44px}.facet{padding:8px 4px}
@@ -133,6 +133,23 @@ article.entry .actions button {padding:3px 7px;font-size:11px}
  #playback-help {color:#eee;background:#202020;border:1px solid #555;border-radius:8px;width:min(420px,calc(100% - 32px));padding:16px}
  #playback-help::backdrop {background:#0009}
  #playback-help h3,#playback-help p {margin:0 0 10px}
+#mobile-filters,#mobile-export {display:none}
+@media(max-width:760px){
+ #soundtracks-window {flex:none;height:calc(132px + var(--open-detail-height, 0px))}
+ #directory .dir {height:44px;min-height:44px;padding-block:0}
+ #directory .dir > span:nth-child(2) {overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+ #feature {grid-template-columns:48px minmax(0,1fr);align-items:center}
+ #feature h3,#feature .detail-edition-meta,#feature .detail-played-count {display:none}
+ #feature .meta {margin:0}
+ #open-playback-help {font-size:11px}
+ #mobile-filters,#mobile-export {display:inline-block}
+ #explore-panel {display:none}
+ #explore-panel.mobile-open {display:flex;min-height:320px;height:min(490px,70dvh)}
+ #results.album-mode .actions {display:none}
+ #results .actions .youtube {order:-1}
+ #exports:not(.mobile-open) > .export-file {display:none}
+ #exports button,#mobile-filters {min-height:36px}
+}
 </style></head>
 <body><main>
 <header><h1>WXPN Top 100 Soundtracks from Movies &amp; TV</h1>
@@ -148,20 +165,20 @@ article.entry .actions button {padding:3px 7px;font-size:11px}
  <h3 id="playback-help-title">Album playback help</h3>
  <p>The album buttons load the embedded player, which may offer previews. For full track playback, use <strong>Open in Apple Music</strong> or <strong>Open in Spotify</strong> below the player. Playback depends on your account and regional availability.</p>
  <p>Counts show how many tracks were marked playable out of the edition’s total. Apple counts come from the US catalog. Spotify counts come from the embed when checked. Actual playback may differ.</p>
- <p><strong>All</strong> shows the selected album listing. <strong>Played</strong> shows the WXPN broadcast. Buttons beside individual songs open a single track or video.</p>
+ <p><strong>All tracks</strong> shows the selected album listing. <strong>Played on air</strong> shows the WXPN broadcast. Buttons beside individual songs open a single track or video.</p>
  <form method="dialog"><button>Close</button></form>
 </dialog>
 <div class="caption row"><button id="order">100 → 1</button><span><span id="dirCount"></span></span><span>Songs</span></div>
-<div class="window"><div id="directory" class="scroll" tabindex="0" role="region" aria-label="Ranked soundtracks"></div><div class="track" aria-hidden="true"><div class="thumb"></div></div></div><div id="detail" role="region"><div id="feature" aria-live="polite"></div><div class="row wrap soundtrack-actions"><div id="album"></div><button id="share" hidden aria-label="Share soundtrack">Share</button></div>
+<div class="window" id="soundtracks-window"><div id="directory" class="scroll" tabindex="0" role="region" aria-label="Ranked soundtracks"></div><div class="track" aria-hidden="true"><div class="thumb"></div></div></div><div id="detail" role="region"><div id="feature" aria-live="polite"></div><div class="row wrap soundtrack-actions"><div id="album"></div><button id="share" hidden aria-label="Share soundtrack">Share</button></div>
 <div id="status" role="status"></div></div></section>
 <section class="box" id="results"><h2>Results</h2>
-<div class="mode row" role="group" aria-label="Track selection"><button id="played" aria-pressed="true">Played</button><button id="allTracks" aria-pressed="false" aria-describedby="hint">All</button></div>
+<div class="mode row" role="group" aria-label="Track selection"><button id="played" aria-pressed="true">Played on air</button><button id="allTracks" aria-pressed="false" aria-describedby="hint">All tracks</button></div>
 <p id="hint"></p>
-<div class="toolbar row"><input type="search" id="query" placeholder="Search all songs, artists, soundtracks…" aria-label="Search all songs and soundtracks"><button id="browse">Browse played</button><button id="clear" hidden>Clear</button></div>
+<div class="toolbar row"><input type="search" id="query" placeholder="Search played songs" aria-label="Search played songs by title, artist, or soundtrack"><button id="browse">Browse played</button><button id="clear" hidden>Clear</button><button id="mobile-filters" type="button" aria-controls="explore-panel" aria-expanded="false">Filters</button></div>
 <div class="caption" id="summary" aria-live="polite"></div>
 <div class="window"><div id="rows" class="scroll" tabindex="0" role="region" aria-label="Song results"></div><div class="track" aria-hidden="true"><div class="thumb"></div></div></div>
 <div class="row wrap exports" id="exports"></div></section>
-<section class="box"><h2>Explore</h2>
+<section class="box" id="explore-panel" aria-labelledby="explore-heading"><h2 id="explore-heading" tabindex="-1">Explore</h2>
 <div class="caption row"><span>Filter by soundtrack · counts are titles</span><button id="reset">Reset</button></div>
 <div id="chips" class="row wrap"></div>
 <div class="window"><div id="facets" class="scroll" tabindex="0" role="region" aria-label="Explore filters"></div><div class="track" aria-hidden="true"><div class="thumb"></div></div></div></section></div></div>
@@ -672,7 +689,30 @@ function passes(g,except=-1){
  for(const [i,t] of filters)if(i!==except&&!g.facets[i].has(t))return false;
  return true
 }
+$('mobile-filters').onclick=()=>{
+ const panel=$('explore-panel');
+ const open=panel.classList.toggle('mobile-open');
+ $('mobile-filters').setAttribute('aria-expanded',String(open));
+ if(open){
+  $('explore-heading').focus({preventScroll:true});
+  panel.scrollIntoView({block:'start'});
+  requestAnimationFrame(syncExplore);
+ }
+};
+const compactDirectory=matchMedia('(max-width:760px)');
+function sizeSoundtrackWindow(){
+ if(compactDirectory.matches)
+  $('soundtracks-window').style.setProperty('--open-detail-height',$('detail').offsetHeight+'px');
+}
+new ResizeObserver(()=>{
+ sizeSoundtrackWindow();
+ requestAnimationFrame(syncDirectory);
+}).observe($('detail'));
+compactDirectory.addEventListener('change',()=>{
+ if(current)directory();
+});
 function explore(){
+ $('mobile-filters').textContent=filters.size?'Filters ('+filters.size+')':'Filters';
  const box=$('facets'),position=box.scrollTop;box.replaceChildren();
  $('reset').disabled=!filters.size;
  $('chips').replaceChildren();
@@ -748,6 +788,7 @@ function directory(){
  }
  // Keep the previous offset within the range that shows the entire open item.
  // The header pins at the top going up, the details pin at the bottom going down.
+ sizeSoundtrackWindow();
  const v=box.getBoundingClientRect(),offset=box.scrollTop-v.top;
  const top=active.getBoundingClientRect().top+offset;
  const bottom=detail.getBoundingClientRect().bottom+offset;
@@ -758,8 +799,8 @@ function select(g,id,mode='current'){
  if(!g)return;const initial=!current;current=g;const j=available.indexOf(g);$('rail').value=j;$('rail').setAttribute('aria-valuetext','#'+g.rank+' '+g.movie);
  $('prev').disabled=j===0;$('next').disabled=j===available.length-1;
  const c=g.c,people=c.directors?.length?c.directors:c.creators||[],type=g.media_type||({film:'Movie',tv_series:'TV',tv_special:'TV special',tv:'TV'}[c.type]||'');
- $('feature').innerHTML='<div class="cover">♫</div><div class="soundtrack-details"><h3>'+esc(g.movie)+'</h3><p class="meta">'+esc([g.year,type].filter(Boolean).join(' · '))+'</p>'+
- (people.length?'<p class="meta">'+(c.directors?.length?'Directed by ':'Created by ')+esc(people.join(', '))+'</p>':'')+'<p class="meta">'+g.songs.length+(g.songs.length===1?' song':' songs')+' played</p></div>';
+ $('feature').innerHTML='<div class="cover">♫</div><div class="soundtrack-details"><h3>'+esc(g.movie)+'</h3><p class="meta detail-edition-meta">'+esc([g.year,type].filter(Boolean).join(' · '))+'</p>'+
+ (people.length?'<p class="meta">'+(c.directors?.length?'Directed by ':'Created by ')+esc(people.join(', '))+'</p>':'')+'<p class="meta detail-played-count">'+g.songs.length+(g.songs.length===1?' song':' songs')+' played</p></div>';
  const fanPlaylist = g.spotify_fan_playlist;
  if (fanPlaylist?.url) {
   const listening = document.createElement('div');
@@ -844,6 +885,7 @@ function results(id){
  const listing=current.listing;
  const enabled=!!listing?.length;
  if(id||!enabled||scope!=='current'||$('query').value)showAlbum=false;
+ $('results').classList.toggle('album-mode',showAlbum);
  $('allTracks').disabled=!enabled;
  $('allTracks').setAttribute('aria-pressed',String(showAlbum));
  $('played').setAttribute('aria-pressed',String(!showAlbum));
@@ -894,12 +936,22 @@ function results(id){
   box.append(el);if(String(s.id)===id){el.classList.add('active');box.scrollTop=el.offsetTop}
  }
  ex.replaceChildren();
+ ex.classList.remove('mobile-open');
  box.append(ex);
  for(const [key,label,ext] of [['spotify','Spotify links','m3u'],['applemusic','Apple links','txt']]){
   let urls=matches.map(s=>s.media[key]?.url).filter(Boolean);
   if(urls.length)button(ex,label+' ('+ext.toUpperCase()+')',()=>{
    let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([(ext==='m3u'?'#EXTM3U\n':'')+urls.join('\n')+'\n'],{type:'text/plain'}));a.download='soundtracks-'+key+'.'+ext;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000)
-  })
+  },'export-file')
+ }
+ if(ex.childElementCount){
+  const toggle=button(ex,'Export',()=>{
+   toggle.setAttribute('aria-expanded',String(ex.classList.toggle('mobile-open')));
+   requestAnimationFrame(syncResults);
+  });
+  toggle.id='mobile-export';
+  toggle.setAttribute('aria-expanded','false');
+  ex.prepend(toggle);
  }
  let videos=showAlbum?[]:matches.map(s=>getYouTubeVideoId(s.media.youtube)).filter(Boolean);
  if(new Set(videos).size>1)button(ex,'Play YouTube Playlist',()=>Race2Player.playYouTubePlaylist(videos,'Results'));
