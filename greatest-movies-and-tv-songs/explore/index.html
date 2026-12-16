@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Movies &amp; TV Explorer · Countdown Dashboards</title>
+<link rel="stylesheet" href="explorer.css">
+<script type="module" src="explorer.js"></script>
+</head>
+<body data-view="explore">
+<header class="masthead">
+  <div><div class="masthead-links"><p class="brand">WXPN COUNTDOWN EXPLORER</p></div><h1>Greatest Songs from Movies &amp; TV</h1></div>
+  <label class="search"><span aria-hidden="true">⌕</span><input id="search" type="search" aria-label="Search countdown" placeholder="Search songs, artists, movies…"></label>
+</header>
+<section class="context" aria-label="Current selection">
+  <div id="count" role="status">Loading countdown…</div><div id="filters" class="chips"></div>
+  <button id="clear" type="button" hidden>Clear all</button>
+</section>
+<nav class="navigation" aria-label="Browse countdown">
+  <button type="button" id="back-explore" data-view="explore" hidden>‹ Back to Explore</button>
+  <button type="button" id="view-results" data-view="results" disabled>View songs →</button>
+</nav>
+<div class="workspace">
+  <main id="panels">
+    <section id="explore" aria-label="Explore">
+      <div id="dimensions" class="dimensions" role="group" aria-label="Explore by"></div>
+      <div class="section-head"><h2 id="chart-title"></h2><label><span class="sr-only">Chart order</span><select id="chart-sort"><option value="count">Most songs</option><option value="label">By label</option></select></label></div>
+      <p id="chart-guide" class="muted">Tap a row to narrow the countdown.</p>
+      <p id="coverage" class="muted"></p>
+      <div id="bars"></div>
+      <button id="more" class="wide" hidden>Show more</button>
+    </section>
+    <section id="results" aria-label="Results" hidden>
+      <div class="results-tools">
+        <button id="play-results" type="button" class="primary">Play matching videos</button>
+        <label><span class="sr-only">Sort songs</span><select id="result-sort"><option value="rank">Countdown rank</option><option value="artist">Artist</option><option value="title">Song title</option><option value="year">Production year</option></select></label>
+      </div>
+      <ol id="songs" class="songs"></ol>
+    </section>
+  </main>
+  <aside id="watch" class="watch" aria-label="Video player" data-expanded="false">
+    <div id="player-box" class="player-box" hidden><div id="youtube"></div></div>
+    <p id="watch-empty" class="muted">Choose a video from Results to start watching.</p>
+    <div id="now" hidden>
+      <div class="now-title"><strong id="now-song" tabindex="-1"></strong><p id="now-meta" class="muted"></p></div>
+      <div class="transport">
+        <button id="previous" aria-label="Previous video">‹</button><button id="toggle" disabled>Play</button><button id="next" aria-label="Next video"><span class="next-label">Next </span>›</button>
+        <button id="open-player" type="button" aria-controls="watch-details" aria-expanded="false">Open player</button>
+        <a id="external" target="_blank" rel="noopener">Open on YouTube ↗</a>
+      </div>
+      <p id="player-status" class="muted" role="status" hidden></p>
+    </div>
+    <div id="watch-details" hidden>
+      <h2>Up next</h2><ol id="queue" class="songs"></ol>
+      <details class="song-discovery"><summary>Explore this song</summary><div id="related" class="chips"></div></details>
+    </div>
+  </aside>
+</div>
+</body>
+</html>

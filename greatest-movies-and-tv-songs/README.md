@@ -1,6 +1,18 @@
-# Greatest Songs from Movies & TV
+# WXPN 885 Greatest Songs from Movies & TV
 
-A static dashboard adapted from the repository's single-file countdown engine. The poller updates the countdown snapshot; the dashboard joins it with a separate media-links sidecar so manually enriched links are never overwritten.
+## Explore
+
+Browse the completed countdown by artist, movie or TV show, director, franchise, decade, or genre. Combine filters, open the matching songs, and watch individual curated YouTube clips or queue the matching videos. You can keep browsing while your video plays. [Open Explore](https://countdowndashboards.github.io/countdowns/greatest-movies-and-tv-songs/explore/)
+
+## Countdown
+
+Follow the original WXPN rankings in the dashboard. Use the rank slider to jump to a song, then open its media links or browse the dashboard panels for artists, productions, and other trends. The dashboard also has an **Explore** link. [Open Countdown](https://countdowndashboards.github.io/countdowns/greatest-movies-and-tv-songs/)
+
+## Shared data and local preview
+
+Explore lives in `explore/`. Both views use the same countdown snapshot and sidecars in `data/`. Update `data/media-links.json` once to change curated YouTube links in both views.
+
+For a local preview, serve the repository root over HTTP and open `/greatest-movies-and-tv-songs/` for Countdown or `/greatest-movies-and-tv-songs/explore/` for Explore.
 
 ## Data files
 

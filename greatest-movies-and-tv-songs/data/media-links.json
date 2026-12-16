@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:01:14+00:00",
+  "updated_at": "2026-12-16T06:20:40+00:00",
   "tracks": {
     "6582": {
       "youtube": {
@@ -1779,16 +1779,17 @@
     "6671": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=The+Who+Who+Are+You+CSI%3A+Crime+Scene+Investigation",
-        "video_id": "vf_a6BYAvzY",
-        "url": "https://www.youtube.com/watch?v=vf_a6BYAvzY",
-        "embed_src": "https://www.youtube.com/embed/vf_a6BYAvzY",
+        "video_id": "ULecGudEHGg",
+        "url": "https://www.youtube.com/watch?v=ULecGudEHGg",
+        "embed_src": "https://www.youtube.com/embed/ULecGudEHGg",
         "type": "video",
         "source": "manual_web_search_user_approved",
-        "review_note": "CSI: Crime Scene Investigation opening theme sequence",
+        "review_note": "Unofficial upload of the season 1 opening credits with the Who. Replaces the multi-season compilation.",
         "content_type": "tv_opening_credits",
-        "upload_type": "unknown",
+        "upload_type": "unofficial",
         "production_footage": true,
-        "classification_confidence": "high"
+        "classification_confidence": "high",
+        "reviewed_at": "2026-12-16T05:41:10+00:00"
       },
       "spotify": {
         "id": "23IJ5wLRhEZ9DOuia5mPiZ",
@@ -1848,10 +1849,17 @@
     "6675": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=The+Beatles+Can%5C%27t+Buy+Me+Love+A+Hard+Day%27s+Night",
-        "content_type": "search_fallback",
-        "upload_type": "not_applicable",
-        "production_footage": null,
-        "classification_confidence": "high"
+        "content_type": "soundtrack_audio",
+        "upload_type": "official_record_label",
+        "production_footage": false,
+        "classification_confidence": "high",
+        "video_id": "TBSpmoA8V78",
+        "url": "https://www.youtube.com/watch?v=TBSpmoA8V78",
+        "embed_src": "https://www.youtube.com/embed/TBSpmoA8V78",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Universal Music Group audio of the Beatles recording from the A Hard Day’s Night album.",
+        "reviewed_at": "2026-12-16T05:41:10+00:00"
       },
       "applemusic": {
         "id": "1441164423",
@@ -1862,32 +1870,34 @@
     "6676": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=Eric+Carmen+Hungry+Eyes+Dirty+Dancing",
-        "video_id": "Xtk_Uklhnr0",
-        "url": "https://www.youtube.com/watch?v=Xtk_Uklhnr0",
-        "embed_src": "https://www.youtube.com/embed/Xtk_Uklhnr0",
+        "video_id": "-sYKI4A3uhc",
+        "url": "https://www.youtube.com/watch?v=-sYKI4A3uhc",
+        "embed_src": "https://www.youtube.com/embed/-sYKI4A3uhc",
         "type": "video",
         "source": "manual_web_search_user_approved",
         "recording_mbid": "342f01b1-410e-4889-974d-49e1ad39a8db",
-        "review_note": "Hungry Eyes movie version from Dirty Dancing",
-        "content_type": "unclassified",
-        "upload_type": "unknown",
-        "production_footage": null,
-        "classification_confidence": "low"
+        "review_note": "Licensed Movieclips upload of Johnny and Baby’s dance rehearsal. Replaces an unofficial reconstruction of the movie mix.",
+        "content_type": "film_scene",
+        "upload_type": "licensed_clip_channel",
+        "production_footage": true,
+        "classification_confidence": "high",
+        "reviewed_at": "2026-12-16T05:41:10+00:00"
       }
     },
     "6677": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=Coldplay+Don%5C%27t+Panic+Garden+State",
-        "video_id": "yWeuUwpEQfs",
-        "url": "https://www.youtube.com/watch?v=yWeuUwpEQfs",
-        "embed_src": "https://www.youtube.com/embed/yWeuUwpEQfs",
+        "video_id": "JpCuFRC750E",
+        "url": "https://www.youtube.com/watch?v=JpCuFRC750E",
+        "embed_src": "https://www.youtube.com/embed/JpCuFRC750E",
         "type": "video",
         "source": "manual_web_search_user_approved",
-        "review_note": "Coldplay official video for Don’t Panic",
-        "content_type": "artist_music_video",
-        "upload_type": "official_unspecified",
-        "production_footage": null,
-        "classification_confidence": "medium"
+        "review_note": "Unofficial upload indexed as the Garden State opening with Coldplay’s “Don’t Panic.” The amount of audible music remains unverified.",
+        "content_type": "film_scene",
+        "upload_type": "unofficial",
+        "production_footage": true,
+        "classification_confidence": "medium",
+        "reviewed_at": "2026-12-16T05:41:10+00:00"
       },
       "spotify": {
         "id": "2QhURnm7mQDxBb5jWkbDug",
@@ -1903,16 +1913,17 @@
     "6678": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=The+Who+Won%5C%27t+Get+Fooled+Again+CSI%3A+Miami",
-        "video_id": "0fYRLEeNVKo",
-        "url": "https://www.youtube.com/watch?v=0fYRLEeNVKo",
-        "embed_src": "https://www.youtube.com/embed/0fYRLEeNVKo",
+        "video_id": "yOuS3TP_tls",
+        "url": "https://www.youtube.com/watch?v=yOuS3TP_tls",
+        "embed_src": "https://www.youtube.com/embed/yOuS3TP_tls",
         "type": "video",
         "source": "manual_web_search_user_approved",
-        "review_note": "CSI: Miami main title theme with Won’t Get Fooled Again",
+        "review_note": "Unofficial upload indexed as the season 1 opening with The Who. Replaces the Mask cover.",
         "content_type": "tv_opening_credits",
-        "upload_type": "unknown",
+        "upload_type": "unofficial",
         "production_footage": true,
-        "classification_confidence": "medium"
+        "classification_confidence": "high",
+        "reviewed_at": "2026-12-16T05:47:27+00:00"
       }
     },
     "6679": {
@@ -1963,16 +1974,17 @@
     "6681": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=Randy+Newman+I+Love+L.A.+The+Naked+Gun",
-        "video_id": "KcADqxnQA_4",
-        "url": "https://www.youtube.com/watch?v=KcADqxnQA_4",
-        "embed_src": "https://www.youtube.com/embed/KcADqxnQA_4",
+        "video_id": "ysdiHTa_nTo",
+        "url": "https://www.youtube.com/watch?v=ysdiHTa_nTo",
+        "embed_src": "https://www.youtube.com/embed/ysdiHTa_nTo",
         "type": "video",
         "source": "manual_web_search_user_approved",
-        "review_note": "Randy Newman official video for I Love L.A.",
-        "content_type": "artist_music_video",
-        "upload_type": "official_unspecified",
-        "production_footage": null,
-        "classification_confidence": "medium"
+        "review_note": "Unofficial upload of the baseball montage set to Randy Newman’s “I Love L.A.”",
+        "content_type": "film_montage",
+        "upload_type": "unofficial",
+        "production_footage": true,
+        "classification_confidence": "high",
+        "reviewed_at": "2026-12-16T05:47:27+00:00"
       },
       "spotify": {
         "id": "1pJHnQCWY4hn8ZWuNJ75jt",
@@ -2028,16 +2040,17 @@
     "6684": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=K.+T.+Tunstall+Suddenly+I+See+The+Devil+Wears+Prada",
-        "video_id": "Wh2AEwOtFHA",
-        "url": "https://www.youtube.com/watch?v=Wh2AEwOtFHA",
-        "embed_src": "https://www.youtube.com/embed/Wh2AEwOtFHA",
+        "video_id": "bG_xdkGrwSA",
+        "url": "https://www.youtube.com/watch?v=bG_xdkGrwSA",
+        "embed_src": "https://www.youtube.com/embed/bG_xdkGrwSA",
         "type": "video",
         "source": "manual_web_search_user_approved",
-        "review_note": "KT Tunstall official video for Suddenly I See",
-        "content_type": "artist_music_video",
-        "upload_type": "official_unspecified",
-        "production_footage": null,
-        "classification_confidence": "medium"
+        "review_note": "Unofficial upload of the opening montage, where KT Tunstall’s “Suddenly I See” accompanies Andy and the Runway editors getting ready.",
+        "content_type": "film_opening_credits",
+        "upload_type": "unofficial",
+        "production_footage": true,
+        "classification_confidence": "medium",
+        "reviewed_at": "2026-12-16T05:47:27+00:00"
       }
     },
     "6685": {
@@ -2058,10 +2071,17 @@
     "6686": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=The+Banana+Splits+The+Tra+La+La+Song+%2F+Banana+Splits+Theme+The+Banana+Splits+Adventure+Hour",
-        "content_type": "search_fallback",
-        "upload_type": "not_applicable",
-        "production_footage": null,
-        "classification_confidence": "high"
+        "content_type": "tv_opening_credits",
+        "upload_type": "unofficial",
+        "production_footage": true,
+        "classification_confidence": "high",
+        "video_id": "juJpyUkHPCA",
+        "url": "https://www.youtube.com/watch?v=juJpyUkHPCA",
+        "embed_src": "https://www.youtube.com/embed/juJpyUkHPCA",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Unofficial upload indexed as the original 1968 Hanna-Barbera opening with “The Tra La La Song.”",
+        "reviewed_at": "2026-12-16T05:47:27+00:00"
       }
     },
     "6687": {
@@ -2107,16 +2127,17 @@
     "6689": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=David+Bowie+Space+Oddity+The+Secret+Life+of+Walter+Mitty",
-        "video_id": "iYYRH4apXDo",
-        "url": "https://www.youtube.com/watch?v=iYYRH4apXDo",
-        "embed_src": "https://www.youtube.com/embed/iYYRH4apXDo",
+        "video_id": "HEwtPwkeXjw",
+        "url": "https://www.youtube.com/watch?v=HEwtPwkeXjw",
+        "embed_src": "https://www.youtube.com/embed/HEwtPwkeXjw",
         "type": "video",
         "source": "manual_web_search_user_approved",
-        "review_note": "David Bowie official video for Space Oddity",
-        "content_type": "artist_music_video",
-        "upload_type": "official_unspecified",
-        "production_footage": null,
-        "classification_confidence": "medium"
+        "review_note": "User-approved unofficial helicopter scene from The Secret Life of Walter Mitty, with Kristen Wiig’s vocal leading into David Bowie’s recording.",
+        "content_type": "film_scene",
+        "upload_type": "unofficial",
+        "production_footage": true,
+        "classification_confidence": "high",
+        "reviewed_at": "2026-12-16T05:59:12+00:00"
       }
     },
     "6690": {
@@ -2137,19 +2158,33 @@
     "6691": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=Ben+Gibbard+Frightening+Fishes+Shrinking",
-        "content_type": "search_fallback",
-        "upload_type": "not_applicable",
-        "production_footage": null,
-        "classification_confidence": "high"
+        "content_type": "tv_opening_credits",
+        "upload_type": "unofficial",
+        "production_footage": true,
+        "classification_confidence": "high",
+        "video_id": "PLtokejktoY",
+        "url": "https://www.youtube.com/watch?v=PLtokejktoY",
+        "embed_src": "https://www.youtube.com/embed/PLtokejktoY",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Unofficial upload of the season 1 opening titles. The theme is credited to Benjamin Gibbard and Tom Howe.",
+        "reviewed_at": "2026-12-16T05:54:58+00:00"
       }
     },
     "6692": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=Dionne+Warwick+Theme+From+Valley+Of+The+Dolls+Valley+of+the+Dolls",
-        "content_type": "search_fallback",
-        "upload_type": "not_applicable",
-        "production_footage": null,
-        "classification_confidence": "high"
+        "content_type": "artist_audio",
+        "upload_type": "official_record_label",
+        "production_footage": false,
+        "classification_confidence": "high",
+        "video_id": "pzy6DoJ1Waw",
+        "url": "https://www.youtube.com/watch?v=pzy6DoJ1Waw",
+        "embed_src": "https://www.youtube.com/embed/pzy6DoJ1Waw",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Official Rhino audio of Dionne Warwick’s Scepter recording. Warwick also sang the theme in the film, with a separate recording.",
+        "reviewed_at": "2026-12-16T05:54:58+00:00"
       },
       "spotify": {
         "id": "021O8Fvrww2EJB8220tgXo",
@@ -2175,31 +2210,33 @@
     "6694": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=The+Vogues+Five+O%27Clock+World+The+Drew+Carey+Show",
-        "video_id": "vovq5vV5gMw",
-        "url": "https://www.youtube.com/watch?v=vovq5vV5gMw",
-        "embed_src": "https://www.youtube.com/embed/vovq5vV5gMw",
+        "video_id": "SnaFGmYdoyM",
+        "url": "https://www.youtube.com/watch?v=SnaFGmYdoyM",
+        "embed_src": "https://www.youtube.com/embed/SnaFGmYdoyM",
         "type": "video",
         "source": "manual_web_search_user_approved",
-        "review_note": "The Drew Carey Show opening with Five O’Clock World",
+        "review_note": "Unofficial upload indexed as the original season 2 opening with the Vogues. Replaces an upload with the credits removed.",
         "content_type": "tv_opening_credits",
-        "upload_type": "unknown",
+        "upload_type": "unofficial",
         "production_footage": true,
-        "classification_confidence": "medium"
+        "classification_confidence": "medium",
+        "reviewed_at": "2026-12-16T05:54:58+00:00"
       }
     },
     "6695": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=The+Blues+Brothers+She+Caught+The+Katy+The+Blues+Brothers",
-        "video_id": "rkaaUCJLBHM",
-        "url": "https://www.youtube.com/watch?v=rkaaUCJLBHM",
-        "embed_src": "https://www.youtube.com/embed/rkaaUCJLBHM",
+        "video_id": "6YLSnqBPjt4",
+        "url": "https://www.youtube.com/watch?v=6YLSnqBPjt4",
+        "embed_src": "https://www.youtube.com/embed/6YLSnqBPjt4",
         "type": "video",
         "source": "manual_web_search_user_approved",
-        "review_note": "She Caught the Katy movie scene from The Blues Brothers",
-        "content_type": "film_scene",
-        "upload_type": "unknown",
-        "production_footage": true,
-        "classification_confidence": "high"
+        "review_note": "Rhino Atlantic audio from the original 1980 film soundtrack. Replaces a 1996 House of Blues performance.",
+        "content_type": "soundtrack_audio",
+        "upload_type": "official_record_label",
+        "production_footage": false,
+        "classification_confidence": "high",
+        "reviewed_at": "2026-12-16T05:54:58+00:00"
       },
       "spotify": {
         "id": "0Xrk5qLPV212FdgjlttQLM",
@@ -2235,10 +2272,17 @@
     "6697": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=The+Brian+Jonestown+Massacre+Straight+Up+%26+Down+Boardwalk+Empire",
-        "content_type": "search_fallback",
-        "upload_type": "not_applicable",
-        "production_footage": null,
-        "classification_confidence": "high"
+        "content_type": "tv_opening_credits",
+        "upload_type": "unofficial",
+        "production_footage": true,
+        "classification_confidence": "high",
+        "video_id": "g3sItoPSF_U",
+        "url": "https://www.youtube.com/watch?v=g3sItoPSF_U",
+        "embed_src": "https://www.youtube.com/embed/g3sItoPSF_U",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Stash Magazine upload of the HBO broadcast titles by Imaginary Forces, set to the Brian Jonestown Massacre.",
+        "reviewed_at": "2026-12-16T05:54:58+00:00"
       },
       "spotify": {
         "id": "56SxqElq0FVTDhMMsNGI11",
@@ -2294,25 +2338,33 @@
     "6700": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=Haddaway+What+Is+Love%3F+A+Night+at+the+Roxbury",
-        "video_id": "JRVfysTXhNA",
-        "url": "https://www.youtube.com/watch?v=JRVfysTXhNA",
-        "embed_src": "https://www.youtube.com/embed/JRVfysTXhNA",
+        "video_id": "ax0Du3H9ZvY",
+        "url": "https://www.youtube.com/watch?v=ax0Du3H9ZvY",
+        "embed_src": "https://www.youtube.com/embed/ax0Du3H9ZvY",
         "type": "video",
-        "source": "user_supplied",
-        "review_note": "User-supplied YouTube link for rank 768",
-        "content_type": "unclassified",
-        "upload_type": "unknown",
-        "production_footage": null,
-        "classification_confidence": "low"
+        "source": "manual_web_search_user_approved",
+        "review_note": "Unofficial upload of the film’s opening credits with Haddaway’s “What Is Love?” Replaces a fan montage.",
+        "content_type": "film_opening_credits",
+        "upload_type": "unofficial",
+        "production_footage": true,
+        "classification_confidence": "high",
+        "reviewed_at": "2026-12-16T06:07:27+00:00"
       }
     },
     "6701": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=Elvis+Presley+%28I+Can%5C%27t+Help%29+Falling+in+Love+with+You+Blue+Hawaii",
-        "content_type": "search_fallback",
-        "upload_type": "not_applicable",
-        "production_footage": null,
-        "classification_confidence": "high"
+        "content_type": "soundtrack_audio",
+        "upload_type": "official_record_label",
+        "production_footage": false,
+        "classification_confidence": "high",
+        "video_id": "x3X8eBGYY6U",
+        "url": "https://www.youtube.com/watch?v=x3X8eBGYY6U",
+        "embed_src": "https://www.youtube.com/embed/x3X8eBGYY6U",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Official RCA/Legacy audio of Elvis Presley’s original Blue Hawaii soundtrack album recording.",
+        "reviewed_at": "2026-12-16T06:07:27+00:00"
       }
     },
     "6702": {
@@ -2358,16 +2410,17 @@
     "6704": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=Irving+Szathmary+Theme+for+Get+Smart%21+Get+Smart",
-        "video_id": "KQMmqGU7OFw",
-        "url": "https://www.youtube.com/watch?v=KQMmqGU7OFw",
-        "embed_src": "https://www.youtube.com/embed/KQMmqGU7OFw",
+        "video_id": "AJ6gdRfBW6c",
+        "url": "https://www.youtube.com/watch?v=AJ6gdRfBW6c",
+        "embed_src": "https://www.youtube.com/embed/AJ6gdRfBW6c",
         "type": "video",
         "source": "manual_web_search_user_approved",
-        "review_note": "Get Smart opening and closing credits with the theme",
+        "review_note": "Unofficial upload of the season 1 opening and closing credits with Irving Szathmary’s theme. Replaces a multi-season compilation.",
         "content_type": "tv_opening_and_closing_credits",
-        "upload_type": "unknown",
+        "upload_type": "unofficial",
         "production_footage": true,
-        "classification_confidence": "high"
+        "classification_confidence": "high",
+        "reviewed_at": "2026-12-16T06:07:27+00:00"
       }
     },
     "6705": {
@@ -2393,16 +2446,17 @@
     "6706": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=Paul+Simon+Father+And+Daughter+The+Wild+Thornberrys+Movie",
-        "video_id": "SpDx6Uky0kc",
-        "url": "https://www.youtube.com/watch?v=SpDx6Uky0kc",
-        "embed_src": "https://www.youtube.com/embed/SpDx6Uky0kc",
+        "video_id": "COQPSoRFdwg",
+        "url": "https://www.youtube.com/watch?v=COQPSoRFdwg",
+        "embed_src": "https://www.youtube.com/embed/COQPSoRFdwg",
         "type": "video",
         "source": "manual_web_search_user_approved",
-        "review_note": "Paul Simon official live performance of Father and Daughter",
-        "content_type": "live_performance",
+        "review_note": "Paul Simon’s official music video intercuts his performance with footage from The Wild Thornberrys Movie. Replaces a 2025 concert performance.",
+        "content_type": "soundtrack_music_video",
         "upload_type": "official_artist",
-        "production_footage": false,
-        "classification_confidence": "high"
+        "production_footage": true,
+        "classification_confidence": "high",
+        "reviewed_at": "2026-12-16T06:07:27+00:00"
       },
       "spotify": {
         "id": "4aU1zq0W9Ftg1UAQSj4aHN",
@@ -2418,28 +2472,49 @@
     "6707": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=Flatt+%26+Scruggs+Foggy+Mountain+Breakdown+Bonnie+and+Clyde",
-        "content_type": "search_fallback",
-        "upload_type": "not_applicable",
-        "production_footage": null,
-        "classification_confidence": "high"
+        "content_type": "artist_audio",
+        "upload_type": "official_record_label",
+        "production_footage": false,
+        "classification_confidence": "high",
+        "video_id": "n9Sq_3FHugI",
+        "url": "https://www.youtube.com/watch?v=n9Sq_3FHugI",
+        "embed_src": "https://www.youtube.com/embed/n9Sq_3FHugI",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Official Universal Music Group audio of the 1949 Mercury recording by Flatt, Scruggs and the Foggy Mountain Boys used in the film’s chases.",
+        "reviewed_at": "2026-12-16T06:07:27+00:00"
       }
     },
     "6708": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=Shirley+Bassey+Diamonds+Are+Forever+Diamonds+Are+Forever",
-        "content_type": "search_fallback",
-        "upload_type": "not_applicable",
-        "production_footage": null,
-        "classification_confidence": "high"
+        "content_type": "film_opening_credits",
+        "upload_type": "unofficial",
+        "production_footage": true,
+        "classification_confidence": "high",
+        "video_id": "8IAkETDnLSo",
+        "url": "https://www.youtube.com/watch?v=8IAkETDnLSo",
+        "embed_src": "https://www.youtube.com/embed/8IAkETDnLSo",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Unofficial upload of Maurice Binder’s original Bond opening titles with Shirley Bassey’s vocal.",
+        "reviewed_at": "2026-12-16T06:20:40+00:00"
       }
     },
     "6709": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=Bear+McCreary+All+Along+The+Watchtower+Battlestar+Galactica",
-        "content_type": "search_fallback",
-        "upload_type": "not_applicable",
-        "production_footage": null,
-        "classification_confidence": "high"
+        "content_type": "tv_scene",
+        "upload_type": "unofficial",
+        "production_footage": true,
+        "classification_confidence": "high",
+        "video_id": "uVd9EMdVj9Y",
+        "url": "https://www.youtube.com/watch?v=uVd9EMdVj9Y",
+        "embed_src": "https://www.youtube.com/embed/uVd9EMdVj9Y",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Unofficial upload of the “Crossroads, Part II” ending with Bear McCreary’s arrangement and Brendan McCreary on vocals. Major season 3 spoilers.",
+        "reviewed_at": "2026-12-16T06:20:40+00:00"
       },
       "spotify": {
         "id": "6u4j7iBlbnPv0QEmlpf3W8",
@@ -2450,10 +2525,17 @@
     "6710": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=Mike+Post+%26+Pete+Carpenter+The+A-Team+Theme+A-Team",
-        "content_type": "search_fallback",
-        "upload_type": "not_applicable",
-        "production_footage": null,
-        "classification_confidence": "high"
+        "content_type": "tv_opening_credits",
+        "upload_type": "official_broadcaster",
+        "production_footage": true,
+        "classification_confidence": "high",
+        "video_id": "UAO2JBjRRBk",
+        "url": "https://www.youtube.com/watch?v=UAO2JBjRRBk",
+        "embed_src": "https://www.youtube.com/embed/UAO2JBjRRBk",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Original opening credits from the verified A-Team series channel, with the narration and the Post and Carpenter theme.",
+        "reviewed_at": "2026-12-16T06:20:40+00:00"
       }
     },
     "6711": {
@@ -2504,40 +2586,49 @@
     "6713": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=Van+Morrison+Bright+Side+Of+The+Road+Michael+%281996%29",
-        "content_type": "search_fallback",
-        "upload_type": "not_applicable",
-        "production_footage": null,
-        "classification_confidence": "high"
+        "content_type": "film_scene",
+        "upload_type": "unofficial",
+        "production_footage": true,
+        "classification_confidence": "medium",
+        "video_id": "gyhXtygbNvE",
+        "url": "https://www.youtube.com/watch?v=gyhXtygbNvE",
+        "embed_src": "https://www.youtube.com/embed/gyhXtygbNvE",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Unofficial upload indexed as the closing dance scene with Van Morrison’s “Bright Side of the Road.”",
+        "reviewed_at": "2026-12-16T06:20:40+00:00"
       }
     },
     "6714": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=Yoko+Takahashi+A+Cruel+Angel%5C%27s+Thesis+Neon+Genesis+Evangelion",
-        "video_id": "Bk7aFeWWmhU",
-        "url": "https://www.youtube.com/watch?v=Bk7aFeWWmhU",
-        "embed_src": "https://www.youtube.com/embed/Bk7aFeWWmhU",
+        "video_id": "nU21rCWkuJw",
+        "url": "https://www.youtube.com/watch?v=nU21rCWkuJw",
+        "embed_src": "https://www.youtube.com/embed/nU21rCWkuJw",
         "type": "video",
         "source": "manual_web_search_user_approved",
-        "review_note": "Neon Genesis Evangelion opening sequence with A Cruel Angel’s Thesis",
-        "content_type": "tv_scene",
-        "upload_type": "unknown",
+        "review_note": "Unofficial Blu-ray upload of the original anime opening with Yoko Takahashi’s recording. Replaces the Fonzi M cover. The upload carries a flashing-image warning.",
+        "content_type": "tv_opening_credits",
+        "upload_type": "unofficial",
         "production_footage": true,
-        "classification_confidence": "high"
+        "classification_confidence": "high",
+        "reviewed_at": "2026-12-16T06:20:40+00:00"
       }
     },
     "6715": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=The+English+Beat+Mirror+in+the+Bathroom+Grosse+Pointe+Blank",
-        "video_id": "O3PwyGIZxX8",
-        "url": "https://www.youtube.com/watch?v=O3PwyGIZxX8",
-        "embed_src": "https://www.youtube.com/embed/O3PwyGIZxX8",
+        "video_id": "H0ScNLt2zNc",
+        "url": "https://www.youtube.com/watch?v=H0ScNLt2zNc",
+        "embed_src": "https://www.youtube.com/embed/H0ScNLt2zNc",
         "type": "video",
         "source": "manual_web_search_user_approved",
-        "review_note": "The English Beat official video for Mirror in the Bathroom",
-        "content_type": "artist_music_video",
-        "upload_type": "official_unspecified",
-        "production_footage": null,
-        "classification_confidence": "medium"
+        "review_note": "Unofficial upload of the hallway fight, where the film uses the English Beat’s “Mirror in the Bathroom.”",
+        "content_type": "film_scene",
+        "upload_type": "unofficial",
+        "production_footage": true,
+        "classification_confidence": "high",
+        "reviewed_at": "2026-12-16T06:20:40+00:00"
       },
       "spotify": {
         "id": "3XggELqP0NoiOxhMDhSWBp",
@@ -2563,16 +2654,17 @@
     "6717": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=Elton+John+Friends+Friends+%281971+film%29",
-        "video_id": "sOkFdue_XLU",
-        "url": "https://www.youtube.com/watch?v=sOkFdue_XLU",
-        "embed_src": "https://www.youtube.com/embed/sOkFdue_XLU",
+        "video_id": "E8pPmCbZViU",
+        "url": "https://www.youtube.com/watch?v=E8pPmCbZViU",
+        "embed_src": "https://www.youtube.com/embed/E8pPmCbZViU",
         "type": "video",
         "source": "manual_web_search_user_approved",
-        "review_note": "Elton John Friends movie version",
-        "content_type": "unclassified",
-        "upload_type": "unknown",
-        "production_footage": null,
-        "classification_confidence": "low"
+        "review_note": "Official Universal Music Group audio of Elton John’s soundtrack recording. Replaces the unofficial upload labeled as the movie version.",
+        "content_type": "soundtrack_audio",
+        "upload_type": "official_record_label",
+        "production_footage": false,
+        "classification_confidence": "high",
+        "reviewed_at": "2026-12-16T06:20:40+00:00"
       },
       "spotify": {
         "id": "0v76A4FVc6OYkhwJXA3xVc",
