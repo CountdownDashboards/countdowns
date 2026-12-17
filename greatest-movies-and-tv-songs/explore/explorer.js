@@ -4,14 +4,14 @@ const $ = id => document.getElementById(id);
 const compare = new Intl.Collator('en', { numeric: true, sensitivity: 'base' }).compare;
 const defaultDimension = 'artist';
 const state = { view: 'explore', dimension: defaultDimension, filters: {}, query: '', sort: 'rank', limit: 8 };
-const playback = { queue: [], index: -1, player: null, ready: false, playing: false, failed: false };
+const playback = { queue: [], index: -1, autoAdvance: false, player: null, ready: false, playing: false, failed: false };
 let catalog = [];
 let results = [];
 let loaded = false;
 const scroll = { explore: 0, results: 0, watch: 0 };
 let browseView = 'explore';
 let browseTrigger;
-const desktop = matchMedia('(min-width: 760px)');
+const desktop = matchMedia('(min-width: 1000px) and (min-height: 600px) and (orientation: landscape)');
 
 function element(tag, label, className) {
   const node = document.createElement(tag);
@@ -29,7 +29,10 @@ function action(label, handler) {
 
 function currentSong() { return playback.queue[playback.index]; }
 
+const shortLandscape = matchMedia('(orientation: landscape) and (max-height: 480px)');
+
 function scroller(view = state.view) {
+  if (shortLandscape.matches) return document.scrollingElement;
   if (view !== 'watch') return $('panels');
   return desktop.matches ? $('watch') : document.querySelector('.workspace');
 }
@@ -240,6 +243,10 @@ function preparePlayer() {
         onStateChange(event) {
           if (event.target !== playback.player) return;
           playback.playing = event.data === YT.PlayerState.PLAYING;
+          if (event.data === YT.PlayerState.ENDED && playback.autoAdvance && playback.index + 1 < playback.queue.length) {
+            showSong(playback.index + 1);
+            return;
+          }
           if (playback.playing) status('');
           updateTransport();
         },
@@ -330,7 +337,7 @@ function focusBrowse() {
 function closePlayer() {
   const wasExpanded = state.view === 'watch';
   const player = playback.player;
-  Object.assign(playback, { queue: [], index: -1, player: null, ready: false, playing: false, failed: false });
+  Object.assign(playback, { queue: [], index: -1, autoAdvance: false, player: null, ready: false, playing: false, failed: false });
   player?.destroy();
   $('player-box').replaceChildren(Object.assign(element('div'), { id: 'youtube' }));
   $('player-box').hidden = true;
@@ -343,6 +350,7 @@ function closePlayer() {
 function startSequence(song, trigger) {
   browseTrigger = trigger;
   scroll.watch = 0;
+  playback.autoAdvance = !song;
   playback.queue = results.filter(result => result.video);
   showSong(song ? playback.queue.indexOf(song) : 0, true);
 }

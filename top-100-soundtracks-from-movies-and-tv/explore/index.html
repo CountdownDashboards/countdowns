@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Explore the Top 100 Soundtracks</title>
+<link rel="stylesheet" href="explorer.css">
+</head>
+<body>
+<header>
+<a href="../">Countdown dashboard</a>
+<h1>Explore the Top 100 Soundtracks</h1>
+</header>
+<main>
+<section class="filters" aria-label="Filters">
+<label>Search <input id="query" type="search" placeholder="Soundtrack, song, or artist"></label>
+<label>Artist <select id="artist"><option value="">All artists</option></select></label>
+<label>Screen year <select id="year"><option value="">All years</option></select></label>
+</section>
+<div class="actions"><span id="status" role="status">Loading soundtracks…</span><button id="clear" type="button">Clear filters</button></div>
+<label class="soundtrack-picker">Soundtrack <select id="soundtrack" disabled></select></label>
+<div class="layout">
+<section id="player" aria-label="Media player" hidden>
+<div class="player-header"><strong id="playing"></strong><button id="close" type="button">Close player</button></div>
+</section>
+<section class="results-panel" aria-label="Soundtrack results">
+<div class="modes" role="group" aria-label="Results view">
+<button id="played" type="button" aria-pressed="true">Played</button>
+<button id="all" type="button" aria-pressed="false">All</button>
+</div>
+<div id="results"></div>
+</section>
+</div>
+</main>
+<script type="module" src="explorer.js"></script>
+</body>
+</html>

@@ -92,17 +92,30 @@ body[data-view="explore"] .navigation { justify-content: flex-end; }
 .results-tools button, .results-tools select, #open-player { font-size: .8rem; }
 .results-tools .primary { flex: 1; }
 .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
-@media (max-width: 759px) {
+@media not all and (min-width: 1000px) and (min-height: 600px) and (orientation: landscape) {
   body[data-view="watch"] :is(.masthead, .context, #panels) { display: none; }
   body[data-view="watch"] .workspace { overflow: auto; }
   .watch[data-expanded="false"] { position: relative; flex: none; border-top: 1px solid var(--line); padding-block: .15rem; }
   .watch[data-expanded="false"] .player-box { position: absolute; inset-block-start: 0; inset-inline-start: 0; visibility: hidden; }
 }
-@media (min-width: 760px) {
+@media (min-width: 1000px) and (min-height: 600px) and (orientation: landscape) {
   .masthead { grid-template-columns: 1fr minmax(220px, .55fr); align-items: center; padding-block: 1rem; }
   .workspace { flex-direction: row; overflow: hidden; }
   #panels { flex: 1 1 auto; overflow: auto; }
-  .dimensions { grid-template-columns: repeat(4, 1fr); }
+  #explore, #results { max-width: 48rem; margin-inline: auto; }
+  body:not(.has-video) .navigation { width: min(100%, 48rem); align-self: center; }
   .watch[data-expanded="true"], body.has-video .watch[data-expanded="false"] { position: static; flex: 0 0 40%; overflow: auto; border: 0; border-left: 1px solid var(--line); }
   .watch[data-expanded="false"] .player-box { width: 100%; height: auto; }
+}
+
+@media (orientation: landscape) and (max-height: 480px) {
+  body { height: auto; min-height: 100dvh; }
+  .workspace, body[data-view="watch"] .workspace, #panels { overflow: visible; }
+  .dimensions, .results-tools { position: static; }
+  #explore, #results, .watch { width: 100%; max-width: 48rem; margin-inline: auto; }
+  .watch[data-expanded="true"] .player-box { max-width: 34rem; }
+}
+
+@media (min-width: 1000px) and (min-height: 600px) and (orientation: landscape) and (hover: hover) and (pointer: fine) {
+  .watch[data-expanded="true"], body.has-video .watch[data-expanded="false"] { flex-basis: 50%; }
 }

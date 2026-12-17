@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T06:20:40+00:00",
+  "updated_at": "2026-12-17T04:56:38+00:00",
   "tracks": {
     "6582": {
       "youtube": {
@@ -2675,19 +2675,33 @@
     "6718": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=Yann+Tiersen+Comptine+D%5C%27un+Autre+t+%2C+L%5C%27apr+s-Midi+Am%3Flie",
-        "content_type": "search_fallback",
-        "upload_type": "not_applicable",
-        "production_footage": null,
-        "classification_confidence": "high"
+        "content_type": "film_scene",
+        "upload_type": "unofficial",
+        "production_footage": true,
+        "classification_confidence": "medium",
+        "video_id": "Vg2bdm8V41E",
+        "url": "https://www.youtube.com/watch?v=Vg2bdm8V41E",
+        "embed_src": "https://www.youtube.com/embed/Vg2bdm8V41E",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Unofficial Amélie scene indexed with Yann Tiersen’s original piano cue.",
+        "reviewed_at": "2026-12-17T04:34:08+00:00"
       }
     },
     "6719": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=The+Monkees+For+Pete%5C%27s+Sake+The+Monkees",
-        "content_type": "search_fallback",
-        "upload_type": "not_applicable",
-        "production_footage": null,
-        "classification_confidence": "high"
+        "content_type": "artist_audio",
+        "upload_type": "official_record_label",
+        "production_footage": false,
+        "classification_confidence": "high",
+        "video_id": "oO6BdYZlag8",
+        "url": "https://www.youtube.com/watch?v=oO6BdYZlag8",
+        "embed_src": "https://www.youtube.com/embed/oO6BdYZlag8",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Official Rhino audio of the Monkees recording used for the season 2 closing credits.",
+        "reviewed_at": "2026-12-17T04:34:08+00:00"
       },
       "spotify": {
         "id": "0ZdujSM8PcEsHiRTsDE4vU",
@@ -2703,31 +2717,33 @@
     "6880": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=Joe+Hisaishi+Merry-Go-Round+of+Life+Howl%27s+Moving+Castle",
-        "video_id": "2pQKqQ9sG50",
-        "url": "https://www.youtube.com/watch?v=2pQKqQ9sG50",
-        "embed_src": "https://www.youtube.com/embed/2pQKqQ9sG50",
+        "video_id": "1WJxOivfZxI",
+        "url": "https://www.youtube.com/watch?v=1WJxOivfZxI",
+        "embed_src": "https://www.youtube.com/embed/1WJxOivfZxI",
         "type": "video",
         "source": "manual_web_search_user_approved",
-        "review_note": "Joe Hisaishi video for Merry-Go-Round of Life from Howl’s Moving Castle",
-        "content_type": "artist_music_video",
-        "upload_type": "unknown",
-        "production_footage": null,
-        "classification_confidence": "medium"
+        "review_note": "Original 2004 Studio Ghibli soundtrack opening cue. Replaces Joe Hisaishi’s later Deutsche Grammophon recording.",
+        "content_type": "soundtrack_audio",
+        "upload_type": "official_record_label",
+        "production_footage": false,
+        "classification_confidence": "high",
+        "reviewed_at": "2026-12-17T04:34:08+00:00"
       }
     },
     "6881": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=Nancy+Sinatra+These+Boots+Are+Made+For+Walkin%5C%27+Full+Metal+Jacket",
-        "video_id": "9Qp_SrTgBBs",
-        "url": "https://www.youtube.com/watch?v=9Qp_SrTgBBs",
-        "embed_src": "https://www.youtube.com/embed/9Qp_SrTgBBs",
+        "video_id": "_qDEtFzOvmM",
+        "url": "https://www.youtube.com/watch?v=_qDEtFzOvmM",
+        "embed_src": "https://www.youtube.com/embed/_qDEtFzOvmM",
         "type": "video",
         "source": "manual_web_search_user_approved",
-        "review_note": "Nancy Sinatra official video for These Boots Are Made for Walkin’",
-        "content_type": "artist_music_video",
-        "upload_type": "official_unspecified",
-        "production_footage": null,
-        "classification_confidence": "medium"
+        "review_note": "Stanley Kubrick channel upload of the first moments in Vietnam, set to Nancy Sinatra’s recording.",
+        "content_type": "film_scene",
+        "upload_type": "official_studio_distributor",
+        "production_footage": true,
+        "classification_confidence": "high",
+        "reviewed_at": "2026-12-17T04:34:08+00:00"
       },
       "spotify": {
         "id": "2PneNdtypG6XcgmWmGd9FI",
@@ -2738,10 +2754,17 @@
     "6882": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=Colin+Hay+I+Just+Don%5C%27t+Think+I%5C%27ll+Ever+Get+Over+You+Garden+State",
-        "content_type": "search_fallback",
-        "upload_type": "not_applicable",
-        "production_footage": null,
-        "classification_confidence": "high"
+        "content_type": "artist_audio",
+        "upload_type": "official_record_label",
+        "production_footage": false,
+        "classification_confidence": "high",
+        "video_id": "35bGu4nj-GM",
+        "url": "https://www.youtube.com/watch?v=35bGu4nj-GM",
+        "embed_src": "https://www.youtube.com/embed/35bGu4nj-GM",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Official Compass Records audio of Colin Hay’s radio edit, as listed on the Garden State soundtrack.",
+        "reviewed_at": "2026-12-17T04:34:08+00:00"
       }
     },
     "6883": {
@@ -2797,10 +2820,17 @@
     "6885": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=Elvis+Costello+She+Notting+Hill",
-        "content_type": "search_fallback",
-        "upload_type": "not_applicable",
-        "production_footage": null,
-        "classification_confidence": "high"
+        "content_type": "film_scene",
+        "upload_type": "licensed_clip_channel",
+        "production_footage": true,
+        "classification_confidence": "medium",
+        "video_id": "4-tdBRKA_Ko",
+        "url": "https://www.youtube.com/watch?v=4-tdBRKA_Ko",
+        "embed_src": "https://www.youtube.com/embed/4-tdBRKA_Ko",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Firsts and Lasts upload of the press conference and closing montage. The film uses Costello’s recording in the montage.",
+        "reviewed_at": "2026-12-17T04:34:08+00:00"
       },
       "spotify": {
         "id": "31Tp5iKrVUayn65qhg06nE",
@@ -2816,16 +2846,17 @@
     "6886": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=Tom+Petty+Free+Fallin%5C%27+Jerry+Maguire",
-        "video_id": "1lWJXDG2i0A",
-        "url": "https://www.youtube.com/watch?v=1lWJXDG2i0A",
-        "embed_src": "https://www.youtube.com/embed/1lWJXDG2i0A",
+        "video_id": "cwMgPNShi_s",
+        "url": "https://www.youtube.com/watch?v=cwMgPNShi_s",
+        "embed_src": "https://www.youtube.com/embed/cwMgPNShi_s",
         "type": "video",
         "source": "manual_web_search_user_approved",
-        "review_note": "Tom Petty and the Heartbreakers official video for Free Fallin’",
-        "content_type": "artist_music_video",
-        "upload_type": "official_unspecified",
-        "production_footage": null,
-        "classification_confidence": "medium"
+        "review_note": "The Film Scene upload of Jerry singing along to Tom Petty’s recording on the car radio. The scene begins before the song.",
+        "content_type": "film_scene",
+        "upload_type": "licensed_clip_channel",
+        "production_footage": true,
+        "classification_confidence": "high",
+        "reviewed_at": "2026-12-17T04:34:08+00:00"
       },
       "spotify": {
         "id": "5tVA6TkbaAH9QMITTQRrNv",
@@ -2866,16 +2897,17 @@
     "6888": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=Jack+Johnson+Upside+Down+Curious+George",
-        "video_id": "4yYFj8N8-nk",
-        "url": "https://www.youtube.com/watch?v=4yYFj8N8-nk",
-        "embed_src": "https://www.youtube.com/embed/4yYFj8N8-nk",
+        "video_id": "ue4YfCGaBoI",
+        "url": "https://www.youtube.com/watch?v=ue4YfCGaBoI",
+        "embed_src": "https://www.youtube.com/embed/ue4YfCGaBoI",
         "type": "video",
         "source": "manual_web_search_user_approved",
-        "review_note": "Curious George production clip featuring Upside Down",
+        "review_note": "Unofficial upload of the animated jungle opening with Jack Johnson’s recording. Replaces a performance with school students.",
         "content_type": "film_scene",
-        "upload_type": "unknown",
+        "upload_type": "unofficial",
         "production_footage": true,
-        "classification_confidence": "high"
+        "classification_confidence": "high",
+        "reviewed_at": "2026-12-17T04:42:14+00:00"
       },
       "spotify": {
         "id": "3YOigAKOgFTQuLjF9MBmd3",
@@ -2891,16 +2923,17 @@
     "6889": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=Yvonne+Elliman+If+I+Can%5C%27t+Have+You+Saturday+Night+Fever",
-        "video_id": "hPaUrBvFZp4",
-        "url": "https://www.youtube.com/watch?v=hPaUrBvFZp4",
-        "embed_src": "https://www.youtube.com/embed/hPaUrBvFZp4",
+        "video_id": "4sL9YgCBKNg",
+        "url": "https://www.youtube.com/watch?v=4sL9YgCBKNg",
+        "embed_src": "https://www.youtube.com/embed/4sL9YgCBKNg",
         "type": "video",
-        "source": "manual_web_search_user_approved",
-        "review_note": "Saturday Night Fever movie clip for If I Can’t Have You",
+        "source": "user_supplied",
+        "review_note": "User-selected Saturday Night Fever scene with Yvonne Elliman’s “If I Can’t Have You.”",
         "content_type": "film_scene",
-        "upload_type": "unknown",
+        "upload_type": "unofficial",
         "production_footage": true,
-        "classification_confidence": "high"
+        "classification_confidence": "high",
+        "reviewed_at": "2026-12-17T04:42:14+00:00"
       }
     },
     "6890": {
@@ -2921,16 +2954,17 @@
     "6891": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=Remy+Zero+Save+Me+Smallville",
-        "video_id": "RYQtT122Ep4",
-        "url": "https://www.youtube.com/watch?v=RYQtT122Ep4",
-        "embed_src": "https://www.youtube.com/embed/RYQtT122Ep4",
+        "video_id": "clOXaPn2rSw",
+        "url": "https://www.youtube.com/watch?v=clOXaPn2rSw",
+        "embed_src": "https://www.youtube.com/embed/clOXaPn2rSw",
         "type": "video",
         "source": "manual_web_search_user_approved",
-        "review_note": "Remy Zero Save Me Smallville music video",
-        "content_type": "artist_music_video",
-        "upload_type": "unknown",
-        "production_footage": null,
-        "classification_confidence": "high"
+        "review_note": "Unofficial upload of the season 1 opening credits with Remy Zero’s “Save Me.”",
+        "content_type": "tv_opening_credits",
+        "upload_type": "unofficial",
+        "production_footage": true,
+        "classification_confidence": "high",
+        "reviewed_at": "2026-12-17T04:42:14+00:00"
       },
       "spotify": {
         "id": "4pkFvX3AkuiSGPkv8gMlks",
@@ -2946,16 +2980,17 @@
     "6892": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=Prince+%26+The+Revolution+Take+Me+With+U+Purple+Rain",
-        "video_id": "c80mYF6dR7s",
-        "url": "https://www.youtube.com/watch?v=c80mYF6dR7s",
-        "embed_src": "https://www.youtube.com/embed/c80mYF6dR7s",
+        "video_id": "HHmrJv4e6pE",
+        "url": "https://www.youtube.com/watch?v=HHmrJv4e6pE",
+        "embed_src": "https://www.youtube.com/embed/HHmrJv4e6pE",
         "type": "video",
         "source": "manual_web_search_user_approved",
-        "review_note": "Prince official 1985 live performance of Take Me with U",
-        "content_type": "live_performance",
-        "upload_type": "official_artist",
+        "review_note": "Official audio of the original Purple Rain soundtrack recording. Replaces a 1985 concert performance.",
+        "content_type": "soundtrack_audio",
+        "upload_type": "official_record_label",
         "production_footage": false,
-        "classification_confidence": "high"
+        "classification_confidence": "high",
+        "reviewed_at": "2026-12-17T04:42:14+00:00"
       }
     },
     "6893": {
@@ -2986,10 +3021,17 @@
     "6894": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=Bruce+Springsteen+The+Wrestler+The+Wrestler",
-        "content_type": "search_fallback",
-        "upload_type": "not_applicable",
-        "production_footage": null,
-        "classification_confidence": "high"
+        "content_type": "artist_audio",
+        "upload_type": "official_record_label",
+        "production_footage": false,
+        "classification_confidence": "high",
+        "video_id": "6egqJ29RnpI",
+        "url": "https://www.youtube.com/watch?v=6egqJ29RnpI",
+        "embed_src": "https://www.youtube.com/embed/6egqJ29RnpI",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Official Columbia audio of Bruce Springsteen’s recording used over the film’s closing credits.",
+        "reviewed_at": "2026-12-17T04:42:14+00:00"
       },
       "spotify": {
         "id": "6E6xVYnTszA6MerlIuiAoY",
@@ -3020,19 +3062,33 @@
     "6896": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=%5C%27Eddie+Albert+and+Eva+Gabor+Green+Acres+Theme+Green+Acres",
-        "content_type": "search_fallback",
-        "upload_type": "not_applicable",
-        "production_footage": null,
-        "classification_confidence": "high"
+        "content_type": "tv_opening_credits",
+        "upload_type": "unofficial",
+        "production_footage": true,
+        "classification_confidence": "high",
+        "video_id": "jrB4zrv2IbQ",
+        "url": "https://www.youtube.com/watch?v=jrB4zrv2IbQ",
+        "embed_src": "https://www.youtube.com/embed/jrB4zrv2IbQ",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Unofficial upload of the original Green Acres opening titles with Eddie Albert and Eva Gabor’s duet.",
+        "reviewed_at": "2026-12-17T04:42:14+00:00"
       }
     },
     "6897": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=Elton+John+Mona+Lisas+And+Mad+Hatters+Almost+Famous",
-        "content_type": "search_fallback",
-        "upload_type": "not_applicable",
-        "production_footage": null,
-        "classification_confidence": "high"
+        "content_type": "film_scene",
+        "upload_type": "unofficial",
+        "production_footage": true,
+        "classification_confidence": "medium",
+        "video_id": "VSdIOMTawjs",
+        "url": "https://www.youtube.com/watch?v=VSdIOMTawjs",
+        "embed_src": "https://www.youtube.com/embed/VSdIOMTawjs",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Unofficial upload indexed as the Almost Famous scene with Elton John’s recording during the Penny Lane sequence in New York.",
+        "reviewed_at": "2026-12-17T04:42:14+00:00"
       },
       "spotify": {
         "id": "5XY9FK0mB0BS0u8YB2ehN9",
@@ -3043,10 +3099,17 @@
     "6898": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=James+Brown+Living+In+America+Rocky+IV",
-        "content_type": "search_fallback",
-        "upload_type": "not_applicable",
-        "production_footage": null,
-        "classification_confidence": "high"
+        "content_type": "film_musical_performance",
+        "upload_type": "unofficial",
+        "production_footage": true,
+        "classification_confidence": "high",
+        "video_id": "2tEobvw8-A8",
+        "url": "https://www.youtube.com/watch?v=2tEobvw8-A8",
+        "embed_src": "https://www.youtube.com/embed/2tEobvw8-A8",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Unofficial upload of Apollo Creed’s ring entrance with James Brown performing “Living in America.”",
+        "reviewed_at": "2026-12-17T04:46:56+00:00"
       },
       "spotify": {
         "id": "0T1OrvV6bOQVL2vSQiDn6W",
@@ -3057,10 +3120,17 @@
     "6899": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=Jeff+Richmond+and+Tracy+Morgan+Werewolf+Bar+Mitzvah+30+Rock",
-        "content_type": "search_fallback",
-        "upload_type": "not_applicable",
-        "production_footage": null,
-        "classification_confidence": "high"
+        "content_type": "soundtrack_audio",
+        "upload_type": "official_record_label",
+        "production_footage": false,
+        "classification_confidence": "high",
+        "video_id": "25EYLtqiyTo",
+        "url": "https://www.youtube.com/watch?v=25EYLtqiyTo",
+        "embed_src": "https://www.youtube.com/embed/25EYLtqiyTo",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Official full 30 Rock soundtrack recording. The episode features a short excerpt.",
+        "reviewed_at": "2026-12-17T04:46:56+00:00"
       },
       "applemusic": {
         "id": "721230058",
@@ -3071,10 +3141,17 @@
     "6900": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=Rita+Moreno+America+West+Side+Story",
-        "content_type": "search_fallback",
-        "upload_type": "not_applicable",
-        "production_footage": null,
-        "classification_confidence": "high"
+        "content_type": "film_musical_performance",
+        "upload_type": "licensed_clip_channel",
+        "production_footage": true,
+        "classification_confidence": "high",
+        "video_id": "YhSKk-cvblc",
+        "url": "https://www.youtube.com/watch?v=YhSKk-cvblc",
+        "embed_src": "https://www.youtube.com/embed/YhSKk-cvblc",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Licensed Movieclips upload of the 1961 rooftop number with Rita Moreno and the Sharks.",
+        "reviewed_at": "2026-12-17T04:46:56+00:00"
       },
       "spotify": {
         "id": "4GOZClsi6K8R48BaVwF9he",
@@ -3085,19 +3162,33 @@
     "6901": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=Tim+Cappello+I+Still+Believe+The+Lost+Boys",
-        "content_type": "search_fallback",
-        "upload_type": "not_applicable",
-        "production_footage": null,
-        "classification_confidence": "high"
+        "content_type": "film_musical_performance",
+        "upload_type": "licensed_clip_channel",
+        "production_footage": true,
+        "classification_confidence": "high",
+        "video_id": "wmbt1RjPn4M",
+        "url": "https://www.youtube.com/watch?v=wmbt1RjPn4M",
+        "embed_src": "https://www.youtube.com/embed/wmbt1RjPn4M",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Licensed Movieclips upload of Tim Cappello’s boardwalk performance in The Lost Boys.",
+        "reviewed_at": "2026-12-17T04:46:56+00:00"
       }
     },
     "6902": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=Jodi+Benson+Part+Of+Your+World+The+Little+Mermaid",
-        "content_type": "search_fallback",
-        "upload_type": "not_applicable",
-        "production_footage": null,
-        "classification_confidence": "high"
+        "content_type": "film_musical_performance",
+        "upload_type": "official_studio_distributor",
+        "production_footage": true,
+        "classification_confidence": "high",
+        "video_id": "SXKlJuO07eM",
+        "url": "https://www.youtube.com/watch?v=SXKlJuO07eM",
+        "embed_src": "https://www.youtube.com/embed/SXKlJuO07eM",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Official DisneyMusicVEVO upload of Ariel’s animated grotto performance with Jodi Benson’s original vocal.",
+        "reviewed_at": "2026-12-17T04:46:56+00:00"
       },
       "spotify": {
         "id": "0Q5bezA283GBpw4nqteDko",
@@ -3113,10 +3204,17 @@
     "6903": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=Tim+Curry+I%5C%27m+Going+Home+Rocky+Horror+Picture+Show",
-        "content_type": "search_fallback",
-        "upload_type": "not_applicable",
-        "production_footage": null,
-        "classification_confidence": "high"
+        "content_type": "film_musical_performance",
+        "upload_type": "unofficial",
+        "production_footage": true,
+        "classification_confidence": "medium",
+        "video_id": "Idz5rniDB_U",
+        "url": "https://www.youtube.com/watch?v=Idz5rniDB_U",
+        "embed_src": "https://www.youtube.com/embed/Idz5rniDB_U",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Unofficial upload indexed as Tim Curry’s performance from the 1975 film. Excerpt length remains unverified.",
+        "reviewed_at": "2026-12-17T04:46:56+00:00"
       },
       "spotify": {
         "id": "0mpAxd8iOa74mPyaHaHHGh",
@@ -3127,10 +3225,17 @@
     "6904": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=Bob+Dylan+Forever+Young+Parenthood+%28TV+series%29",
-        "content_type": "search_fallback",
-        "upload_type": "not_applicable",
-        "production_footage": null,
-        "classification_confidence": "high"
+        "content_type": "tv_opening_credits",
+        "upload_type": "unofficial",
+        "production_footage": true,
+        "classification_confidence": "high",
+        "video_id": "11hBvTO4jUo",
+        "url": "https://www.youtube.com/watch?v=11hBvTO4jUo",
+        "embed_src": "https://www.youtube.com/embed/11hBvTO4jUo",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Unofficial upload of the NBC opening titles with Bob Dylan’s faster rendition of “Forever Young.”",
+        "reviewed_at": "2026-12-17T04:46:56+00:00"
       },
       "spotify": {
         "id": "4yWl0tnEanf3zmZzl9kbQn",
@@ -3141,10 +3246,17 @@
     "6905": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=Irene+Cara+Out+Here+On+My+Own+Fame",
-        "content_type": "search_fallback",
-        "upload_type": "not_applicable",
-        "production_footage": null,
-        "classification_confidence": "high"
+        "content_type": "film_musical_performance",
+        "upload_type": "unofficial",
+        "production_footage": true,
+        "classification_confidence": "medium",
+        "video_id": "i4mkRwkQRoQ",
+        "url": "https://www.youtube.com/watch?v=i4mkRwkQRoQ",
+        "embed_src": "https://www.youtube.com/embed/i4mkRwkQRoQ",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Unofficial upload identified as Irene Cara’s performance as Coco in Fame.",
+        "reviewed_at": "2026-12-17T04:46:56+00:00"
       },
       "spotify": {
         "id": "7KhhMI6XIc9hwLBSfuZ7By",
@@ -3160,10 +3272,17 @@
     "6906": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=Trisha+Yearwood+How+Do+I+Live+Con+Air",
-        "content_type": "search_fallback",
-        "upload_type": "not_applicable",
-        "production_footage": null,
-        "classification_confidence": "high"
+        "content_type": "film_scene",
+        "upload_type": "unofficial",
+        "production_footage": true,
+        "classification_confidence": "medium",
+        "video_id": "k1p4dJ599iI",
+        "url": "https://www.youtube.com/watch?v=k1p4dJ599iI",
+        "embed_src": "https://www.youtube.com/embed/k1p4dJ599iI",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Unofficial upload labeled as the Con Air ending with Trisha Yearwood’s recording. The precise edit remains unverified.",
+        "reviewed_at": "2026-12-17T04:46:56+00:00"
       },
       "spotify": {
         "id": "55UDEdpcearZqBPO2aZaGV",
@@ -3179,10 +3298,17 @@
     "6907": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=Johnny+Pearson+Heavy+Action+Monday+Night+Football",
-        "content_type": "search_fallback",
-        "upload_type": "not_applicable",
-        "production_footage": null,
-        "classification_confidence": "high"
+        "content_type": "artist_audio",
+        "upload_type": "official_record_label",
+        "production_footage": false,
+        "classification_confidence": "high",
+        "video_id": "xXi4kXPFBeI",
+        "url": "https://www.youtube.com/watch?v=xXi4kXPFBeI",
+        "embed_src": "https://www.youtube.com/embed/xXi4kXPFBeI",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Official KPM library recording of Johnny Pearson’s cue, later used on Monday Night Football.",
+        "reviewed_at": "2026-12-17T04:46:56+00:00"
       }
     },
     "6908": {
@@ -3203,19 +3329,33 @@
     "6909": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=Santa+Esmeralda+Don%5C%27t+Let+Me+Be+Misunderstood+Kill+Bill%3A+Volume+1",
-        "content_type": "search_fallback",
-        "upload_type": "not_applicable",
+        "content_type": "unclassified",
+        "upload_type": "unofficial",
         "production_footage": null,
-        "classification_confidence": "high"
+        "classification_confidence": "low",
+        "video_id": "TitGdoeoEtU",
+        "url": "https://www.youtube.com/watch?v=TitGdoeoEtU",
+        "embed_src": "https://www.youtube.com/embed/TitGdoeoEtU",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "TarantinoFM upload indexed under the track and Kill Bill: Vol. 1. The exact edit is unverified.",
+        "reviewed_at": "2026-12-17T04:50:40+00:00"
       }
     },
     "6910": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=Daryl+Hall+%26+John+Oates+You+Make+My+Dreams+500+Days+of+Summer",
-        "content_type": "search_fallback",
-        "upload_type": "not_applicable",
-        "production_footage": null,
-        "classification_confidence": "high"
+        "content_type": "film_scene",
+        "upload_type": "unofficial",
+        "production_footage": true,
+        "classification_confidence": "high",
+        "video_id": "yuCGtP0nClE",
+        "url": "https://www.youtube.com/watch?v=yuCGtP0nClE",
+        "embed_src": "https://www.youtube.com/embed/yuCGtP0nClE",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Dance sequence from (500) Days of Summer with Hall & Oates, including the Han Solo reflection.",
+        "reviewed_at": "2026-12-17T04:50:40+00:00"
       },
       "spotify": {
         "id": "4o6BgsqLIBViaGVbx5rbRk",
@@ -3226,19 +3366,33 @@
     "6911": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=Burning+Sensations+Pablo+Picasso+Repo+Man",
-        "content_type": "search_fallback",
-        "upload_type": "not_applicable",
-        "production_footage": null,
-        "classification_confidence": "high"
+        "content_type": "soundtrack_audio",
+        "upload_type": "unofficial",
+        "production_footage": false,
+        "classification_confidence": "medium",
+        "video_id": "AE2Vwefur0U",
+        "url": "https://www.youtube.com/watch?v=AE2Vwefur0U",
+        "embed_src": "https://www.youtube.com/embed/AE2Vwefur0U",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Standalone unofficial upload of Burning Sensations’ Repo Man soundtrack track.",
+        "reviewed_at": "2026-12-17T04:50:40+00:00"
       }
     },
     "6912": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=Bryan+Ferry+Slave+To+Love+9+1%2F2+Weeks",
-        "content_type": "search_fallback",
-        "upload_type": "not_applicable",
-        "production_footage": null,
-        "classification_confidence": "high"
+        "content_type": "artist_music_video",
+        "upload_type": "official_artist",
+        "production_footage": false,
+        "classification_confidence": "high",
+        "video_id": "UH1CMCtV4to",
+        "url": "https://www.youtube.com/watch?v=UH1CMCtV4to",
+        "embed_src": "https://www.youtube.com/embed/UH1CMCtV4to",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Bryan Ferry’s official Slave to Love music video.",
+        "reviewed_at": "2026-12-17T04:50:40+00:00"
       },
       "spotify": {
         "id": "1c9dnQbOzw01ID7X2IsYOE",
@@ -3254,28 +3408,49 @@
     "6913": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=Aretha+Franklin+Chain+Of+Fools+Michael+%281996%29",
-        "content_type": "search_fallback",
-        "upload_type": "not_applicable",
-        "production_footage": null,
-        "classification_confidence": "high"
+        "content_type": "film_scene",
+        "upload_type": "unofficial",
+        "production_footage": true,
+        "classification_confidence": "high",
+        "video_id": "vLTBWK-geD0",
+        "url": "https://www.youtube.com/watch?v=vLTBWK-geD0",
+        "embed_src": "https://www.youtube.com/embed/vLTBWK-geD0",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "John Travolta’s dance scene from Michael, set to Aretha Franklin’s recording.",
+        "reviewed_at": "2026-12-17T04:50:40+00:00"
       }
     },
     "6914": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=Bj%C3%B6rk+I%5C%27ve+Seen+It+All+Dancer+in+the+Dark",
-        "content_type": "search_fallback",
-        "upload_type": "not_applicable",
-        "production_footage": null,
-        "classification_confidence": "high"
+        "content_type": "film_musical_performance",
+        "upload_type": "unofficial",
+        "production_footage": true,
+        "classification_confidence": "high",
+        "video_id": "f549_Q88c6o",
+        "url": "https://www.youtube.com/watch?v=f549_Q88c6o",
+        "embed_src": "https://www.youtube.com/embed/f549_Q88c6o",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Original train sequence from Dancer in the Dark, performed by Björk and Peter Stormare.",
+        "reviewed_at": "2026-12-17T04:50:40+00:00"
       }
     },
     "6915": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=The+Smiths+There+Is+A+Light+That+Never+Goes+Out+500+Days+of+Summer",
-        "content_type": "search_fallback",
-        "upload_type": "not_applicable",
-        "production_footage": null,
-        "classification_confidence": "high"
+        "content_type": "film_scene",
+        "upload_type": "unofficial",
+        "production_footage": true,
+        "classification_confidence": "medium",
+        "video_id": "hesmk8fuQcM",
+        "url": "https://www.youtube.com/watch?v=hesmk8fuQcM",
+        "embed_src": "https://www.youtube.com/embed/hesmk8fuQcM",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Elevator scene from (500) Days of Summer with a short excerpt of The Smiths recording.",
+        "reviewed_at": "2026-12-17T04:50:40+00:00"
       },
       "spotify": {
         "id": "0WQiDwKJclirSYG9v5tayI",
@@ -3291,19 +3466,33 @@
     "6916": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=Mitch+%26+Mickey+A+Kiss+at+the+End+of+the+Rainbow+A+Mighty+Wind",
-        "content_type": "search_fallback",
-        "upload_type": "not_applicable",
-        "production_footage": null,
-        "classification_confidence": "high"
+        "content_type": "film_musical_performance",
+        "upload_type": "unofficial",
+        "production_footage": true,
+        "classification_confidence": "medium",
+        "video_id": "NhhPwI5Hkyc",
+        "url": "https://www.youtube.com/watch?v=NhhPwI5Hkyc",
+        "embed_src": "https://www.youtube.com/embed/NhhPwI5Hkyc",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Uploader describes the film concert duet with Eugene Levy and Catherine O’Hara.",
+        "reviewed_at": "2026-12-17T04:50:40+00:00"
       }
     },
     "6917": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=Pat+Benatar+Invincible+The+Legend+of+Billie+Jean",
-        "content_type": "search_fallback",
-        "upload_type": "not_applicable",
-        "production_footage": null,
-        "classification_confidence": "high"
+        "content_type": "soundtrack_music_video",
+        "upload_type": "official_artist",
+        "production_footage": true,
+        "classification_confidence": "high",
+        "video_id": "5A4xBp2rizQ",
+        "url": "https://www.youtube.com/watch?v=5A4xBp2rizQ",
+        "embed_src": "https://www.youtube.com/embed/5A4xBp2rizQ",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Official remastered Pat Benatar music video with footage from The Legend of Billie Jean.",
+        "reviewed_at": "2026-12-17T04:50:40+00:00"
       },
       "spotify": {
         "id": "2kFCYlFRuC7YqM5stlM9fH",
@@ -3319,10 +3508,17 @@
     "6918": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=Tina+Turner+We+Don%5C%27t+Need+Another+Hero+%28Thunderdome%29+Mad+Max+Beyond+Thunderdome",
-        "content_type": "search_fallback",
-        "upload_type": "not_applicable",
+        "content_type": "soundtrack_music_video",
+        "upload_type": "official_artist",
         "production_footage": null,
-        "classification_confidence": "high"
+        "classification_confidence": "medium",
+        "video_id": "HLBXAs2LO8k",
+        "url": "https://www.youtube.com/watch?v=HLBXAs2LO8k",
+        "embed_src": "https://www.youtube.com/embed/HLBXAs2LO8k",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Official HD music video for Tina Turner’s Mad Max Beyond Thunderdome theme.",
+        "reviewed_at": "2026-12-17T04:56:38+00:00"
       },
       "spotify": {
         "id": "1qyJ6XpMHdsJD8pkiA7Qww",
@@ -3333,19 +3529,33 @@
     "6919": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=Christina+Aguilera%2C+Lil%5C%27+Kim%2C+M+a+and+P%21nk+Lady+Marmalade+Moulin+Rouge",
-        "content_type": "search_fallback",
-        "upload_type": "not_applicable",
+        "content_type": "soundtrack_music_video",
+        "upload_type": "official_unspecified",
         "production_footage": null,
-        "classification_confidence": "high"
+        "classification_confidence": "medium",
+        "video_id": "RQa7SvVCdZk",
+        "url": "https://www.youtube.com/watch?v=RQa7SvVCdZk",
+        "embed_src": "https://www.youtube.com/embed/RQa7SvVCdZk",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Official music video for the Moulin Rouge! soundtrack recording.",
+        "reviewed_at": "2026-12-17T04:56:38+00:00"
       }
     },
     "6920": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=R.E.M.+Stand+Get+a+Life",
-        "content_type": "search_fallback",
-        "upload_type": "not_applicable",
-        "production_footage": null,
-        "classification_confidence": "high"
+        "content_type": "tv_opening_credits",
+        "upload_type": "unofficial",
+        "production_footage": true,
+        "classification_confidence": "high",
+        "video_id": "kgAPjOf1_9k",
+        "url": "https://www.youtube.com/watch?v=kgAPjOf1_9k",
+        "embed_src": "https://www.youtube.com/embed/kgAPjOf1_9k",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Original Get a Life opening titles with R.E.M. from the start. Closing credits music begins at 0:54.",
+        "reviewed_at": "2026-12-17T04:56:38+00:00"
       },
       "spotify": {
         "id": "22UhQSbYimuCnvI0Y07gFX",
@@ -3356,10 +3566,17 @@
     "6921": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=4+Non+Blondes+What%5C%27s+Up%3F+Sense8",
-        "content_type": "search_fallback",
-        "upload_type": "not_applicable",
-        "production_footage": null,
-        "classification_confidence": "high"
+        "content_type": "fan_edit",
+        "upload_type": "unofficial",
+        "production_footage": true,
+        "classification_confidence": "high",
+        "video_id": "k1XiMVMzH8A",
+        "url": "https://www.youtube.com/watch?v=k1XiMVMzH8A",
+        "embed_src": "https://www.youtube.com/embed/k1XiMVMzH8A",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Full 4 Non Blondes track over Sense8 footage. The uploader describes an extended edit with extra scenes.",
+        "reviewed_at": "2026-12-17T04:56:38+00:00"
       },
       "spotify": {
         "id": "0jWgAnTrNZmOGmqgvHhZEm",
@@ -3375,10 +3592,17 @@
     "6922": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=Curtis+Mayfield+Pusherman+Superfly",
-        "content_type": "search_fallback",
-        "upload_type": "not_applicable",
-        "production_footage": null,
-        "classification_confidence": "high"
+        "content_type": "film_musical_performance",
+        "upload_type": "unofficial",
+        "production_footage": true,
+        "classification_confidence": "medium",
+        "video_id": "PYNhhq22_Ak",
+        "url": "https://www.youtube.com/watch?v=PYNhhq22_Ak",
+        "embed_src": "https://www.youtube.com/embed/PYNhhq22_Ak",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Curtis Mayfield’s onstage performance in Super Fly.",
+        "reviewed_at": "2026-12-17T04:56:38+00:00"
       },
       "spotify": {
         "id": "5dxQcdKBGycPLC6hgaeOpO",
@@ -3389,10 +3613,17 @@
     "6923": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=John+Prine+In+Spite+Of+Ourselves+%28ft.+Iris+Dement%29+Daddy+and+Them",
-        "content_type": "search_fallback",
-        "upload_type": "not_applicable",
+        "content_type": "artist_music_video",
+        "upload_type": "official_unspecified",
         "production_footage": null,
-        "classification_confidence": "high"
+        "classification_confidence": "medium",
+        "video_id": "v-YzlbgEOOA",
+        "url": "https://www.youtube.com/watch?v=v-YzlbgEOOA",
+        "embed_src": "https://www.youtube.com/embed/v-YzlbgEOOA",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Official John Prine and Iris DeMent duet video for the song used in Daddy and Them.",
+        "reviewed_at": "2026-12-17T04:56:38+00:00"
       },
       "applemusic": {
         "id": "1769073026",
@@ -3403,10 +3634,17 @@
     "6924": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=The+Carpenters+Superstar+Tommy+Boy",
-        "content_type": "search_fallback",
-        "upload_type": "not_applicable",
-        "production_footage": null,
-        "classification_confidence": "high"
+        "content_type": "film_scene",
+        "upload_type": "unofficial",
+        "production_footage": true,
+        "classification_confidence": "high",
+        "video_id": "T7ZLIqJ8RN4",
+        "url": "https://www.youtube.com/watch?v=T7ZLIqJ8RN4",
+        "embed_src": "https://www.youtube.com/embed/T7ZLIqJ8RN4",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Tommy Boy car sing-along with the Carpenters recording.",
+        "reviewed_at": "2026-12-17T04:56:38+00:00"
       },
       "spotify": {
         "id": "1Gv6f7m5ZNDcInxGA8PsLS",
@@ -3422,10 +3660,17 @@
     "6925": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=Paul+Westerberg+Waiting+For+Somebody+Singles",
-        "content_type": "search_fallback",
-        "upload_type": "not_applicable",
-        "production_footage": null,
-        "classification_confidence": "high"
+        "content_type": "soundtrack_audio",
+        "upload_type": "official_record_label",
+        "production_footage": false,
+        "classification_confidence": "high",
+        "video_id": "l2vnAWfGPtc",
+        "url": "https://www.youtube.com/watch?v=l2vnAWfGPtc",
+        "embed_src": "https://www.youtube.com/embed/l2vnAWfGPtc",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Official Epic Soundtrax recording from Singles.",
+        "reviewed_at": "2026-12-17T04:56:38+00:00"
       },
       "spotify": {
         "id": "3R6GxZEzCWDNnwo8QWeOw6",
@@ -3436,10 +3681,17 @@
     "6926": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=John+Boutte+Treme+Song+Treme",
-        "content_type": "search_fallback",
-        "upload_type": "not_applicable",
-        "production_footage": null,
-        "classification_confidence": "high"
+        "content_type": "tv_opening_credits",
+        "upload_type": "unofficial",
+        "production_footage": true,
+        "classification_confidence": "high",
+        "video_id": "e-QgDBn7td4",
+        "url": "https://www.youtube.com/watch?v=e-QgDBn7td4",
+        "embed_src": "https://www.youtube.com/embed/e-QgDBn7td4",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Original Treme opening titles with John Boutté’s recording.",
+        "reviewed_at": "2026-12-17T04:56:38+00:00"
       },
       "spotify": {
         "id": "3SQ5xQgBSC13MvSQulomua",
@@ -3455,10 +3707,17 @@
     "6927": {
       "youtube": {
         "search_url": "https://www.youtube.com/results?search_query=The+Foundations+Build+Me+Up+Buttercup+There%27s+Something+About+Mary",
-        "content_type": "search_fallback",
-        "upload_type": "not_applicable",
-        "production_footage": null,
-        "classification_confidence": "high"
+        "content_type": "film_closing_credits",
+        "upload_type": "unofficial",
+        "production_footage": true,
+        "classification_confidence": "high",
+        "video_id": "g58a60xQe1M",
+        "url": "https://www.youtube.com/watch?v=g58a60xQe1M",
+        "embed_src": "https://www.youtube.com/embed/g58a60xQe1M",
+        "type": "video",
+        "source": "manual_web_search_user_approved",
+        "review_note": "Cast lip-sync montage from the closing credits of There’s Something About Mary.",
+        "reviewed_at": "2026-12-17T04:56:38+00:00"
       },
       "spotify": {
         "id": "5MlZbwlxeDaXejunqKWPX1",
