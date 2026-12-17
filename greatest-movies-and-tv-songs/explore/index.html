@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Movies &amp; TV Explorer · Countdown Dashboards</title>
-<link rel="stylesheet" href="explorer.css">
+<link rel="stylesheet" href="explorer.css?v=2">
 <script type="module" src="explorer.js"></script>
 </head>
 <body data-view="explore">
@@ -40,19 +40,28 @@
     </section>
   </main>
   <aside id="watch" class="watch" aria-label="Video player" data-expanded="false">
+    <div class="player-nav">
+      <button id="back-to-browse" type="button">‹ Results</button>
+      <button id="close-player" type="button" class="close-player" aria-label="Close player">×</button>
+    </div>
     <div id="player-box" class="player-box" hidden><div id="youtube"></div></div>
-    <p id="watch-empty" class="muted">Choose a video from Results to start watching.</p>
-    <div id="now" hidden>
+    <div id="now">
       <div class="now-title"><strong id="now-song" tabindex="-1"></strong><p id="now-meta" class="muted"></p></div>
       <div class="transport">
-        <button id="previous" aria-label="Previous video">‹</button><button id="toggle" disabled>Play</button><button id="next" aria-label="Next video"><span class="next-label">Next </span>›</button>
-        <button id="open-player" type="button" aria-controls="watch-details" aria-expanded="false">Open player</button>
-        <a id="external" target="_blank" rel="noopener">Open on YouTube ↗</a>
+        <button id="previous" type="button">‹ Previous</button>
+        <button id="next" type="button">Next ›</button>
       </div>
-      <p id="player-status" class="muted" role="status" hidden></p>
+      <div id="player-status" class="muted" role="status" hidden>
+        <span id="player-message"></span> <a id="external" target="_blank" rel="noopener">Open on YouTube ↗</a>
+      </div>
+    </div>
+    <div class="mini-player">
+      <button id="toggle" type="button" aria-label="Play video" disabled>▶</button>
+      <button id="open-player" type="button" aria-controls="watch-details"></button>
+      <button id="close-mini" type="button" class="close-player" aria-label="Close player">×</button>
     </div>
     <div id="watch-details" hidden>
-      <h2>Up next</h2><ol id="queue" class="songs"></ol>
+      <details id="queue-details"><summary>Up next</summary><ol id="queue" class="songs"></ol></details>
       <details class="song-discovery"><summary>Explore this song</summary><div id="related" class="chips"></div></details>
     </div>
   </aside>

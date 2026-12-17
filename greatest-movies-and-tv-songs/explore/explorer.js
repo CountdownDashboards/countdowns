@@ -10,6 +10,8 @@ let results = [];
 let loaded = false;
 const scroll = { explore: 0, results: 0, watch: 0 };
 let browseView = 'explore';
+let browseTrigger;
+const desktop = matchMedia('(min-width: 760px)');
 
 function element(tag, label, className) {
   const node = document.createElement(tag);
@@ -28,9 +30,8 @@ function action(label, handler) {
 function currentSong() { return playback.queue[playback.index]; }
 
 function scroller(view = state.view) {
-  if (matchMedia('(min-width: 760px)').matches) return view === 'watch' ? $('watch') : $('panels');
-  const compact = document.body.classList.contains('has-video') && !matchMedia('(max-height: 650px)').matches;
-  return view !== 'watch' && compact ? $('panels') : document.querySelector('.workspace');
+  if (view !== 'watch') return $('panels');
+  return desktop.matches ? $('watch') : document.querySelector('.workspace');
 }
 
 function setView(view, remember = true) {
@@ -39,14 +40,15 @@ function setView(view, remember = true) {
   if (view !== 'watch') browseView = view;
   document.body.dataset.view = view;
   $('back-explore').hidden = view !== 'results';
-  $('view-results').hidden = view === 'results';
+  $('view-results').hidden = view !== 'explore';
+  document.querySelector('.navigation').hidden = view === 'watch';
+  $('back-to-browse').textContent = browseView === 'results' ? '‹ Results' : '‹ Explore';
   renderResultsLink();
   // Keep one iframe mounted. Only its container changes size.
   $('explore').hidden = browseView !== 'explore';
   $('results').hidden = browseView !== 'results';
   $('watch').dataset.expanded = String(view === 'watch');
-  $('open-player').hidden = view === 'watch';
-  $('open-player').setAttribute('aria-expanded', view === 'watch');
+  updatePlayerAccess();
   $('watch-details').hidden = view !== 'watch' || !currentSong();
   scroller().scrollTop = scroll[view];
 }
@@ -118,8 +120,7 @@ function renderResultsLink() {
   const link = $('view-results');
   link.disabled = state.view === 'explore' && count === 0;
   link.classList.toggle('primary', state.view === 'explore' && narrowed && count > 0);
-  link.textContent = state.view === 'watch' ? '‹ Back to Results' :
-    count ? `View ${count.toLocaleString()} ${count === 1 ? 'song' : 'songs'} →` : 'No matching songs';
+  link.textContent = count ? `View ${count.toLocaleString()} ${count === 1 ? 'song' : 'songs'} →` : 'No matching songs';
   $('chart-guide').textContent = narrowed
     ? 'Switch dimensions to narrow your selection further.'
     : 'Tap a row to narrow the countdown.';
@@ -173,7 +174,7 @@ function renderResults() {
     labels.append(element('strong', song.title), element('p', [song.artist, song.primary].filter(Boolean).join(' · '), 'muted'));
     let watch;
     if (song.video) {
-      watch = action('Watch', () => startSequence(song));
+      watch = action('Watch', event => startSequence(song, event.currentTarget));
       watch.setAttribute('aria-label', 'Watch ' + song.title);
     } else if (song.searchUrl) {
       watch = element('a', 'Search YouTube');
@@ -198,15 +199,18 @@ function render() {
 }
 
 function status(message) {
-  $('player-status').textContent = message;
+  $('player-message').textContent = message;
   $('player-status').hidden = !message;
 }
 
 function updateTransport() {
   $('previous').disabled = playback.index <= 0;
-  $('next').disabled = playback.index >= playback.queue.length - 1;
+  const nextSong = playback.queue[playback.index + 1];
+  $('next').disabled = !nextSong;
+  $('next').textContent = nextSong ? `Next: ${nextSong.title} ›` : 'Next ›';
   $('toggle').disabled = !playback.ready || playback.failed;
-  $('toggle').textContent = playback.playing ? 'Pause' : 'Play';
+  $('toggle').textContent = playback.playing ? 'Ⅱ' : '▶';
+  $('toggle').setAttribute('aria-label', playback.playing ? 'Pause video' : 'Play video');
 }
 
 function loadCurrentVideo() {
@@ -219,27 +223,30 @@ function loadCurrentVideo() {
 }
 
 function preparePlayer() {
-  if (playback.player || $('youtube-api')) return;
+  if (playback.player) return;
   const initialize = () => {
+    if (!currentSong() || playback.player) return;
     playback.player = new YT.Player('youtube', {
       playerVars: { playsinline: 1, origin: location.origin },
       events: {
         onReady(event) {
+          if (event.target !== playback.player) return;
           event.target.getIframe().title = 'Countdown YouTube video player';
           playback.ready = true;
           loadCurrentVideo();
         },
         onStateChange(event) {
+          if (event.target !== playback.player) return;
           playback.playing = event.data === YT.PlayerState.PLAYING;
           if (playback.playing) status('');
           updateTransport();
         },
-        onAutoplayBlocked() { status('Tap Play to start the video.'); },
-        onError() {
+        onError(event) {
+          if (event.target !== playback.player) return;
           playback.failed = true;
           playback.playing = false;
           updateTransport();
-          status('This video could not play here. Open it on YouTube or choose another video.');
+          status('This video could not play here.');
         }
       }
     });
@@ -249,11 +256,12 @@ function preparePlayer() {
     return;
   }
   window.onYouTubeIframeAPIReady = initialize;
+  if ($('youtube-api')) return;
   const script = element('script');
   script.id = 'youtube-api';
   script.src = 'https://www.youtube.com/iframe_api';
   script.onerror = () => {
-    status('The YouTube player could not load. Use Open on YouTube.');
+    if (currentSong()) status('The YouTube player could not load.');
     script.remove();
   };
   document.head.append(script);
@@ -267,8 +275,9 @@ function showSong(index, expand = false) {
   $('now-song').textContent = `#${song.rank} · ${song.title}`;
   $('now-meta').textContent = [song.artist, song.primary].filter(Boolean).join(' · ');
   $('external').href = song.video.url;
-  $('now').hidden = false;
-  $('watch-empty').hidden = true;
+  $('open-player').textContent = song.title;
+  $('open-player').setAttribute('aria-label', `Open player for ${song.title}`);
+  if (expand) $('queue-details').open = false;
   $('player-box').hidden = false;
   $('related').replaceChildren(...Object.entries(song.categories).flatMap(([dimension, values]) =>
     values.map(value => action(
@@ -300,12 +309,37 @@ function showSong(index, expand = false) {
   }
   if (playback.ready) loadCurrentVideo();
   else {
-    status('Loading YouTube player…');
+    status('');
     preparePlayer();
   }
 }
 
-function startSequence(song) {
+function updatePlayerAccess() {
+  $('player-box').inert = !desktop.matches && state.view !== 'watch';
+}
+
+function focusBrowse() {
+  const target = browseTrigger;
+  const fallback = state.view === 'results' ? $('play-results') : $('view-results');
+  (target?.isConnected && state.view === 'results' ? target : fallback.disabled ? $('search') : fallback)
+    .focus({ preventScroll: true });
+}
+
+function closePlayer() {
+  const wasExpanded = state.view === 'watch';
+  const player = playback.player;
+  Object.assign(playback, { queue: [], index: -1, player: null, ready: false, playing: false, failed: false });
+  player?.destroy();
+  $('player-box').replaceChildren(Object.assign(element('div'), { id: 'youtube' }));
+  $('player-box').hidden = true;
+  document.body.classList.remove('has-video');
+  status('');
+  if (wasExpanded) setView(browseView, false);
+  focusBrowse();
+}
+
+function startSequence(song, trigger) {
+  browseTrigger = trigger;
   scroll.watch = 0;
   playback.queue = results.filter(result => result.video);
   showSong(song ? playback.queue.indexOf(song) : 0, true);
@@ -316,6 +350,13 @@ document.querySelectorAll('button[data-view]').forEach(button => button.addEvent
   const next = state.view === 'results' ? $('play-results') : $('view-results');
   (next.disabled ? $('search') : next).focus({ preventScroll: true });
 }));
+desktop.addEventListener('change', updatePlayerAccess);
+$('back-to-browse').addEventListener('click', () => {
+  setView(browseView);
+  focusBrowse();
+});
+$('close-player').addEventListener('click', closePlayer);
+$('close-mini').addEventListener('click', closePlayer);
 $('open-player').addEventListener('click', () => {
   setView('watch');
   $('now-song').focus({ preventScroll: true });
@@ -341,7 +382,7 @@ $('result-sort').addEventListener('change', event => {
   state.sort = event.target.value;
   renderResults();
 });
-$('play-results').addEventListener('click', () => startSequence());
+$('play-results').addEventListener('click', event => startSequence(undefined, event.currentTarget));
 $('previous').addEventListener('click', () => showSong(playback.index - 1));
 $('next').addEventListener('click', () => showSong(playback.index + 1));
 $('toggle').addEventListener('click', () => {
