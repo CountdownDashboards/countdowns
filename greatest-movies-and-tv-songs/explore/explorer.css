@@ -57,6 +57,12 @@ a { color: var(--accent); }
 .wide { width: 100%; margin-top: .55rem; }
 .songs { list-style: none; padding: 0; margin: .35rem 0 0; }
 .songs li { padding-block: .5rem; border-bottom: 1px solid var(--line); display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: .5rem; overflow-wrap: anywhere; }
+.result-rank { display: flex; align-items: center; }
+.songs .result-rank .rank { min-width: 0; }
+.songs .song-chevron { min-width: 28px; border: 0; background: transparent; color: var(--accent); font-size: 1rem; padding: 0; }
+.song-chevron[aria-expanded="true"] { transform: rotate(90deg); }
+.result-discovery { grid-column: 2 / -1; padding-bottom: .25rem; }
+.result-discovery button { white-space: normal; }
 .songs .rank { color: var(--accent); font-size: .76rem; min-width: 2.25rem; }
 .songs button, .songs a { font-size: .78rem; }
 .watch { display: none; background: var(--panel); }

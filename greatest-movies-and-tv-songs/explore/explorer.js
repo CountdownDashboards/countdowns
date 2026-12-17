@@ -160,6 +160,23 @@ function renderContext() {
   $('clear').hidden = !chips.length;
 }
 
+function songExploreButtons(song) {
+  return Object.keys(dimensions).flatMap(dimension =>
+    song.categories[dimension].map(value => action(
+      dimension === 'recording' ? `Song · ${value}` :
+      dimension === 'decade' ? `Screen · ${value}` : value, () => {
+      state.filters = { [dimension]: value };
+      state.query = '';
+      $('search').value = '';
+      selectDimension(dimension);
+      render();
+      scroll.explore = 0;
+      scroll.results = 0;
+      setView('results');
+      ($('play-results').disabled ? $('back-explore') : $('play-results')).focus({ preventScroll: true });
+    })));
+}
+
 function renderResults() {
   const order = {
     artist: (a, b) => compare(a.artist, b.artist),
@@ -190,7 +207,23 @@ function renderResults() {
     } else {
       watch = element('span', 'No video', 'muted');
     }
-    row.append(element('span', '#' + song.rank, 'rank'), labels, watch);
+    const rankControls = element('div', '', 'result-rank');
+    const details = element('div', '', 'chips result-discovery');
+    details.id = 'explore-song-' + song.rank;
+    details.hidden = true;
+    const explore = action('›', () => {
+      details.hidden = !details.hidden;
+      explore.setAttribute('aria-expanded', String(!details.hidden));
+      if (!details.hidden && !details.children.length) {
+        details.append(...songExploreButtons(song));
+      }
+    });
+    explore.className = 'song-chevron';
+    explore.setAttribute('aria-label', 'Explore this song: ' + song.title);
+    explore.setAttribute('aria-controls', details.id);
+    explore.setAttribute('aria-expanded', 'false');
+    rankControls.append(element('span', '#' + song.rank, 'rank'), explore);
+    row.append(rankControls, labels, watch, details);
     return row;
   }));
   if (!results.length) $('songs').append(element('li', 'No songs match. Remove a filter or change your search.', 'muted'));
@@ -288,15 +321,7 @@ function showSong(index, expand = false) {
   $('open-player').setAttribute('aria-label', `Open player for ${song.title}`);
   if (expand) $('queue-details').open = false;
   $('player-box').hidden = false;
-  $('related').replaceChildren(...Object.keys(dimensions).flatMap(dimension =>
-    song.categories[dimension].map(value => action(
-      dimension === 'recording' ? `Song · ${value}` :
-      dimension === 'decade' ? `Screen · ${value}` : value, () => {
-      selectDimension(dimension);
-      selectFilter(dimension, value);
-      setView('explore');
-      $('dimensions').querySelector('[aria-pressed="true"]').focus({ preventScroll: true });
-    }))));
+  $('related').replaceChildren(...songExploreButtons(song));
   const upcoming = playback.queue.slice(index + 1, index + 6);
   $('queue').replaceChildren(...upcoming.map((queued, offset) => {
     const row = element('li');
