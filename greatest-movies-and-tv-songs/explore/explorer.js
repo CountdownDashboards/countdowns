@@ -1,4 +1,4 @@
-import { buildCatalog, dimensions, facet, matchingSongs } from './catalog.js';
+import { buildCatalog, dimensions, facet, matchingSongs } from './catalog.js?v=3';
 
 const $ = id => document.getElementById(id);
 const compare = new Intl.Collator('en', { numeric: true, sensitivity: 'base' }).compare;
@@ -56,7 +56,7 @@ function setView(view, remember = true) {
 function selectDimension(dimension) {
   state.dimension = dimension;
   state.limit = 8;
-  $('chart-sort').value = ['year', 'decade', 'recording'].includes(dimension) ? 'label' : 'count';
+  $('chart-sort').value = ['decade', 'recording'].includes(dimension) ? 'label' : 'count';
   renderChart();
   renderDimensions();
   $('dimensions').querySelector('[aria-pressed="true"]')?.focus({ preventScroll: true });
@@ -85,7 +85,9 @@ function renderChart(focusValue) {
   const candidates = matchingSongs(catalog, filters, query, dimension);
   const { counts, covered } = facet(candidates, dimension);
   $('chart-title').textContent = dimensions[dimension][1];
-  $('coverage').textContent = covered < candidates.length ? `${covered} of ${candidates.length} songs have this information.` : '';
+  $('coverage').textContent = dimension === 'franchise'
+    ? 'Groups with at least two productions in the countdown.'
+    : covered < candidates.length ? `${covered} of ${candidates.length} songs have this information.` : '';
   const entries = [...counts].sort((a, b) => ($('chart-sort').value === 'count' ? b[1] - a[1] : 0) || compare(a[0], b[0]));
   const max = Math.max(1, ...counts.values());
   const rows = entries.slice(0, state.limit).map(([value, count]) => {
@@ -279,10 +281,10 @@ function showSong(index, expand = false) {
   $('open-player').setAttribute('aria-label', `Open player for ${song.title}`);
   if (expand) $('queue-details').open = false;
   $('player-box').hidden = false;
-  $('related').replaceChildren(...Object.entries(song.categories).flatMap(([dimension, values]) =>
-    values.map(value => action(
+  $('related').replaceChildren(...Object.keys(dimensions).flatMap(dimension =>
+    song.categories[dimension].map(value => action(
       dimension === 'recording' ? `Song · ${value}` :
-      dimension === 'decade' || dimension === 'year' ? `Screen · ${value}` : value, () => {
+      dimension === 'decade' ? `Screen · ${value}` : value, () => {
       selectDimension(dimension);
       selectFilter(dimension, value);
       setView('explore');

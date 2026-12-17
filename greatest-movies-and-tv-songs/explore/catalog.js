@@ -4,8 +4,6 @@ export const dimensions = {
   credits: ['Directors', 'Directors & creators'],
   franchise: ['Franchises', 'Franchises & universes'],
   decade: ['Screen decades', 'Movie & TV release decades'],
-  genre: ['Genres', 'Genres'],
-  year: ['Screen years', 'Movie & TV release years'],
   recording: ['Song decades', 'Song release decades']
 };
 
@@ -54,7 +52,15 @@ function videoFor(media) {
 
 export function buildCatalog(feed, media, metadata, attribution) {
   const bySong = new Map();
-  for (const production of Object.values(metadata.productions)) {
+  const franchiseProductions = new Map();
+  const songIds = new Set(feed.map(row => String(row.id)));
+  for (const [productionKey, production] of Object.entries(metadata.productions)) {
+    if (production.song_ids?.some(id => songIds.has(String(id)))) {
+      for (const group of unique([...(production.franchises || []), ...(production.universes || [])])) {
+        if (!franchiseProductions.has(group)) franchiseProductions.set(group, new Set());
+        franchiseProductions.get(group).add(productionKey);
+      }
+    }
     for (const id of production.song_ids || []) {
       const key = String(id);
       if (!bySong.has(key)) bySong.set(key, []);
@@ -76,7 +82,8 @@ export function buildCatalog(feed, media, metadata, attribution) {
       artist: credited.length ? credited : mapped.length ? mapped : unique([artist]),
       production: unique([primary]),
       credits: unique(productions.flatMap(p => p.directors?.length ? p.directors : p.creators || [])),
-      franchise: unique(productions.flatMap(p => [...(p.franchises || []), ...(p.universes || [])])),
+      franchise: unique(productions.flatMap(p => [...(p.franchises || []), ...(p.universes || [])]))
+        .filter(group => franchiseProductions.get(group)?.size >= 2),
       year: unique([year]),
       decade: unique([decadeOf(year)]),
       recording: unique([decadeOf(yearOf(row.releaseDate))]),
