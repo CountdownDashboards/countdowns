@@ -2,13 +2,13 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Explore the Top 100 Soundtracks</title>
-<link rel="stylesheet" href="explorer.css">
+<link rel="stylesheet" href="explorer.css?v=5">
 </head>
 <body>
 <header>
-<a href="../">Countdown dashboard</a>
 <h1>Explore the Top 100 Soundtracks</h1>
 </header>
 <main>
@@ -16,22 +16,37 @@
 <label>Search <input id="query" type="search" placeholder="Soundtrack, song, or artist"></label>
 <label>Artist <select id="artist"><option value="">All artists</option></select></label>
 <label>Screen year <select id="year"><option value="">All years</option></select></label>
+<details class="credit-filter">
+<summary id="credit-summary">Directors &amp; Creators</summary>
+<select id="credit" aria-label="Directors and creators"><option value="">All directors and creators</option></select>
+</details>
 </section>
 <div class="actions"><span id="status" role="status">Loading soundtracks…</span><button id="clear" type="button">Clear filters</button></div>
+<div id="soundtrack-card">
 <label class="soundtrack-picker">Soundtrack <select id="soundtrack" disabled></select></label>
+<p id="soundtrack-credit" class="meta" hidden></p>
+<div id="album-actions" role="group" aria-label="Album playback" hidden></div>
+</div>
 <div class="layout">
 <section id="player" aria-label="Media player" hidden>
-<div class="player-header"><strong id="playing"></strong><button id="close" type="button">Close player</button></div>
-</section>
-<section class="results-panel" aria-label="Soundtrack results">
-<div class="modes" role="group" aria-label="Results view">
-<button id="played" type="button" aria-pressed="true">Played</button>
-<button id="all" type="button" aria-pressed="false">All</button>
+<div class="player-header"><button id="back-results" type="button">‹ Results</button><button id="close" type="button" aria-label="Close player">×</button></div>
+<strong id="playing"></strong>
+<div id="media"></div>
+<div id="transport" hidden>
+<button id="previous" type="button">‹ Previous</button><button id="next" type="button">Next ›</button>
 </div>
+<p id="player-status" role="status" hidden></p>
+</section>
+<section id="results-panel" class="results-panel" aria-label="Soundtrack results" tabindex="-1">
+<div class="modes" role="group" aria-label="Results view">
+<button id="played" type="button" aria-pressed="false">Played</button>
+<button id="all" type="button" aria-pressed="true">All</button>
+</div>
+<button id="play-matches" class="play" type="button" hidden></button>
 <div id="results"></div>
 </section>
 </div>
 </main>
-<script type="module" src="explorer.js"></script>
+<script type="module" src="explorer.js?v=6"></script>
 </body>
 </html>

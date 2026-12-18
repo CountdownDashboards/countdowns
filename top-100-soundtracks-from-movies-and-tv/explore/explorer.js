@@ -1,3 +1,4 @@
+import credits from './soundtrack-credits.js';
 'use strict';
 function parseYouTubeUrl(candidate) {
   try {
@@ -46,10 +47,11 @@ const byId = id => document.getElementById(id);
 const query = byId('query');
 const artist = byId('artist');
 const year = byId('year');
+const credit = byId('credit');
 const results = byId('results');
 const player = byId('player');
 const soundtrack = byId('soundtrack');
-let mode = 'played';
+let mode = 'all';
 let returnFocus;
 let soundtracks = [];
 
@@ -67,70 +69,187 @@ function button(label, action) {
   return node;
 }
 
-function play(song) {
-  const id = getYouTubeVideoId(song.youtube);
-  const src = new URL('https://www.youtube-nocookie.com/embed/' + id);
-  src.search = new URLSearchParams({ autoplay: '1', playsinline: '1', cc_load_policy: '0' });
-  const start = getYouTubeStartSeconds(song.youtube, id);
-  if (start) src.searchParams.set('start', start);
-  openPlayer(song.song + ' · ' + song.artist, src.href);
+const mediaMount = byId('media');
+let queue = [];
+let videoIndex = -1;
+let autoAdvance = false;
+let youtubePlayer = null;
+let youtubeReady = false;
+let youtubeApi;
+
+function playerStatus(message) {
+  byId('player-status').textContent = message;
+  byId('player-status').hidden = !message;
 }
 
-function openPlayer(label, src, audio = false) {
-  returnFocus = document.activeElement;
+function removeMedia() {
+  const active = youtubePlayer;
+  youtubePlayer = null;
+  youtubeReady = false;
+  active?.destroy();
+  mediaMount.replaceChildren();
+}
+
+function revealPlayer(label) {
   player.hidden = false;
   byId('playing').textContent = label;
-  let media = player.querySelector('iframe, audio');
-  const tag = audio ? 'audio' : 'iframe';
-  if (media?.localName !== tag) {
-    media?.remove();
-    media = element(tag);
-    if (audio) media.controls = true;
-    else {
-      media.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
-      media.allowFullscreen = true;
-    }
-    player.append(media);
-  }
-  media.title = label;
-  if (media.src !== src) media.src = src;
-  if (audio) media.play().catch(() => {});
-  byId('close').focus({ preventScroll: true });
-  const bounds = player.getBoundingClientRect();
-  if (bounds.top < 0 || bounds.bottom > innerHeight) player.scrollIntoView({ block: 'nearest' });
+  playerStatus('');
+  byId('back-results').focus({ preventScroll: true });
+  player.scrollIntoView({ block: 'nearest' });
 }
 
+function openAudio(label, source, trigger) {
+  returnFocus = trigger;
+  queue = [];
+  videoIndex = -1;
+  removeMedia();
+  byId('transport').hidden = true;
+  const media = element(source.audio ? 'audio' : 'iframe');
+  if (source.audio) media.controls = true;
+  else media.allow = 'autoplay; encrypted-media';
+  media.title = label;
+  if (source.album) media.className = 'album-player';
+  media.src = source.url;
+  mediaMount.append(media);
+  revealPlayer(label);
+  if (source.audio) media.play().catch(() => {});
+}
+
+function getYouTubeApi() {
+  if (window.YT?.Player) return Promise.resolve(window.YT);
+  youtubeApi ??= new Promise((resolve, reject) => {
+    const script = element('script');
+    script.src = 'https://www.youtube.com/iframe_api';
+    window.onYouTubeIframeAPIReady = () => resolve(window.YT);
+    script.onerror = () => {
+      youtubeApi = null;
+      script.remove();
+      reject();
+    };
+    document.head.append(script);
+  });
+  return youtubeApi;
+}
+
+function showVideo(index, reveal = false) {
+  if (!queue[index]) return;
+  videoIndex = index;
+  const song = queue[index];
+  const id = getYouTubeVideoId(song.youtube);
+  const startSeconds = getYouTubeStartSeconds(song.youtube, id);
+  const label = song.song + ' · ' + song.artist;
+  byId('transport').hidden = queue.length < 2;
+  byId('previous').disabled = index === 0;
+  byId('next').disabled = index === queue.length - 1;
+  if (reveal) revealPlayer(label);
+  else {
+    byId('playing').textContent = label;
+    playerStatus('');
+  }
+
+  if (youtubeReady) {
+    youtubePlayer.loadVideoById({ videoId: id, startSeconds });
+    return;
+  }
+  removeMedia();
+  const iframe = element('iframe');
+  const url = new URL('https://www.youtube-nocookie.com/embed/' + id);
+  url.search = new URLSearchParams({ autoplay: '1', playsinline: '1', enablejsapi: '1', origin: location.origin });
+  if (startSeconds) url.searchParams.set('start', startSeconds);
+  iframe.title = label;
+  iframe.src = url.href;
+  iframe.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+  iframe.allowFullscreen = true;
+  mediaMount.append(iframe);
+  getYouTubeApi().then(YT => {
+    if (iframe.parentNode !== mediaMount) return;
+    youtubePlayer = new YT.Player(iframe, {
+      events: {
+        onReady(event) { if (event.target === youtubePlayer) youtubeReady = true; },
+        onStateChange(event) {
+          if (event.target === youtubePlayer && event.data === YT.PlayerState.ENDED && autoAdvance) {
+            showVideo(videoIndex + 1);
+          }
+        },
+        onError(event) {
+          if (event.target === youtubePlayer) playerStatus('This video could not play here.');
+        }
+      }
+    });
+  }).catch(() => {
+    if (iframe.parentNode === mediaMount && autoAdvance) playerStatus('Automatic advance is unavailable. Use Next to continue.');
+  });
+}
+
+function startVideos(songs, song, trigger) {
+  returnFocus = trigger;
+  queue = songs.filter(item => getYouTubeVideoId(item.youtube));
+  autoAdvance = !song;
+  showVideo(song ? queue.indexOf(song) : 0, true);
+}
+
+function focusResults() {
+  const panel = byId('results-panel');
+  panel.focus({ preventScroll: true });
+  panel.scrollIntoView({ block: 'start' });
+}
+
+byId('back-results').addEventListener('click', focusResults);
+byId('previous').addEventListener('click', () => showVideo(videoIndex - 1));
+byId('next').addEventListener('click', () => showVideo(videoIndex + 1));
 byId('close').addEventListener('click', () => {
-  player.querySelector('iframe, audio')?.remove();
+  removeMedia();
+  queue = [];
+  videoIndex = -1;
   player.hidden = true;
-  (returnFocus?.isConnected ? returnFocus : soundtrack).focus({ preventScroll: true });
+  (returnFocus?.isConnected ? returnFocus : soundtrack).focus();
 });
 
-function pivot(name) {
-  query.value = '';
-  year.value = '';
-  artist.value = name;
-  render();
-  artist.focus();
+function pivot(field, value) {
+  query.value = artist.value = year.value = credit.value = '';
+  if (field !== 'soundtrack') {
+    if (![...field.options].some(option => option.value === value)) field.add(new Option(value, value));
+    field.value = value;
+  }
+  render(field === 'soundtrack' ? value : undefined);
+  focusResults();
 }
 
-function songRow(song) {
+function songInfo(song, group) {
+  const info = element('div');
+  info.className = 'song-info';
+  info.hidden = true;
+  const toggle = button('›', () => {
+    info.hidden = !info.hidden;
+    toggle.setAttribute('aria-expanded', String(!info.hidden));
+  });
+  toggle.className = 'song-chevron';
+  toggle.setAttribute('aria-label', 'Explore this song: ' + song.song);
+  toggle.setAttribute('aria-expanded', 'false');
+  if (song.artist) info.append(button(song.artist, () => pivot(artist, song.artist)));
+  info.append(button(group.movie, () => pivot('soundtrack', String(group.rank))));
+  for (const name of group.people) info.append(button(name, () => pivot(credit, name)));
+  if (group.year) info.append(button(String(group.year), () => pivot(year, String(group.year))));
+  return { toggle, info };
+}
+
+function songRow(song, group, songs, source = null) {
   const row = element('div');
   row.className = 'song';
+  const { toggle, info } = songInfo(song, group);
   const label = element('div');
+  label.className = 'song-label';
   label.append(element('strong', song.song), element('br'), element('span', song.artist));
-  row.append(label);
-  if (getYouTubeVideoId(song.youtube)) {
-    const playButton = button('Play video', () => play(song));
-    playButton.className = 'play';
-    playButton.setAttribute('aria-label', 'Play video for ' + song.song);
+  row.append(toggle, label);
+  if (source || (mode === 'played' && getYouTubeVideoId(song.youtube))) {
+    const playButton = button(source ? 'Listen' : 'Watch', event => {
+      if (source) openAudio(song.song + ' · ' + song.artist, source, event.currentTarget);
+      else startVideos(songs, song, event.currentTarget);
+    });
+    playButton.setAttribute('aria-label', (source ? 'Listen to ' : 'Watch ') + song.song);
     row.append(playButton);
   }
-  if (song.artist && song.artist !== artist.value) {
-    const more = button('More by artist', () => pivot(song.artist));
-    more.setAttribute('aria-label', 'More played songs by ' + song.artist);
-    row.append(more);
-  }
+  row.append(info);
   return row;
 }
 
@@ -144,7 +263,7 @@ function audioSource(media) {
   return spotify ? { url: 'https://open.spotify.com/embed/track/' + spotify[1] } : null;
 }
 
-function albumDetails(group) {
+function albumDetails(group, listing) {
   const album = element('div');
   album.className = 'album';
   for (const [provider, host, label] of [
@@ -157,24 +276,13 @@ function albumDetails(group) {
     link.href = url;
     album.append(link);
   }
-  if (!group.listing.length) album.append(element('p', 'Album track list unavailable.'));
+  if (!listing.length) album.append(element('p', 'No album tracks match this selection.'));
   const tracks = element('ol');
   tracks.className = 'tracks';
-  for (const track of group.listing) {
+  for (const track of listing) {
     const item = element('li');
-    const row = element('div');
-    row.className = 'song';
-    const label = element('div');
-    label.append(element('strong', track.song), element('br'), element('span', track.artist));
-    row.append(label);
-    const source = audioSource(track.media);
-    if (source) {
-      const preview = button('Listen', () => openPlayer(track.song + ' · ' + track.artist, source.url, source.audio));
-      preview.className = 'play';
-      preview.setAttribute('aria-label', 'Listen to ' + track.song);
-      row.append(preview);
-    }
-    item.append(row);
+    item.value = group.listing.indexOf(track) + 1;
+    item.append(songRow(track, group, [], audioSource(track.media)));
     tracks.append(item);
   }
   album.append(tracks);
@@ -183,32 +291,99 @@ function albumDetails(group) {
 
 let matches = [];
 
+const playMatches = byId('play-matches');
+playMatches.addEventListener('click', event => {
+  const match = matches.find(({ group }) => String(group.rank) === soundtrack.value);
+  if (match && mode === 'played') startVideos(match.songs, null, event.currentTarget);
+});
+
+function albumPlayback(group) {
+  return [['spotify', 'Spotify', 'open.spotify.com'], ['applemusic', 'Apple Music', 'music.apple.com']]
+    .flatMap(([provider, label, host]) => {
+      const url = group?.album_links?.[provider]?.url;
+      if (!url?.startsWith(`https://${host}/`)) return [];
+      const album = new URL(url);
+      if (!album.pathname.includes('/album/') || album.searchParams.has('i')) return [];
+      const coverage = provider === 'applemusic' ? group.apple_coverage
+        : group.spotify_coverage?.album_url === url ? group.spotify_coverage : null;
+      const count = coverage?.total > 0 && (coverage.unknown || 0) < coverage.total
+        ? ` · ${coverage.playable}/${coverage.total}` : '';
+      const embed = provider === 'spotify'
+        ? 'https://open.spotify.com/embed' + album.pathname
+        : 'https://embed.music.apple.com' + album.pathname;
+      return [{ label: `Play ${label} album${count}`, url: embed, album: true }];
+    });
+}
+
 function renderSelection() {
   const match = matches.find(({ group }) => String(group.rank) === soundtrack.value);
+  const group = match?.group;
+  const creditsLabel = byId('soundtrack-credit');
+  const actions = albumPlayback(group);
+  const directors = group?.credits.directors || [];
+  const people = directors.length ? directors : group?.credits.creators || [];
+  byId('album-actions').hidden = !actions.length;
+  creditsLabel.hidden = !people.length;
+  creditsLabel.textContent = people.length
+    ? (directors.length ? 'Directed by ' : 'Created by ') + people.join(', ') : '';
+  byId('album-actions').replaceChildren(...actions.map(source =>
+    button(source.label, event => openAudio(group.edition || group.movie, source, event.currentTarget))));
   byId('played').setAttribute('aria-pressed', String(mode === 'played'));
   byId('all').setAttribute('aria-pressed', String(mode === 'all'));
   results.replaceChildren();
+  const count = mode === 'played' ? match?.songs.filter(song => getYouTubeVideoId(song.youtube)).length : 0;
+  playMatches.hidden = !count;
+  if (count) playMatches.textContent = `Play ${count} matching ${count === 1 ? 'video' : 'videos'}`;
   if (!match) return;
-  const { group, songs } = match;
-  if (mode === 'all') results.append(albumDetails(group));
-  else if (songs.length) results.append(...songs.map(songRow));
+  const { songs, listing } = match;
+  if (mode === 'all') results.append(albumDetails(group, listing));
+  else if (songs.length) results.append(...songs.map(song => songRow(song, group, songs)));
   else results.append(element('p', 'No played songs for this selection.'));
-  results.scrollTop = 0;
 }
 
-function render() {
+function matchingSoundtracks(excludedPicker) {
   const needle = query.value.trim().toLocaleLowerCase();
   const includes = value => String(value ?? '').toLocaleLowerCase().includes(needle);
-  const selectedRank = soundtrack.value;
-  matches = [];
+  const selectedArtist = excludedPicker === artist ? '' : artist.value;
+  const selectedYear = excludedPicker === year ? '' : year.value;
+  const selectedCredit = excludedPicker === credit ? '' : credit.value;
+  const matching = [];
   for (const group of soundtracks) {
-    if (year.value && String(group.year) !== year.value) continue;
-    const groupMatch = includes(group.movie);
-    const songs = group.songs.filter(song =>
-      (!artist.value || song.artist === artist.value) &&
-      (groupMatch || includes(song.song) || includes(song.artist)));
-    if (songs.length || (!artist.value && groupMatch)) matches.push({ group, songs });
+    if (selectedYear && String(group.year) !== selectedYear) continue;
+    if (selectedCredit && !group.people.includes(selectedCredit)) continue;
+    const groupMatch = includes(group.movie) || group.people.some(includes);
+    const matchesTrack = song =>
+      (!selectedArtist || song.artist === selectedArtist) &&
+      (groupMatch || includes(song.song) || includes(song.artist));
+    const songs = group.songs.filter(matchesTrack);
+    const listing = group.listing.filter(matchesTrack);
+    if ((mode === 'played' ? songs.length : listing.length) || (!selectedArtist && groupMatch)) {
+      matching.push({ group, songs, listing });
+    }
   }
+  return matching;
+}
+
+function updatePicker(picker, allLabel, values, sort) {
+  const selected = picker.value;
+  const options = new Set(values.filter(Boolean));
+  const choices = [...options].sort(sort).map(value => new Option(value, value));
+  if (selected && !options.has(selected)) choices.unshift(new Option(selected + ' (no matches)', selected));
+  picker.replaceChildren(new Option(allLabel, ''), ...choices);
+  picker.value = selected;
+}
+
+function render(preferredRank) {
+  byId('credit-summary').textContent = credit.value
+    ? 'Directors & Creators · ' + credit.value : 'Directors & Creators';
+  const selectedRank = typeof preferredRank === 'string' ? preferredRank : soundtrack.value;
+  const byName = (a, b) => a.localeCompare(b);
+  updatePicker(artist, 'All artists', matchingSoundtracks(artist).flatMap(match =>
+    (mode === 'played' ? match.songs : match.listing).map(song => song.artist)), byName);
+  updatePicker(year, 'All years', matchingSoundtracks(year).map(({ group }) => String(group.year ?? '')),
+    (a, b) => Number(b) - Number(a));
+  updatePicker(credit, 'All directors and creators', matchingSoundtracks(credit).flatMap(({ group }) => group.people), byName);
+  matches = matchingSoundtracks();
   soundtrack.replaceChildren(...matches.map(({ group }) => new Option(
     '#' + group.rank + ' · ' + group.movie + (group.year ? ' (' + group.year + ')' : ''), group.rank)));
   if (matches.some(({ group }) => String(group.rank) === selectedRank)) soundtrack.value = selectedRank;
@@ -222,7 +397,7 @@ soundtrack.addEventListener('change', renderSelection);
 for (const view of ['played', 'all']) {
   byId(view).addEventListener('click', () => {
     mode = view;
-    renderSelection();
+    render();
   });
 }
 
@@ -248,17 +423,16 @@ async function start() {
       const youtube = { ...tracksByPlay.get(String(song.id))?.media, ...media.tracks?.[song.id] }.youtube;
       return { ...song, youtube: getYouTubeVideoId(youtube) ? youtube : playedYouTube?.tracks?.[song.id] };
     });
-    return { ...group, ...edition, listing, songs };
+    const production = credits[`${group.movie}|${group.year}`] || {};
+    const people = [...new Set([...(production.directors || []), ...(production.creators || [])])];
+    return { ...group, ...edition, listing, songs, credits: production, people };
   }).sort((a, b) => a.rank - b.rank);
-  const artists = new Set(soundtracks.flatMap(group => group.songs.map(song => song.artist)).filter(Boolean));
-  for (const name of [...artists].sort((a, b) => a.localeCompare(b))) artist.add(new Option(name, name));
-  const years = new Set(soundtracks.map(group => String(group.year ?? '')).filter(Boolean));
-  for (const value of [...years].sort((a, b) => Number(b) - Number(a))) year.add(new Option(value, value));
+  credit.addEventListener('change', render);
   query.addEventListener('input', render);
   artist.addEventListener('change', render);
   year.addEventListener('change', render);
   byId('clear').addEventListener('click', () => {
-    query.value = artist.value = year.value = '';
+    query.value = artist.value = year.value = credit.value = '';
     render();
   });
   render();
